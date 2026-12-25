@@ -1,0 +1,3953 @@
+[
+  {
+    "day": 1,
+    "phase": "P1",
+    "theme": "术后第 1 天 · 以通为主",
+    "focus": [
+      "排气是第一目标，只吃流质与半流质",
+      "下床活动 + 踝泵，预防血栓",
+      "低汞鱼安排在今天（DHA），红肉安排在今天（补铁补蛋白）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-pumpkin-steamed-egg",
+          "r-pumpkin-congee"
+        ],
+        "stapleOptions": [
+          "蒸山药",
+          "小米粥",
+          "山药粥"
+        ],
+        "note": "少量多次，别贪量"
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-fish-mousse",
+          "r-pumpkin-paste",
+          "r-tomato-egg-soup"
+        ],
+        "stapleOptions": [
+          "南瓜小米粥",
+          "蒸山药",
+          "小米粥"
+        ],
+        "note": "少量多次，别贪量"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-pork-mince-steamed-egg",
+          "r-carrot-paste"
+        ],
+        "stapleOptions": [
+          "南瓜小米粥",
+          "蒸山药",
+          "小米粥"
+        ],
+        "note": "少量多次，别贪量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-steamed-apple"
+        ],
+        "stapleOptions": [],
+        "note": "少量多次，别贪量"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-diet-transition"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-TAB-COLD-FOOD",
+      "KB-TAB-BEANS-GAS",
+      "KB-TAB-COARSE-FIBER",
+      "KB-TAB-THICK-BROTH",
+      "KB-TAB-BLOOD-ACTIVATING",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE",
+      "KB-ING-HAWTHORN",
+      "KB-ING-YOIMI"
+    ]
+  },
+  {
+    "day": 2,
+    "phase": "P1",
+    "theme": "术后第 2 天 · 排气与伤口观察",
+    "focus": [
+      "伤口保持干燥，观察有无渗液",
+      "补水 2000ml 以上，小口多次",
+      "粗杂粮/薯类已搭配（防便秘）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-steamed-egg",
+          "r-yam-congee"
+        ],
+        "stapleOptions": [
+          "南瓜小米粥",
+          "小米粥",
+          "蒸山药"
+        ],
+        "note": "少量多次，别贪量"
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-chicken-egg-mousse",
+          "r-millet-porridge",
+          "r-cabbage-egg-soup"
+        ],
+        "stapleOptions": [
+          "南瓜小米粥",
+          "山药粥",
+          "蒸山药"
+        ],
+        "note": "少量多次，别贪量"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-egg-white-mousse",
+          "r-veg-soft-noodles"
+        ],
+        "stapleOptions": [
+          "南瓜小米粥",
+          "小米粥",
+          "山药粥"
+        ],
+        "note": "少量多次，别贪量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-apple-puree"
+        ],
+        "stapleOptions": [],
+        "note": "少量多次，别贪量"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-diet-transition"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-TAB-COLD-FOOD",
+      "KB-TAB-BEANS-GAS",
+      "KB-TAB-COARSE-FIBER",
+      "KB-TAB-THICK-BROTH",
+      "KB-TAB-BLOOD-ACTIVATING",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE",
+      "KB-ING-HAWTHORN",
+      "KB-ING-YOIMI"
+    ]
+  },
+  {
+    "day": 3,
+    "phase": "P1",
+    "theme": "术后第 3 天 · 清淡易消化",
+    "focus": [
+      "下床活动 + 踝泵，预防血栓",
+      "排气是第一目标，只吃流质与半流质",
+      "低汞鱼安排在今天（DHA），红肉安排在今天（补铁补蛋白）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-shrimp-skin-egg-custard",
+          "r-steamed-yam"
+        ],
+        "stapleOptions": [
+          "小米粥",
+          "山药粥",
+          "南瓜小米粥"
+        ],
+        "note": "循序渐进，别一下子吃太油"
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-fish-mousse",
+          "r-pumpkin-congee",
+          "r-mushroom-veg-soup"
+        ],
+        "stapleOptions": [
+          "小米粥",
+          "蒸山药",
+          "山药粥"
+        ],
+        "note": "循序渐进，别一下子吃太油"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-pork-mince-steamed-egg",
+          "r-yam-congee",
+          "r-vegetable-rice-soup"
+        ],
+        "stapleOptions": [
+          "小米粥",
+          "蒸山药",
+          "南瓜小米粥"
+        ],
+        "note": "循序渐进，别一下子吃太油"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-steamed-banana"
+        ],
+        "stapleOptions": [],
+        "note": "循序渐进，别一下子吃太油"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-diet-transition"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-TAB-COLD-FOOD",
+      "KB-TAB-BEANS-GAS",
+      "KB-TAB-COARSE-FIBER",
+      "KB-TAB-THICK-BROTH",
+      "KB-TAB-BLOOD-ACTIVATING",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE",
+      "KB-ING-HAWTHORN",
+      "KB-ING-YOIMI"
+    ]
+  },
+  {
+    "day": 4,
+    "phase": "P1",
+    "theme": "术后第 4 天 · 慢慢恢复胃口",
+    "focus": [
+      "补水 2000ml 以上，小口多次",
+      "伤口保持干燥，观察有无渗液",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-tofu-steamed-egg",
+          "r-egg-yolk-congee"
+        ],
+        "stapleOptions": [
+          "小米粥",
+          "蒸山药",
+          "山药粥"
+        ],
+        "note": "循序渐进，别一下子吃太油"
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-pork-mince-steamed-egg",
+          "r-potato-puree",
+          "r-lean-pork-winter-melon-soup",
+          "r-steamed-broccoli"
+        ],
+        "stapleOptions": [
+          "小米粥",
+          "蒸山药",
+          "山药粥"
+        ],
+        "note": "循序渐进，别一下子吃太油"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-egg-milk-custard",
+          "r-egg-flower-millet-congee",
+          "r-soft-spinach"
+        ],
+        "stapleOptions": [
+          "小米粥",
+          "蒸山药",
+          "山药粥"
+        ],
+        "note": "循序渐进，别一下子吃太油"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-steamed-pear"
+        ],
+        "stapleOptions": [],
+        "note": "循序渐进，别一下子吃太油"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-warm-milk"
+        ],
+        "stapleOptions": [],
+        "note": "循序渐进，别一下子吃太油"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-diet-transition"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-TAB-COLD-FOOD",
+      "KB-TAB-BEANS-GAS",
+      "KB-TAB-COARSE-FIBER",
+      "KB-TAB-THICK-BROTH",
+      "KB-TAB-BLOOD-ACTIVATING",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE",
+      "KB-ING-HAWTHORN",
+      "KB-ING-YOIMI"
+    ]
+  },
+  {
+    "day": 5,
+    "phase": "P1",
+    "theme": "术后第 5 天 · 以通为主",
+    "focus": [
+      "排气是第一目标，只吃流质与半流质",
+      "下床活动 + 踝泵，预防血栓",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-egg-milk-custard",
+          "r-pumpkin-egg-congee"
+        ],
+        "stapleOptions": [
+          "蒸山药",
+          "山药粥",
+          "南瓜小米粥"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-chicken-egg-mousse",
+          "r-chicken-millet-congee",
+          "r-pumpkin-veg-soup",
+          "r-steamed-broccoli"
+        ],
+        "stapleOptions": [
+          "蒸山药",
+          "山药粥",
+          "南瓜小米粥"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-tofu-pork-mince",
+          "r-millet-porridge",
+          "r-steamed-carrot-strips"
+        ],
+        "stapleOptions": [
+          "蒸山药",
+          "山药粥",
+          "南瓜小米粥"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-papaya-puree"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-warm-milk"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-diet-transition"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-TAB-COLD-FOOD",
+      "KB-TAB-BEANS-GAS",
+      "KB-TAB-COARSE-FIBER",
+      "KB-TAB-THICK-BROTH",
+      "KB-TAB-BLOOD-ACTIVATING",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE",
+      "KB-ING-HAWTHORN",
+      "KB-ING-YOIMI"
+    ]
+  },
+  {
+    "day": 6,
+    "phase": "P1",
+    "theme": "术后第 6 天 · 排气与伤口观察",
+    "focus": [
+      "伤口保持干燥，观察有无渗液",
+      "补水 2000ml 以上，小口多次",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-egg-water-custard",
+          "r-pumpkin-congee"
+        ],
+        "stapleOptions": [
+          "土豆泥",
+          "蛋花小米粥",
+          "蛋黄小米粥"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-pumpkin-steamed-egg",
+          "r-yam-congee",
+          "r-egg-drop-soup",
+          "r-soft-spinach"
+        ],
+        "stapleOptions": [
+          "土豆泥",
+          "蛋花小米粥",
+          "蛋黄小米粥"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-tofu-steamed-egg",
+          "r-steamed-yam",
+          "r-steamed-pumpkin"
+        ],
+        "stapleOptions": [
+          "土豆泥",
+          "蛋花小米粥",
+          "蛋黄小米粥"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-banana-puree"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-warm-milk"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-diet-transition"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-TAB-COLD-FOOD",
+      "KB-TAB-BEANS-GAS",
+      "KB-TAB-COARSE-FIBER",
+      "KB-TAB-THICK-BROTH",
+      "KB-TAB-BLOOD-ACTIVATING",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE",
+      "KB-ING-HAWTHORN",
+      "KB-ING-YOIMI"
+    ]
+  },
+  {
+    "day": 7,
+    "phase": "P1",
+    "theme": "第 7 天 · 复诊拆线日",
+    "focus": [
+      "今天通常要回医院复诊拆线",
+      "带上出院小结与母子健康手册",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-tofu-pork-mince",
+          "r-potato-puree"
+        ],
+        "stapleOptions": [
+          "小米粥",
+          "南瓜蛋花小米粥",
+          "鸡肉小米粥"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-fish-mousse",
+          "r-egg-flower-millet-congee",
+          "r-tomato-egg-soup",
+          "r-steamed-broccoli"
+        ],
+        "stapleOptions": [
+          "小米粥",
+          "南瓜蛋花小米粥",
+          "鸡肉小米粥"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-steamed-egg",
+          "r-egg-yolk-congee",
+          "r-soft-bok-choy"
+        ],
+        "stapleOptions": [
+          "小米粥",
+          "南瓜蛋花小米粥",
+          "鸡肉小米粥"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-apple-steam-puree"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-warm-milk"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-diet-transition",
+      "rm-checkup-7"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-TAB-COLD-FOOD",
+      "KB-TAB-BEANS-GAS",
+      "KB-TAB-COARSE-FIBER",
+      "KB-TAB-THICK-BROTH",
+      "KB-TAB-BLOOD-ACTIVATING",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE",
+      "KB-ING-HAWTHORN",
+      "KB-ING-YOIMI"
+    ]
+  },
+  {
+    "day": 8,
+    "phase": "P2",
+    "theme": "第 8 天 · 补钙补铁",
+    "focus": [
+      "开始少量汤水并撇净浮油",
+      "补铁配维C，避开茶与咖啡",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-tomato-steamed-egg",
+          "r-corn-pumpkin-congee"
+        ],
+        "stapleOptions": [
+          "小米粥",
+          "南瓜蛋花小米粥",
+          "鸡肉小米粥"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-shrimp-broccoli",
+          "r-oat-milk-porridge",
+          "r-seaweed-egg-soup",
+          "r-garlic-kale"
+        ],
+        "stapleOptions": [
+          "小米粥",
+          "南瓜蛋花小米粥",
+          "鸡肉小米粥"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-duck-blood-garlic",
+          "r-cornmeal-congee",
+          "r-garlic-lettuce"
+        ],
+        "stapleOptions": [
+          "小米粥",
+          "南瓜蛋花小米粥",
+          "鸡肉小米粥"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-strawberry-yogurt"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-plain-yogurt"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-TAB-COLD-FOOD",
+      "KB-TAB-COARSE-FIBER",
+      "KB-TAB-THICK-BROTH",
+      "KB-TAB-BLOOD-ACTIVATING",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE",
+      "KB-ING-HAWTHORN",
+      "KB-ING-YOIMI"
+    ]
+  },
+  {
+    "day": 9,
+    "phase": "P2",
+    "theme": "第 9 天 · 伤口愈合与补铁",
+    "focus": [
+      "蛋白质吃够，每餐一份掌心大小的肉",
+      "恶露量色每天记录",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-tofu-steamed-egg",
+          "r-steamed-sweet-potato"
+        ],
+        "stapleOptions": [
+          "小米粥",
+          "南瓜蛋花小米粥",
+          "蒸山药"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-cod-vegetable-steam",
+          "r-black-rice-yam-congee",
+          "r-duck-blood-tofu-soup",
+          "r-garlic-broccoli"
+        ],
+        "stapleOptions": [
+          "小米粥",
+          "南瓜蛋花小米粥",
+          "蒸山药"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-pork-cabbage-stew",
+          "r-chicken-millet-congee",
+          "r-shiitake-greens"
+        ],
+        "stapleOptions": [
+          "小米粥",
+          "南瓜蛋花小米粥",
+          "蒸山药"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-banana-milk"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-black-sesame-powder"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-TAB-COLD-FOOD",
+      "KB-TAB-COARSE-FIBER",
+      "KB-TAB-THICK-BROTH",
+      "KB-TAB-BLOOD-ACTIVATING",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE",
+      "KB-ING-HAWTHORN",
+      "KB-ING-YOIMI"
+    ]
+  },
+  {
+    "day": 10,
+    "phase": "P2",
+    "theme": "第 10 天 · 胃口变好，补蛋白",
+    "focus": [
+      "补铁配维C，避开茶与咖啡",
+      "开始少量汤水并撇净浮油",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-tomato-egg-scramble",
+          "r-pumpkin-egg-congee"
+        ],
+        "stapleOptions": [
+          "蒸山药",
+          "山药粥",
+          "土豆泥"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-white-blanched-chicken",
+          "r-millet-porridge",
+          "r-corn-carrot-rib-soup",
+          "r-stir-fried-greens"
+        ],
+        "stapleOptions": [
+          "蒸山药",
+          "山药粥",
+          "土豆泥"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-fish-mousse",
+          "r-pumpkin-congee",
+          "r-stir-fried-beansprouts"
+        ],
+        "stapleOptions": [
+          "蒸山药",
+          "山药粥",
+          "土豆泥"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-blueberry-yogurt"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-walnut"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-TAB-COLD-FOOD",
+      "KB-TAB-COARSE-FIBER",
+      "KB-TAB-THICK-BROTH",
+      "KB-TAB-BLOOD-ACTIVATING",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE",
+      "KB-ING-HAWTHORN",
+      "KB-ING-YOIMI"
+    ]
+  },
+  {
+    "day": 11,
+    "phase": "P2",
+    "theme": "第 11 天 · 恶露转淡",
+    "focus": [
+      "恶露量色每天记录",
+      "蛋白质吃够，每餐一份掌心大小的肉",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-egg-milk-custard",
+          "r-yam-congee"
+        ],
+        "stapleOptions": [
+          "蛋花小米粥",
+          "蛋黄小米粥",
+          "玉米面粥"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-spinach-liver",
+          "r-steamed-yam",
+          "r-winter-melon-rib-soup",
+          "r-stir-fried-spinach"
+        ],
+        "stapleOptions": [
+          "蛋花小米粥",
+          "蛋黄小米粥",
+          "玉米面粥"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-pork-cabbage-meatballs",
+          "r-potato-puree",
+          "r-steamed-eggplant"
+        ],
+        "stapleOptions": [
+          "蛋花小米粥",
+          "蛋黄小米粥",
+          "玉米面粥"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-kiwi-yogurt"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-yam-milk"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-TAB-COLD-FOOD",
+      "KB-TAB-COARSE-FIBER",
+      "KB-TAB-THICK-BROTH",
+      "KB-TAB-BLOOD-ACTIVATING",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE",
+      "KB-ING-HAWTHORN",
+      "KB-ING-YOIMI"
+    ]
+  },
+  {
+    "day": 12,
+    "phase": "P2",
+    "theme": "第 12 天 · 补钙补铁",
+    "focus": [
+      "开始少量汤水并撇净浮油",
+      "补铁配维C，避开茶与咖啡",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-pumpkin-steamed-egg",
+          "r-steamed-sweet-potato"
+        ],
+        "stapleOptions": [
+          "蛋花小米粥",
+          "玉米面粥",
+          "燕麦牛奶粥"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-steamed-meatballs",
+          "r-egg-yolk-congee",
+          "r-loofah-egg-soup",
+          "r-garlic-water-spinach"
+        ],
+        "stapleOptions": [
+          "蛋花小米粥",
+          "玉米面粥",
+          "燕麦牛奶粥"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-mushroom-pork-patty",
+          "r-corn-pumpkin-congee",
+          "r-garlic-lettuce"
+        ],
+        "stapleOptions": [
+          "蛋花小米粥",
+          "玉米面粥",
+          "燕麦牛奶粥"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-warm-orange"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-avocado-milk"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-TAB-COLD-FOOD",
+      "KB-TAB-COARSE-FIBER",
+      "KB-TAB-THICK-BROTH",
+      "KB-TAB-BLOOD-ACTIVATING",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE",
+      "KB-ING-HAWTHORN",
+      "KB-ING-YOIMI"
+    ]
+  },
+  {
+    "day": 13,
+    "phase": "P2",
+    "theme": "第 13 天 · 伤口愈合与补铁",
+    "focus": [
+      "蛋白质吃够，每餐一份掌心大小的肉",
+      "恶露量色每天记录",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-shrimp-soft-egg",
+          "r-egg-flower-millet-congee"
+        ],
+        "stapleOptions": [
+          "鸡肉小米粥",
+          "黑米山药粥",
+          "小米粥"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-fish-mousse",
+          "r-cornmeal-congee",
+          "r-spinach-liver-soup",
+          "r-stir-fried-stem-lettuce"
+        ],
+        "stapleOptions": [
+          "鸡肉小米粥",
+          "黑米山药粥",
+          "小米粥"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-chicken-egg-mousse",
+          "r-oat-milk-porridge",
+          "r-stir-fried-three-shreds"
+        ],
+        "stapleOptions": [
+          "鸡肉小米粥",
+          "黑米山药粥",
+          "小米粥"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-fresh-blueberry"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-warm-milk"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-TAB-COLD-FOOD",
+      "KB-TAB-COARSE-FIBER",
+      "KB-TAB-THICK-BROTH",
+      "KB-TAB-BLOOD-ACTIVATING",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE",
+      "KB-ING-HAWTHORN",
+      "KB-ING-YOIMI"
+    ]
+  },
+  {
+    "day": 14,
+    "phase": "P2",
+    "theme": "第 14 天 · 半程复盘",
+    "focus": [
+      "恶露应已转淡或干净",
+      "可以开始加粗粮与炒菜",
+      "深色蔬菜已安排（补铁 + 维C），低汞鱼安排在今天（DHA）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-tomato-steamed-egg",
+          "r-chicken-millet-congee"
+        ],
+        "stapleOptions": [
+          "小米粥",
+          "南瓜蛋花小米粥",
+          "蒸山药"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-white-blanched-chicken",
+          "r-black-rice-yam-congee",
+          "r-tofu-veg-soup",
+          "r-blanched-lettuce"
+        ],
+        "stapleOptions": [
+          "小米粥",
+          "南瓜蛋花小米粥",
+          "蒸山药"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-tofu-vegetable-stew",
+          "r-pumpkin-congee",
+          "r-shiitake-greens"
+        ],
+        "stapleOptions": [
+          "小米粥",
+          "南瓜蛋花小米粥",
+          "蒸山药"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-steamed-apple"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-sesame-paste"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-TAB-COLD-FOOD",
+      "KB-TAB-COARSE-FIBER",
+      "KB-TAB-THICK-BROTH",
+      "KB-TAB-BLOOD-ACTIVATING",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE",
+      "KB-ING-HAWTHORN",
+      "KB-ING-YOIMI"
+    ]
+  },
+  {
+    "day": 15,
+    "phase": "P3",
+    "theme": "第 15 天 · 奶量趋于稳定",
+    "focus": [
+      "警惕涨奶硬块，喂前热敷喂后冷敷",
+      "奶量靠排出频率，不靠猛灌汤",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-shrimp-steamed-egg",
+          "r-black-bean-congee"
+        ],
+        "stapleOptions": [
+          "小米粥",
+          "南瓜蛋花小米粥",
+          "蒸山药"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-tomato-cod",
+          "r-cornmeal-cake",
+          "r-duck-winter-melon-soup",
+          "r-pepper-wood-ear"
+        ],
+        "stapleOptions": [
+          "小米粥",
+          "南瓜蛋花小米粥",
+          "蒸山药"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-winter-melon-ribs",
+          "r-steamed-sweet-potato",
+          "r-stir-fried-beansprouts"
+        ],
+        "stapleOptions": [
+          "小米粥",
+          "南瓜蛋花小米粥",
+          "蒸山药"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-silver-ear-snow-pear"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-sweet-potato-milk"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-pelvic-start"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-TAB-COLD-FOOD",
+      "KB-TAB-THICK-BROTH",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE"
+    ]
+  },
+  {
+    "day": 16,
+    "phase": "P3",
+    "theme": "第 16 天 · 防堵奶",
+    "focus": [
+      "每天 300–500ml 奶",
+      "膳食纤维吃够，防便秘",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-egg-milk-custard",
+          "r-pumpkin-egg-congee"
+        ],
+        "stapleOptions": [
+          "小米粥",
+          "蒸山药",
+          "土豆泥"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-chicken-egg-mousse",
+          "r-oat-porridge",
+          "r-tofu-meatball-soup",
+          "r-blanched-okra"
+        ],
+        "stapleOptions": [
+          "小米粥",
+          "蒸山药",
+          "土豆泥"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-tomato-beef-brisket",
+          "r-mixed-grain-rice",
+          "r-garlic-lettuce"
+        ],
+        "stapleOptions": [
+          "小米粥",
+          "蒸山药",
+          "土豆泥"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-millet-steam-cake"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-walnut-oat-bowl"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-pelvic-start"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-TAB-COLD-FOOD",
+      "KB-TAB-THICK-BROTH",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE"
+    ]
+  },
+  {
+    "day": 17,
+    "phase": "P3",
+    "theme": "第 17 天 · 泌乳稳定期",
+    "focus": [
+      "奶量靠排出频率，不靠猛灌汤",
+      "警惕涨奶硬块，喂前热敷喂后冷敷",
+      "深色蔬菜已安排（补铁 + 维C），低汞鱼安排在今天（DHA）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-tomato-egg-scramble",
+          "r-corn-pumpkin-congee"
+        ],
+        "stapleOptions": [
+          "小米粥",
+          "蒸山药",
+          "土豆泥"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-cod-vegetable-steam",
+          "r-brown-rice-millet",
+          "r-lotus-rib-soup",
+          "r-stir-fried-asparagus"
+        ],
+        "stapleOptions": [
+          "小米粥",
+          "蒸山药",
+          "土豆泥"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-pork-mushroom-slices",
+          "r-purple-potato-mixed-rice",
+          "r-upper-soup-baby-cabbage"
+        ],
+        "stapleOptions": [
+          "小米粥",
+          "蒸山药",
+          "土豆泥"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-apple-puree"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-black-bean-sesame-paste"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-pelvic-start"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-TAB-COLD-FOOD",
+      "KB-TAB-THICK-BROTH",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE"
+    ]
+  },
+  {
+    "day": 18,
+    "phase": "P3",
+    "theme": "第 18 天 · 汤水加蛋白",
+    "focus": [
+      "膳食纤维吃够，防便秘",
+      "每天 300–500ml 奶",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-green-pepper-tofu",
+          "r-steamed-sweet-potato"
+        ],
+        "stapleOptions": [
+          "蒸山药",
+          "土豆泥",
+          "山药粥"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-corn-carrot-ribs",
+          "r-millet-porridge",
+          "r-pork-wood-ear-soup",
+          "r-garlic-kale"
+        ],
+        "stapleOptions": [
+          "蒸山药",
+          "土豆泥",
+          "山药粥"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-beef-potato",
+          "r-egg-yolk-congee",
+          "r-wood-ear-yam"
+        ],
+        "stapleOptions": [
+          "蒸山药",
+          "土豆泥",
+          "山药粥"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-steamed-banana"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-plain-yogurt"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-pelvic-start"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-TAB-COLD-FOOD",
+      "KB-TAB-THICK-BROTH",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE"
+    ]
+  },
+  {
+    "day": 19,
+    "phase": "P3",
+    "theme": "第 19 天 · 奶量趋于稳定",
+    "focus": [
+      "警惕涨奶硬块，喂前热敷喂后冷敷",
+      "奶量靠排出频率，不靠猛灌汤",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-egg-milk-custard",
+          "r-pumpkin-congee"
+        ],
+        "stapleOptions": [
+          "蒸山药",
+          "山药粥",
+          "玉米面粥"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-chicken-egg-mousse",
+          "r-quinoa-rice",
+          "r-pork-trotter-soup",
+          "r-sweet-potato-leaves"
+        ],
+        "stapleOptions": [
+          "蒸山药",
+          "山药粥",
+          "玉米面粥"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-onion-beef",
+          "r-potato-puree",
+          "r-shiitake-greens"
+        ],
+        "stapleOptions": [
+          "蒸山药",
+          "山药粥",
+          "玉米面粥"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-steamed-pear"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-yam-milk"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-pelvic-start"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-TAB-COLD-FOOD",
+      "KB-TAB-THICK-BROTH",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE"
+    ]
+  },
+  {
+    "day": 20,
+    "phase": "P3",
+    "theme": "第 20 天 · 防堵奶",
+    "focus": [
+      "每天 300–500ml 奶",
+      "膳食纤维吃够，防便秘",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-pumpkin-steamed-egg",
+          "r-yam-congee"
+        ],
+        "stapleOptions": [
+          "玉米面粥",
+          "蛋花小米粥",
+          "燕麦牛奶粥"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-beef-carrot-stew",
+          "r-steamed-yam",
+          "r-pumpkin-milk-soup",
+          "r-garlic-amaranth"
+        ],
+        "stapleOptions": [
+          "玉米面粥",
+          "蛋花小米粥",
+          "燕麦牛奶粥"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-tofu-vegetable-stew",
+          "r-chicken-millet-congee",
+          "r-stir-fried-beansprouts"
+        ],
+        "stapleOptions": [
+          "玉米面粥",
+          "蛋花小米粥",
+          "燕麦牛奶粥"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-papaya-puree"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-banana-milk"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-pelvic-start"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-TAB-COLD-FOOD",
+      "KB-TAB-THICK-BROTH",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE"
+    ]
+  },
+  {
+    "day": 21,
+    "phase": "P3",
+    "theme": "第 21 天 · 泌乳稳定期",
+    "focus": [
+      "奶量靠排出频率，不靠猛灌汤",
+      "警惕涨奶硬块，喂前热敷喂后冷敷",
+      "深色蔬菜已安排（补铁 + 维C），低汞鱼安排在今天（DHA）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-black-fish-tofu",
+          "r-pumpkin-egg-congee"
+        ],
+        "stapleOptions": [
+          "燕麦牛奶粥",
+          "黑米山药粥",
+          "黑豆粥"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-tomato-cod",
+          "r-egg-flower-millet-congee",
+          "r-mushroom-veg-soup",
+          "r-pepper-wood-ear"
+        ],
+        "stapleOptions": [
+          "燕麦牛奶粥",
+          "黑米山药粥",
+          "黑豆粥"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-tomato-beef-brisket",
+          "r-cornmeal-congee",
+          "r-garlic-lettuce"
+        ],
+        "stapleOptions": [
+          "燕麦牛奶粥",
+          "黑米山药粥",
+          "黑豆粥"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-banana-puree"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-walnut"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-pelvic-start"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-TAB-COLD-FOOD",
+      "KB-TAB-THICK-BROTH",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE"
+    ]
+  },
+  {
+    "day": 22,
+    "phase": "P4",
+    "theme": "第 22 天 · 恢复体力",
+    "focus": [
+      "补铁补锌，伤口进一步愈合",
+      "每周 2–3 次低汞鱼",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-tomato-steamed-egg",
+          "r-red-date-millet-congee"
+        ],
+        "stapleOptions": [
+          "燕麦牛奶粥",
+          "黑米山药粥",
+          "黑豆粥"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-shrimp-broccoli",
+          "r-corn-pumpkin-congee",
+          "r-papaya-rib-soup",
+          "r-steamed-broccoli"
+        ],
+        "stapleOptions": [
+          "燕麦牛奶粥",
+          "黑米山药粥",
+          "黑豆粥"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-beef-potato",
+          "r-lamb-millet-congee",
+          "r-blanched-choy-sum"
+        ],
+        "stapleOptions": [
+          "燕麦牛奶粥",
+          "黑米山药粥",
+          "黑豆粥"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-goji-barley"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-strawberry-yogurt"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-pelvic-start"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE"
+    ]
+  },
+  {
+    "day": 23,
+    "phase": "P4",
+    "theme": "第 23 天 · 开始盆底训练",
+    "focus": [
+      "避免提重物与久站",
+      "开始温和运动与盆底训练",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-mushroom-tofu-pot",
+          "r-oat-milk-porridge"
+        ],
+        "stapleOptions": [
+          "玉米面窝头",
+          "燕麦粥",
+          "杂粮饭"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-cod-vegetable-steam",
+          "r-black-bean-congee",
+          "r-tomato-egg-soup",
+          "r-garlic-broccoli"
+        ],
+        "stapleOptions": [
+          "玉米面窝头",
+          "燕麦粥",
+          "杂粮饭"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-pork-cabbage-stew",
+          "r-black-rice-yam-congee",
+          "r-shiitake-greens"
+        ],
+        "stapleOptions": [
+          "玉米面窝头",
+          "燕麦粥",
+          "杂粮饭"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-apple-steam-puree"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-black-sesame-powder"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-pelvic-start"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE"
+    ]
+  },
+  {
+    "day": 24,
+    "phase": "P4",
+    "theme": "第 24 天 · 气血同补",
+    "focus": [
+      "每周 2–3 次低汞鱼",
+      "补铁补锌，伤口进一步愈合",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-tomato-egg-scramble",
+          "r-pumpkin-congee"
+        ],
+        "stapleOptions": [
+          "杂粮饭",
+          "糙米小米饭",
+          "紫薯杂粮饭"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-chicken-egg-mousse",
+          "r-cornmeal-cake",
+          "r-shrimp-tofu-soup",
+          "r-blanched-okra"
+        ],
+        "stapleOptions": [
+          "杂粮饭",
+          "糙米小米饭",
+          "紫薯杂粮饭"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-steamed-sea-bass",
+          "r-oat-porridge",
+          "r-wood-ear-yam"
+        ],
+        "stapleOptions": [
+          "杂粮饭",
+          "糙米小米饭",
+          "紫薯杂粮饭"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-blueberry-yogurt"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-sesame-paste"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-pelvic-start"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE"
+    ]
+  },
+  {
+    "day": 25,
+    "phase": "P4",
+    "theme": "第 25 天 · 气血与体能",
+    "focus": [
+      "开始温和运动与盆底训练",
+      "避免提重物与久站",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-egg-milk-custard",
+          "r-corn-pumpkin-congee"
+        ],
+        "stapleOptions": [
+          "杂粮饭",
+          "紫薯杂粮饭",
+          "小米粥"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-beef-carrot-stew",
+          "r-brown-rice-millet",
+          "r-lamb-radish-soup",
+          "r-stir-fried-greens"
+        ],
+        "stapleOptions": [
+          "杂粮饭",
+          "紫薯杂粮饭",
+          "小米粥"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-tomato-beef-brisket",
+          "r-red-date-millet-congee",
+          "r-stir-fried-beansprouts"
+        ],
+        "stapleOptions": [
+          "杂粮饭",
+          "紫薯杂粮饭",
+          "小米粥"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-kiwi-yogurt"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-warm-milk"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-pelvic-start"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE"
+    ]
+  },
+  {
+    "day": 26,
+    "phase": "P4",
+    "theme": "第 26 天 · 恢复体力",
+    "focus": [
+      "补铁补锌，伤口进一步愈合",
+      "每周 2–3 次低汞鱼",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-pumpkin-steamed-egg",
+          "r-pumpkin-egg-congee"
+        ],
+        "stapleOptions": [
+          "杂粮饭",
+          "紫薯杂粮饭",
+          "土豆泥"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-pork-cabbage-meatballs",
+          "r-millet-porridge",
+          "r-corn-carrot-rib-soup",
+          "r-pepper-wood-ear"
+        ],
+        "stapleOptions": [
+          "杂粮饭",
+          "紫薯杂粮饭",
+          "土豆泥"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-ginger-steamed-ribs",
+          "r-steamed-sweet-potato",
+          "r-garlic-lettuce"
+        ],
+        "stapleOptions": [
+          "杂粮饭",
+          "紫薯杂粮饭",
+          "土豆泥"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-warm-orange"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-avocado-milk"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-pelvic-start"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE"
+    ]
+  },
+  {
+    "day": 27,
+    "phase": "P4",
+    "theme": "第 27 天 · 开始盆底训练",
+    "focus": [
+      "避免提重物与久站",
+      "开始温和运动与盆底训练",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-shrimp-soft-egg",
+          "r-mixed-grain-rice"
+        ],
+        "stapleOptions": [
+          "藜麦饭",
+          "蒸山药",
+          "山药粥"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-tomato-cod",
+          "r-purple-potato-mixed-rice",
+          "r-beef-veggie-soup",
+          "r-stir-fried-asparagus"
+        ],
+        "stapleOptions": [
+          "藜麦饭",
+          "蒸山药",
+          "山药粥"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-mild-curry-chicken",
+          "r-potato-puree",
+          "r-shiitake-greens"
+        ],
+        "stapleOptions": [
+          "藜麦饭",
+          "蒸山药",
+          "山药粥"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-fresh-blueberry"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-plain-yogurt"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-pelvic-start"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE"
+    ]
+  },
+  {
+    "day": 28,
+    "phase": "P4",
+    "theme": "第 28 天 · 气血同补",
+    "focus": [
+      "每周 2–3 次低汞鱼",
+      "补铁补锌，伤口进一步愈合",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-tomato-steamed-egg",
+          "r-yam-congee"
+        ],
+        "stapleOptions": [
+          "藜麦饭",
+          "玉米面粥",
+          "蛋花小米粥"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-chicken-egg-mousse",
+          "r-chicken-millet-congee",
+          "r-winter-melon-rib-soup",
+          "r-stir-fried-spinach"
+        ],
+        "stapleOptions": [
+          "藜麦饭",
+          "玉米面粥",
+          "蛋花小米粥"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-beef-potato",
+          "r-steamed-yam",
+          "r-stir-fried-pumpkin"
+        ],
+        "stapleOptions": [
+          "藜麦饭",
+          "玉米面粥",
+          "蛋花小米粥"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-steamed-apple"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-walnut-oat-bowl"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-pelvic-start"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE"
+    ]
+  },
+  {
+    "day": 29,
+    "phase": "P5",
+    "theme": "第 29 天 · 功能恢复期",
+    "focus": [
+      "热量微调，先减油炸与精制糖",
+      "规律三餐，加餐选优质蛋白",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-braised-egg",
+          "r-lotus-root-congee"
+        ],
+        "stapleOptions": [
+          "藜麦饭",
+          "玉米面粥",
+          "羊肉小米粥"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-cod-vegetable-steam",
+          "r-pumpkin-congee",
+          "r-loofah-egg-soup",
+          "r-stir-fried-stem-lettuce"
+        ],
+        "stapleOptions": [
+          "藜麦饭",
+          "玉米面粥",
+          "羊肉小米粥"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-potato-steamed-ribs",
+          "r-egg-flower-millet-congee",
+          "r-stir-fried-beansprouts"
+        ],
+        "stapleOptions": [
+          "藜麦饭",
+          "玉米面粥",
+          "羊肉小米粥"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-silver-ear-snow-pear"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-sweet-potato-milk"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-pelvic-start",
+      "rm-weight-monitor"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE"
+    ]
+  },
+  {
+    "day": 30,
+    "phase": "P5",
+    "theme": "第 30 天 · 满月检查",
+    "focus": [
+      "今天做满月复查",
+      "记录体重与恶露情况带给医生",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-egg-milk-custard",
+          "r-corn-pumpkin-congee"
+        ],
+        "stapleOptions": [
+          "藜麦饭",
+          "羊肉小米粥",
+          "黑豆粥"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-mushroom-steamed-chicken",
+          "r-cornmeal-congee",
+          "r-spinach-liver-soup",
+          "r-garlic-water-spinach"
+        ],
+        "stapleOptions": [
+          "藜麦饭",
+          "羊肉小米粥",
+          "黑豆粥"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-tomato-beef-brisket",
+          "r-potato-puree",
+          "r-garlic-lettuce"
+        ],
+        "stapleOptions": [
+          "藜麦饭",
+          "羊肉小米粥",
+          "黑豆粥"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-millet-steam-cake"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-yam-milk"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-checkup-30",
+      "rm-pelvic-start",
+      "rm-weight-monitor"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE"
+    ]
+  },
+  {
+    "day": 31,
+    "phase": "P5",
+    "theme": "第 31 天 · 规律作息",
+    "focus": [
+      "规律三餐，加餐选优质蛋白",
+      "热量微调，先减油炸与精制糖",
+      "深色蔬菜已安排（补铁 + 维C），低汞鱼安排在今天（DHA）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-tomato-egg-scramble",
+          "r-pumpkin-egg-congee"
+        ],
+        "stapleOptions": [
+          "藜麦饭",
+          "羊肉小米粥",
+          "燕麦牛奶粥"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-ginger-steamed-fish",
+          "r-black-bean-congee",
+          "r-tofu-meatball-soup",
+          "r-blanched-lettuce"
+        ],
+        "stapleOptions": [
+          "藜麦饭",
+          "羊肉小米粥",
+          "燕麦牛奶粥"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-winter-melon-ribs",
+          "r-black-rice-yam-congee",
+          "r-shiitake-greens"
+        ],
+        "stapleOptions": [
+          "藜麦饭",
+          "羊肉小米粥",
+          "燕麦牛奶粥"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-apple-puree"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-black-bean-sesame-paste"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-pelvic-start",
+      "rm-weight-monitor"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE"
+    ]
+  },
+  {
+    "day": 32,
+    "phase": "P5",
+    "theme": "第 32 天 · 状态回正",
+    "focus": [
+      "继续避免酒精",
+      "每周减重不超过 0.5kg",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-tofu-steamed-egg",
+          "r-lotus-root-congee"
+        ],
+        "stapleOptions": [
+          "藜麦饭",
+          "羊肉小米粥",
+          "玉米面窝头"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-corn-carrot-ribs",
+          "r-pumpkin-congee",
+          "r-tofu-veg-soup",
+          "r-garlic-kale"
+        ],
+        "stapleOptions": [
+          "藜麦饭",
+          "羊肉小米粥",
+          "玉米面窝头"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-lamb-ginger-stew",
+          "r-oat-milk-porridge",
+          "r-wood-ear-yam"
+        ],
+        "stapleOptions": [
+          "藜麦饭",
+          "羊肉小米粥",
+          "玉米面窝头"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-steamed-banana"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-banana-milk"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-pelvic-start",
+      "rm-weight-monitor"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE"
+    ]
+  },
+  {
+    "day": 33,
+    "phase": "P5",
+    "theme": "第 33 天 · 功能恢复期",
+    "focus": [
+      "热量微调，先减油炸与精制糖",
+      "规律三餐，加餐选优质蛋白",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-egg-milk-custard",
+          "r-potato-puree"
+        ],
+        "stapleOptions": [
+          "藜麦饭",
+          "羊肉小米粥",
+          "燕麦粥"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-mild-curry-chicken",
+          "r-red-date-millet-congee",
+          "r-lean-pork-winter-melon-soup",
+          "r-sweet-potato-leaves"
+        ],
+        "stapleOptions": [
+          "藜麦饭",
+          "羊肉小米粥",
+          "燕麦粥"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-onion-beef",
+          "r-cornmeal-cake",
+          "r-stir-fried-beansprouts"
+        ],
+        "stapleOptions": [
+          "藜麦饭",
+          "羊肉小米粥",
+          "燕麦粥"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-steamed-pear"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-warm-milk"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-pelvic-start",
+      "rm-weight-monitor"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE"
+    ]
+  },
+  {
+    "day": 34,
+    "phase": "P5",
+    "theme": "第 34 天 · 体重缓慢回落",
+    "focus": [
+      "每周减重不超过 0.5kg",
+      "继续避免酒精",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-pumpkin-steamed-egg",
+          "r-quinoa-rice"
+        ],
+        "stapleOptions": [
+          "羊肉小米粥",
+          "燕麦粥",
+          "糙米小米饭"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-beef-carrot-stew",
+          "r-millet-porridge",
+          "r-cabbage-egg-soup",
+          "r-garlic-amaranth"
+        ],
+        "stapleOptions": [
+          "羊肉小米粥",
+          "燕麦粥",
+          "糙米小米饭"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-green-pepper-tofu",
+          "r-steamed-sweet-potato",
+          "r-garlic-lettuce"
+        ],
+        "stapleOptions": [
+          "羊肉小米粥",
+          "燕麦粥",
+          "糙米小米饭"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-papaya-puree"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-black-sesame-powder"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-pelvic-start",
+      "rm-weight-monitor"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE"
+    ]
+  },
+  {
+    "day": 35,
+    "phase": "P5",
+    "theme": "第 35 天 · 规律作息",
+    "focus": [
+      "规律三餐，加餐选优质蛋白",
+      "热量微调，先减油炸与精制糖",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-tofu-steamed-egg",
+          "r-corn-pumpkin-congee"
+        ],
+        "stapleOptions": [
+          "羊肉小米粥",
+          "糙米小米饭",
+          "紫薯杂粮饭"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-tomato-cod",
+          "r-oat-porridge",
+          "r-mushroom-veg-soup",
+          "r-pepper-wood-ear"
+        ],
+        "stapleOptions": [
+          "羊肉小米粥",
+          "糙米小米饭",
+          "紫薯杂粮饭"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-beef-potato",
+          "r-mixed-grain-rice",
+          "r-shiitake-greens"
+        ],
+        "stapleOptions": [
+          "羊肉小米粥",
+          "糙米小米饭",
+          "紫薯杂粮饭"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-banana-puree"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-walnut"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-pelvic-start",
+      "rm-weight-monitor"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE"
+    ]
+  },
+  {
+    "day": 36,
+    "phase": "P6",
+    "theme": "第 36 天 · 回到日常",
+    "focus": [
+      "与家人共同承担照护",
+      "保持蛋白与蔬菜摄入",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-tomato-steamed-egg",
+          "r-pumpkin-egg-congee"
+        ],
+        "stapleOptions": [
+          "羊肉小米粥",
+          "糙米小米饭",
+          "紫薯杂粮饭"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-shrimp-broccoli",
+          "r-potato-puree",
+          "r-chestnut-rib-soup",
+          "r-steamed-broccoli"
+        ],
+        "stapleOptions": [
+          "羊肉小米粥",
+          "糙米小米饭",
+          "紫薯杂粮饭"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-tomato-beef-brisket",
+          "r-yam-congee",
+          "r-steamed-winter-melon"
+        ],
+        "stapleOptions": [
+          "羊肉小米粥",
+          "糙米小米饭",
+          "紫薯杂粮饭"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-goji-barley"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-strawberry-yogurt"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-pelvic-start",
+      "rm-weight-monitor"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE"
+    ]
+  },
+  {
+    "day": 37,
+    "phase": "P6",
+    "theme": "第 37 天 · 产褥收尾",
+    "focus": [
+      "42 天复查后再决定减重节奏",
+      "关注情绪与睡眠",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-tofu-vegetable-stew",
+          "r-pumpkin-congee"
+        ],
+        "stapleOptions": [
+          "羊肉小米粥",
+          "糙米小米饭",
+          "紫薯杂粮饭"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-cod-vegetable-steam",
+          "r-millet-porridge",
+          "r-chicken-egg-soft-soup",
+          "r-blanched-okra"
+        ],
+        "stapleOptions": [
+          "羊肉小米粥",
+          "糙米小米饭",
+          "紫薯杂粮饭"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-pork-mushroom-slices",
+          "r-steamed-sweet-potato",
+          "r-stir-fried-beansprouts"
+        ],
+        "stapleOptions": [
+          "羊肉小米粥",
+          "糙米小米饭",
+          "紫薯杂粮饭"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-apple-steam-puree"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-plain-yogurt"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-pelvic-start",
+      "rm-weight-monitor"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE"
+    ]
+  },
+  {
+    "day": 38,
+    "phase": "P6",
+    "theme": "第 38 天 · 复查准备",
+    "focus": [
+      "保持蛋白与蔬菜摄入",
+      "与家人共同承担照护",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-tomato-egg-scramble",
+          "r-corn-pumpkin-congee"
+        ],
+        "stapleOptions": [
+          "羊肉小米粥",
+          "糙米小米饭",
+          "紫薯杂粮饭"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-chicken-egg-mousse",
+          "r-egg-flower-millet-congee",
+          "r-tomato-egg-soup",
+          "r-garlic-broccoli"
+        ],
+        "stapleOptions": [
+          "羊肉小米粥",
+          "糙米小米饭",
+          "紫薯杂粮饭"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-pan-seared-salmon",
+          "r-cornmeal-congee",
+          "r-wood-ear-salad"
+        ],
+        "stapleOptions": [
+          "羊肉小米粥",
+          "糙米小米饭",
+          "紫薯杂粮饭"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-blueberry-yogurt"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-sesame-paste"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-pelvic-start",
+      "rm-weight-monitor"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE"
+    ]
+  },
+  {
+    "day": 39,
+    "phase": "P6",
+    "theme": "第 39 天 · 习惯养成",
+    "focus": [
+      "关注情绪与睡眠",
+      "42 天复查后再决定减重节奏",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-egg-milk-custard",
+          "r-steamed-yam"
+        ],
+        "stapleOptions": [
+          "羊肉小米粥",
+          "糙米小米饭",
+          "紫薯杂粮饭"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-beef-carrot-stew",
+          "r-potato-puree",
+          "r-lamb-radish-soup",
+          "r-stir-fried-greens"
+        ],
+        "stapleOptions": [
+          "羊肉小米粥",
+          "糙米小米饭",
+          "紫薯杂粮饭"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-tomato-beef-brisket",
+          "r-yam-congee",
+          "r-garlic-lettuce"
+        ],
+        "stapleOptions": [
+          "羊肉小米粥",
+          "糙米小米饭",
+          "紫薯杂粮饭"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-kiwi-yogurt"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-yam-milk"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-pelvic-start",
+      "rm-weight-monitor"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE"
+    ]
+  },
+  {
+    "day": 40,
+    "phase": "P6",
+    "theme": "第 40 天 · 回到日常",
+    "focus": [
+      "与家人共同承担照护",
+      "保持蛋白与蔬菜摄入",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-pumpkin-steamed-egg",
+          "r-steamed-sweet-potato"
+        ],
+        "stapleOptions": [
+          "羊肉小米粥",
+          "糙米小米饭",
+          "紫薯杂粮饭"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-pork-cabbage-stew",
+          "r-millet-porridge",
+          "r-silken-tofu-soup",
+          "r-pepper-wood-ear"
+        ],
+        "stapleOptions": [
+          "羊肉小米粥",
+          "糙米小米饭",
+          "紫薯杂粮饭"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-pork-cabbage-meatballs",
+          "r-lotus-root-congee",
+          "r-shiitake-greens"
+        ],
+        "stapleOptions": [
+          "羊肉小米粥",
+          "糙米小米饭",
+          "紫薯杂粮饭"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-warm-orange"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-avocado-milk"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-pelvic-start",
+      "rm-weight-monitor"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE"
+    ]
+  },
+  {
+    "day": 41,
+    "phase": "P6",
+    "theme": "第 41 天 · 产褥收尾",
+    "focus": [
+      "42 天复查后再决定减重节奏",
+      "关注情绪与睡眠",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-shrimp-soft-egg",
+          "r-red-date-millet-congee"
+        ],
+        "stapleOptions": [
+          "羊肉小米粥",
+          "糙米小米饭",
+          "紫薯杂粮饭"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-fish-mousse",
+          "r-pumpkin-congee",
+          "r-corn-carrot-rib-soup",
+          "r-stir-fried-asparagus"
+        ],
+        "stapleOptions": [
+          "羊肉小米粥",
+          "糙米小米饭",
+          "紫薯杂粮饭"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-chicken-egg-mousse",
+          "r-corn-pumpkin-congee",
+          "r-stir-fried-beansprouts"
+        ],
+        "stapleOptions": [
+          "羊肉小米粥",
+          "糙米小米饭",
+          "紫薯杂粮饭"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-fresh-blueberry"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-warm-milk"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-pelvic-start",
+      "rm-weight-monitor"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE"
+    ]
+  },
+  {
+    "day": 42,
+    "phase": "P6",
+    "theme": "第 42 天 · 产后复查",
+    "focus": [
+      "今天完成产后 42 天复查",
+      "评估恶露、子宫、切口、盆底肌与情绪",
+      "深色蔬菜已安排（补铁 + 维C），奶制品已安排（补钙）"
+    ],
+    "meals": [
+      {
+        "slot": "breakfast",
+        "label": "早餐",
+        "dishIds": [
+          "r-tomato-steamed-egg",
+          "r-yam-congee"
+        ],
+        "stapleOptions": [
+          "羊肉小米粥",
+          "糙米小米饭",
+          "紫薯杂粮饭"
+        ]
+      },
+      {
+        "slot": "lunch",
+        "label": "午餐",
+        "dishIds": [
+          "r-mild-curry-chicken",
+          "r-steamed-yam",
+          "r-seaweed-tofu-soup",
+          "r-garlic-kale"
+        ],
+        "stapleOptions": [
+          "羊肉小米粥",
+          "糙米小米饭",
+          "紫薯杂粮饭"
+        ],
+        "note": "这餐吃七成饱，留点胃口给加餐"
+      },
+      {
+        "slot": "dinner",
+        "label": "晚餐",
+        "dishIds": [
+          "r-beef-carrot-stew",
+          "r-potato-puree",
+          "r-stir-fried-loofah"
+        ],
+        "stapleOptions": [
+          "羊肉小米粥",
+          "糙米小米饭",
+          "紫薯杂粮饭"
+        ],
+        "note": "汤撇净浮油，主食别过量"
+      },
+      {
+        "slot": "snack1",
+        "label": "加餐 1",
+        "dishIds": [
+          "r-steamed-apple"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      },
+      {
+        "slot": "snack2",
+        "label": "加餐 2",
+        "dishIds": [
+          "r-walnut-oat-bowl"
+        ],
+        "stapleOptions": [],
+        "note": "两餐之间的垫肚子，别拿零食替代正餐"
+      }
+    ],
+    "reminderIds": [
+      "rm-daily-lochia",
+      "rm-daily-wound",
+      "rm-activity-early",
+      "rm-daily-baby",
+      "rm-daily-medication",
+      "rm-daily-hydration",
+      "rm-daily-protein",
+      "rm-daily-rest",
+      "rm-checkup-42",
+      "rm-pelvic-start",
+      "rm-weight-monitor"
+    ],
+    "tabooIds": [
+      "KB-TAB-ALCOHOL",
+      "KB-TAB-TOBACCO",
+      "KB-TAB-RAW-FOOD",
+      "KB-ING-BARLEY",
+      "KB-ING-RICE-WINE"
+    ]
+  }
+]

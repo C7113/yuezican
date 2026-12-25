@@ -1,0 +1,137 @@
+{
+  "KB-ING-BANANA": [
+    "r-banana-milk",
+    "r-steamed-banana",
+    "r-banana-puree"
+  ],
+  "KB-ING-APPLE": [
+    "r-steamed-apple",
+    "r-apple-puree",
+    "r-apple-steam-puree"
+  ],
+  "KB-ING-KIWIFRUIT": [
+    "r-kiwi-yogurt"
+  ],
+  "KB-ING-ORANGE": [
+    "r-warm-orange"
+  ],
+  "KB-ING-PORK-TROTTER": [
+    "r-pork-trotter-soup"
+  ],
+  "KB-ING-CRUcian": [
+    "r-crucian-tofu-soup",
+    "r-crucian-soup"
+  ],
+  "KB-ING-SALMON": [
+    "r-pan-seared-salmon",
+    "r-salmon-vegetable-soup"
+  ],
+  "KB-ING-EGG": [
+    "r-steamed-egg",
+    "r-egg-milk-custard",
+    "r-fish-mousse",
+    "r-tomato-steamed-egg",
+    "r-shrimp-steamed-egg",
+    "r-pork-mince-steamed-egg",
+    "r-shrimp-soft-egg",
+    "r-tomato-egg-scramble"
+  ],
+  "KB-ING-PORK-LEAN": [
+    "r-pork-mince-steamed-egg",
+    "r-beef-meatballs",
+    "r-steamed-meatballs",
+    "r-mushroom-pork-patty",
+    "r-pork-mushroom-slices",
+    "r-tofu-pork-mince",
+    "r-pork-cabbage-meatballs",
+    "r-lean-pork-winter-melon-soup"
+  ],
+  "KB-ING-BEEF": [
+    "r-tomato-beef-brisket",
+    "r-beef-potato",
+    "r-beef-carrot-stew",
+    "r-tomato-beef-soup"
+  ],
+  "KB-ING-LIVER": [
+    "r-spinach-liver",
+    "r-spinach-liver-soup"
+  ],
+  "KB-ING-ANIMAL-BLOOD": [
+    "r-duck-blood-garlic",
+    "r-duck-blood-tofu-soup"
+  ],
+  "KB-ING-CHICKEN-BREAST": [
+    "r-white-blanched-chicken",
+    "r-chicken-egg-mousse",
+    "r-chicken-egg-soft-soup",
+    "r-chicken-dumpling",
+    "r-chicken-fried-rice",
+    "r-chicken-millet-congee",
+    "r-veg-soft-noodles"
+  ],
+  "KB-ING-SHRIMP": [
+    "r-shrimp-steamed-egg",
+    "r-blanched-shrimp",
+    "r-garlic-steamed-shrimp",
+    "r-shrimp-soft-egg",
+    "r-shrimp-broccoli",
+    "r-shrimp-tofu-soup"
+  ],
+  "KB-ING-TOFU": [
+    "r-tofu-pork-mince",
+    "r-black-fish-tofu",
+    "r-tofu-steamed-egg",
+    "r-mushroom-tofu-pot",
+    "r-green-pepper-tofu",
+    "r-tofu-vegetable-stew",
+    "r-crucian-tofu-soup",
+    "r-duck-blood-tofu-soup"
+  ],
+  "KB-ING-MILK": [
+    "r-egg-milk-custard",
+    "r-shrimp-soft-egg",
+    "r-warm-milk",
+    "r-plain-yogurt",
+    "r-yam-milk",
+    "r-banana-milk",
+    "r-black-sesame-powder",
+    "r-milk-pumpkin"
+  ],
+  "KB-ING-NUT-SEED": [
+    "r-plain-yogurt",
+    "r-walnut",
+    "r-sesame-paste",
+    "r-black-sesame-powder",
+    "r-walnut-oat-bowl",
+    "r-black-bean-sesame-paste",
+    "r-strawberry-yogurt",
+    "r-oat-milk-porridge"
+  ],
+  "KB-ING-RICE-WINE": [
+    "r-steamed-yellow-croaker",
+    "r-spinach-liver-soup",
+    "r-pigeon-soup"
+  ],
+  "KB-ING-HAWTHORN": [
+    "r-silver-ear-snow-pear",
+    "r-steamed-pear"
+  ],
+  "KB-ING-SPICY": [
+    "r-lamb-radish-soup",
+    "r-stir-fried-cabbage"
+  ],
+  "KB-ING-RED-DATE": [
+    "r-millet-steam-cake",
+    "r-goji-barley",
+    "r-yam-chicken-soup",
+    "r-pigeon-soup",
+    "r-red-date-millet-congee",
+    "r-black-rice-yam-congee"
+  ],
+  "KB-ING-SEAWEED": [
+    "r-seaweed-egg-soup",
+    "r-seaweed-tofu-soup",
+    "r-shrimp-seaweed-soup",
+    "r-seaweed-shreds"
+  ]
+}

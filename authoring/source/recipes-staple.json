@@ -1,0 +1,1846 @@
+[
+  {
+    "id": "r-millet-porridge",
+    "name": "小米粥",
+    "category": "staple",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "小米 50g",
+      "清水 500ml"
+    ],
+    "steps": [
+      "小米淘洗 2 遍，用温水浸泡 20 分钟::20 分钟::泡过更容易煮出米油",
+      "连浸泡水一起倒入锅中，大火煮开::5 分钟::水开后再转小火",
+      "转小火加盖煮 20 分钟::20 分钟::用勺子贴着锅底搅几次防粘底",
+      "开盖继续小火 5 分钟至米汤浓稠、表面浮起一层米油::5 分钟::米油是精华，别撇掉",
+      "关火焖 5 分钟再盛出::5 分钟::焖过的粥更稠更好喝"
+    ],
+    "nutrition_kcal": "约 180 kcal",
+    "nutrition_protein": "约 4g",
+    "substitutes": [
+      "r-pumpkin-congee",
+      "r-yam-congee",
+      "r-white-congee"
+    ],
+    "substituteStaples": [
+      "软面条",
+      "软米饭"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "小米偏凉，脾胃虚寒、容易腹泻的人改成温热的白粥或山药粥",
+      "涨奶期别用小米粥配浓汤",
+      "哺乳期喝粥要同时吃够蛋白，光喝粥会奶量不足"
+    ],
+    "difficulty": "简单",
+    "duration": "35 分钟"
+  },
+  {
+    "id": "r-pumpkin-congee",
+    "name": "南瓜小米粥",
+    "category": "staple",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "贝贝南瓜 150g",
+      "小米 50g",
+      "清水 550ml"
+    ],
+    "steps": [
+      "南瓜去皮去瓤，切成 1.5cm 小块::5 分钟::切小块更容易煮化",
+      "小米淘净，与南瓜块一起下锅，大火煮开::5 分钟::",
+      "转小火加盖煮 15 分钟::15 分钟::",
+      "用勺背把南瓜压碎，继续小火煮 5 分钟至浓稠::5 分钟::压到没有明显块状即熟",
+      "搅拌均匀，尝一口确认无生南瓜味::2 分钟::有生味就再煮 3 分钟"
+    ],
+    "nutrition_kcal": "约 200 kcal",
+    "nutrition_protein": "约 4g",
+    "substitutes": [
+      "r-millet-porridge",
+      "r-corn-pumpkin-congee"
+    ],
+    "substituteStaples": [
+      "山药粥",
+      "蒸红薯"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "南瓜升糖指数偏高，血糖异常者减到 100g 并搭配鸡蛋或牛奶",
+      "南瓜含膳食纤维与钾，对产后便秘和水肿都有帮助",
+      "腹胀明显的阶段把南瓜压得更细一些"
+    ],
+    "difficulty": "简单",
+    "duration": "35 分钟"
+  },
+  {
+    "id": "r-yam-congee",
+    "name": "山药粥",
+    "category": "staple",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "铁棍山药 150g",
+      "大米 50g",
+      "清水 550ml"
+    ],
+    "steps": [
+      "山药戴手套去皮切 1cm 小块，泡在清水里防氧化::8 分钟::不去皮也可以，更省事",
+      "大米淘净，加水大火煮开::5 分钟::",
+      "转小火煮 15 分钟至米粒开花::15 分钟::",
+      "加入山药块继续小火煮 15 分钟::15 分钟::用筷子能轻松夹断即熟",
+      "搅拌成稠粥，关火焖 3 分钟::3 分钟::"
+    ],
+    "nutrition_kcal": "约 195 kcal",
+    "nutrition_protein": "约 5g",
+    "substitutes": [
+      "r-millet-porridge",
+      "r-pumpkin-congee"
+    ],
+    "substituteStaples": [
+      "小米粥",
+      "软面条"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "山药健脾，适合脾胃虚寒、容易腹泻的妈妈",
+      "山药含淀粉，控糖人群减到 100g",
+      "削山药黏液会让手发痒，一定戴手套"
+    ],
+    "difficulty": "简单",
+    "duration": "40 分钟"
+  },
+  {
+    "id": "r-meat-congee",
+    "name": "瘦肉粥",
+    "category": "staple",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "猪里脊 60g",
+      "大米 50g",
+      "姜 2 片",
+      "盐 1g",
+      "清水 600ml"
+    ],
+    "steps": [
+      "里脊逆纹切薄片，再用少许盐抓匀腌 10 分钟::10 分钟::逆纹切口感不柴",
+      "大米淘净，加水和姜片大火煮开::5 分钟::",
+      "转小火煮 25 分钟至米汤浓稠::25 分钟::米粒开花即可",
+      "把腌好的肉片逐片滑入粥中，搅散避免结块::2 分钟::",
+      "再煮 3 分钟至肉片完全变白关火::3 分钟::肉片变白即熟，久煮会老"
+    ],
+    "nutrition_kcal": "约 260 kcal",
+    "nutrition_protein": "约 14g",
+    "substitutes": [
+      "r-chicken-congee",
+      "r-fish-congee"
+    ],
+    "substituteStaples": [
+      "小米粥",
+      "蒸红薯"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "肉末比肉片更好消化，可直接用肉末代替",
+      "盐要最后放且控量，哺乳期每天食盐不超过 5g",
+      "这是术后恢复期最容易接受的蛋白质+碳水组合"
+    ],
+    "difficulty": "简单",
+    "duration": "45 分钟"
+  },
+  {
+    "id": "r-white-congee",
+    "name": "白粥",
+    "category": "staple",
+    "phaseTags": [
+      "P1",
+      "P2"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "大米 50g",
+      "清水 600ml"
+    ],
+    "steps": [
+      "大米淘洗 2 遍::2 分钟::",
+      "加足量清水，大火煮开并撇去浮沫::5 分钟::浮沫是脏东西要撇掉",
+      "转最小火加盖煮 35 分钟::35 分钟::保持微微冒泡的状态",
+      "期间每 10 分钟搅一次防粘底::10 分钟::",
+      "粥面出现米油、能看到米粒开花即成::2 分钟::"
+    ],
+    "nutrition_kcal": "约 155 kcal",
+    "nutrition_protein": "约 3g",
+    "substitutes": [
+      "r-millet-porridge",
+      "r-soft-noodles"
+    ],
+    "substituteStaples": [
+      "软面条",
+      "蒸蛋羹"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "白粥最没营养，必须搭配蛋、豆腐或瘦肉一起吃",
+      "适合术后第 1–3 天肠胃最弱的时候",
+      "可以加一点点盐提味，也可以加半勺猪油（脂溶性维生素更好吸收，但涨奶期不加）"
+    ],
+    "difficulty": "简单",
+    "duration": "45 分钟"
+  },
+  {
+    "id": "r-vegetable-congee",
+    "name": "蔬菜粥",
+    "category": "staple",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "大米 50g",
+      "胡萝卜 30g",
+      "青菜叶 30g",
+      "清水 600ml"
+    ],
+    "steps": [
+      "胡萝卜切细丁，青菜叶切碎::6 分钟::切得越细越易煮软",
+      "大米淘净加水大火煮开::5 分钟::",
+      "转小火煮 25 分钟至米汤浓稠::25 分钟::",
+      "加入胡萝卜丁再煮 10 分钟::10 分钟::用勺子能压碎即熟",
+      "关火前放青菜碎，焖 2 分钟::2 分钟::青菜久煮会发黄，焖即可"
+    ],
+    "nutrition_kcal": "约 185 kcal",
+    "nutrition_protein": "约 5g",
+    "substitutes": [
+      "r-pumpkin-congee",
+      "r-oat-porridge"
+    ],
+    "substituteStaples": [
+      "小米粥",
+      "软米饭"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "蔬菜粥纤维和维生素都够，适合 P2 之后",
+      "恢复期每天蔬菜要吃到 500g，粥里的量只是一小部分",
+      "腹胀期减少绿叶菜、只留根茎类"
+    ],
+    "difficulty": "简单",
+    "duration": "45 分钟"
+  },
+  {
+    "id": "r-soft-noodles",
+    "name": "清煮软面条",
+    "category": "staple",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "细挂面 80g",
+      "青菜 50g",
+      "清水 800ml"
+    ],
+    "steps": [
+      "锅中加 800ml 水，大火烧开::5 分钟::",
+      "下面条，用筷子拨散::1 分钟::防止粘连",
+      "煮 4 分钟至面条变软::4 分钟::用筷子能轻松夹断即可",
+      "加入焯过水的青菜，再煮 30 秒关火::1 分钟::",
+      "捞出装碗，面上淋 1 勺清汤::1 分钟::"
+    ],
+    "nutrition_kcal": "约 270 kcal",
+    "nutrition_protein": "约 9g",
+    "substitutes": [
+      "r-tomato-egg-noodles",
+      "r-chicken-noodles"
+    ],
+    "substituteStaples": [
+      "小米粥",
+      "软米饭"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "选细面不要选粗面，术后细面更易消化",
+      "面条本身含盐，能少放调料就不放",
+      "煮面水倒掉不要喝，含钠高"
+    ],
+    "difficulty": "简单",
+    "duration": "12 分钟"
+  },
+  {
+    "id": "r-tomato-egg-noodles",
+    "name": "番茄鸡蛋面",
+    "category": "staple",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "细面 80g",
+      "番茄 半个（75g）",
+      "鸡蛋 1 个",
+      "青菜 50g",
+      "盐 1g"
+    ],
+    "steps": [
+      "番茄顶部划十字，热水烫 1 分钟去皮，切小块::5 分钟::去皮口感更好",
+      "锅中少油炒番茄，小火 5 分钟炒出红汁::5 分钟::炒出汁是这碗面的灵魂",
+      "加 400ml 热水煮开::3 分钟::",
+      "下面条煮 4 分钟，最后 1 分钟放入青菜::5 分钟::",
+      "关火后淋入打散的蛋液，静置 30 秒再拌匀::1 分钟::这样蛋是嫩的不是碎渣"
+    ],
+    "nutrition_kcal": "约 330 kcal",
+    "nutrition_protein": "约 13g",
+    "substitutes": [
+      "r-chicken-noodles",
+      "r-soft-noodles"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "蒸红薯"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "番茄的番茄红素加热后吸收更好",
+      "想补蛋白可以加 50g 虾仁或鸡丝",
+      "控油：全程只用 5g 油即可"
+    ],
+    "difficulty": "简单",
+    "duration": "20 分钟"
+  },
+  {
+    "id": "r-chicken-noodles",
+    "name": "鸡汤面",
+    "category": "staple",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "去皮鸡腿肉 60g",
+      "细面 80g",
+      "青菜 50g",
+      "姜 2 片",
+      "盐 1g"
+    ],
+    "steps": [
+      "鸡腿肉冷水下锅，加姜片，水开后煮 12 分钟::12 分钟::撇净浮沫",
+      "捞出鸡肉，晾凉后撕成细丝::5 分钟::撕丝比块更容易入口",
+      "煮鸡的汤撇净表面浮油，留 250ml 清汤::3 分钟::浮油一定要撇掉",
+      "清汤加热水至 400ml，下面条煮 4 分钟::4 分钟::",
+      "最后 1 分钟放青菜和鸡丝，起锅前加盐::2 分钟::"
+    ],
+    "nutrition_kcal": "约 320 kcal",
+    "nutrition_protein": "约 16g",
+    "substitutes": [
+      "r-tomato-egg-noodles",
+      "r-soft-noodles"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥"
+    ],
+    "tabooFlags": [
+      "KB-TAB-THICK-BROTH"
+    ],
+    "tips": [
+      "一定要撇油，否则一碗面下去脂肪就超标",
+      "用去皮鸡腿肉，脂肪比鸡胸多一点但更嫩",
+      "汤里的鸡肉要吃掉，营养在肉里不在汤里"
+    ],
+    "difficulty": "简单",
+    "duration": "30 分钟"
+  },
+  {
+    "id": "r-soft-rice",
+    "name": "软米饭",
+    "category": "staple",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "大米 80g",
+      "清水 110ml"
+    ],
+    "steps": [
+      "大米淘净后沥水，浸泡 30 分钟::30 分钟::泡过米粒开花更快更软",
+      "加水没过米面约 1cm::1 分钟::",
+      "电饭煲按煮饭档，或大火烧开转小火蒸 25 分钟::25 分钟::",
+      "焖 10 分钟后用饭勺打散::10 分钟::焖过的饭不干不硬"
+    ],
+    "nutrition_kcal": "约 230 kcal",
+    "nutrition_protein": "约 5g",
+    "substitutes": [
+      "r-mixed-grain-rice",
+      "r-millet-porridge"
+    ],
+    "substituteStaples": [
+      "小米粥",
+      "蒸红薯"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "术后第 1–2 周吃软饭，第 3 周后逐步过渡到杂粮饭",
+      "搭配足量蔬菜和优质蛋白，别只吃白米饭"
+    ],
+    "difficulty": "简单",
+    "duration": "40 分钟"
+  },
+  {
+    "id": "r-mixed-grain-rice",
+    "name": "杂粮饭",
+    "category": "staple",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "大米 50g",
+      "糙米 20g",
+      "小米 15g",
+      "燕麦 10g",
+      "清水 130ml"
+    ],
+    "steps": [
+      "糙米、小米、燕麦提前浸泡 2 小时::120 分钟::不泡会偏硬",
+      "所有材料混合，加水搅匀::2 分钟::",
+      "电饭煲按杂粮饭档，或先煮开后小火焖 40 分钟::40 分钟::",
+      "焖 15 分钟后打散::15 分钟::",
+      "如果觉得偏硬，可在上层铺几片南瓜或山药一起蒸"
+    ],
+    "nutrition_kcal": "约 260 kcal",
+    "nutrition_protein": "约 7g",
+    "substitutes": [
+      "r-soft-rice",
+      "r-oat-porridge"
+    ],
+    "substituteStaples": [
+      "小米粥",
+      "蒸山药"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "术后 2 周内先别吃粗粮，等肠道恢复再加",
+      "加粗粮必须配足量水和蔬菜，否则加重便秘",
+      "一次加到 20% 粗粮，逐步往上加，别一步到位"
+    ],
+    "difficulty": "简单",
+    "duration": "60 分钟"
+  },
+  {
+    "id": "r-oat-porridge",
+    "name": "燕麦粥",
+    "category": "staple",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "即食燕麦 40g",
+      "牛奶 200ml",
+      "清水 100ml"
+    ],
+    "steps": [
+      "牛奶加清水小火加热到微微冒泡，不要煮沸::5 分钟::沸腾会让奶分层",
+      "倒入燕麦，小火煮 3 分钟并不断搅拌::3 分钟::防止糊底",
+      "关火焖 2 分钟让燕麦吸水膨胀::2 分钟::",
+      "按口味加 5g 坚果碎或半根香蕉::1 分钟::不加糖"
+    ],
+    "nutrition_kcal": "约 250 kcal",
+    "nutrition_protein": "约 11g",
+    "substitutes": [
+      "r-millet-porridge",
+      "r-mixed-grain-rice"
+    ],
+    "substituteStaples": [
+      "蒸红薯",
+      "软米饭"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "即食燕麦比钢切燕麦更适合产后，冲泡即可",
+      "β-葡聚糖有助于降胆固醇和稳定血糖",
+      "乳糖不耐受者把牛奶换成无乳糖奶或豆浆"
+    ],
+    "difficulty": "简单",
+    "duration": "12 分钟"
+  },
+  {
+    "id": "r-steamed-sweet-potato",
+    "name": "蒸红薯",
+    "category": "staple",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "红薯 200g"
+    ],
+    "steps": [
+      "红薯洗净，不去皮::2 分钟::去皮会流失部分纤维",
+      "上锅蒸，水开后中火蒸 25 分钟::25 分钟::",
+      "筷子能轻松插入到底即熟::1 分钟::",
+      "稍凉后剥皮食用，配 1 杯牛奶或 1 个鸡蛋更均衡::2 分钟::"
+    ],
+    "nutrition_kcal": "约 180 kcal",
+    "nutrition_protein": "约 3g",
+    "substitutes": [
+      "r-steamed-yam",
+      "r-steamed-purple-potato"
+    ],
+    "substituteStaples": [
+      "小米粥",
+      "软米饭"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "红薯升糖较快，血糖异常者减到 100g",
+      "蒸比烤更少糖化，也不上火",
+      "吃红薯后主食相应减量，避免叠加超标"
+    ],
+    "difficulty": "简单",
+    "duration": "30 分钟"
+  },
+  {
+    "id": "r-steamed-yam",
+    "name": "蒸山药",
+    "category": "staple",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "铁棍山药 200g"
+    ],
+    "steps": [
+      "山药戴手套去皮，切成 5cm 长段::5 分钟::戴手套防手痒",
+      "摆入蒸屉，水开后中火蒸 20 分钟::20 分钟::",
+      "筷子能轻松插到底即熟::1 分钟::",
+      "可淋 1 勺温牛奶或撒少许枸杞::2 分钟::不加糖"
+    ],
+    "nutrition_kcal": "约 150 kcal",
+    "nutrition_protein": "约 4g",
+    "substitutes": [
+      "r-steamed-sweet-potato",
+      "r-yam-congee"
+    ],
+    "substituteStaples": [
+      "小米粥",
+      "软面条"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "山药养胃，术后胃口差时很合适",
+      "蒸山药配蒸蛋或牛奶是一份完整的加餐"
+    ],
+    "difficulty": "简单",
+    "duration": "28 分钟"
+  },
+  {
+    "id": "r-steamed-purple-potato",
+    "name": "蒸紫薯",
+    "category": "staple",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "紫薯 200g"
+    ],
+    "steps": [
+      "紫薯洗净去皮，切成 2cm 厚的块::6 分钟::",
+      "摆入蒸屉，水开后蒸 25 分钟::25 分钟::",
+      "筷子能轻松插透即熟::1 分钟::",
+      "稍微晾凉后食用::3 分钟::"
+    ],
+    "nutrition_kcal": "约 190 kcal",
+    "nutrition_protein": "约 3g",
+    "substitutes": [
+      "r-steamed-sweet-potato",
+      "r-steamed-yam"
+    ],
+    "substituteStaples": [
+      "小米粥",
+      "燕麦粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "紫薯富含花青素和膳食纤维，产后第 3 周后吃对肠道好",
+      "胀气明显的阶段先少吃",
+      "每天 100–200g 为宜"
+    ],
+    "difficulty": "简单",
+    "duration": "32 分钟"
+  },
+  {
+    "id": "r-mantou",
+    "name": "馒头",
+    "category": "staple",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份（半个）",
+    "ingredients": [
+      "中筋面粉 100g",
+      "温水 55g",
+      "酵母 1g"
+    ],
+    "steps": [
+      "酵母用 35℃ 温水化开，静置 3 分钟::3 分钟::温水不超过 40℃，否则酵母会死",
+      "倒入面粉中揉成光滑面团::8 分钟::揉到面团表面光滑不粘手",
+      "盖保鲜膜发酵 40 分钟至 2 倍大::40 分钟::室温 25℃ 左右，冬天用烤箱发酵模式",
+      "排气揉面 3 分钟，擀成卷再切段::5 分钟::",
+      "二次醒发 20 分钟，冷水上锅蒸 15 分钟::20 分钟::冷水上锅，蒸好关火焖 3 分钟再开盖"
+    ],
+    "nutrition_kcal": "约 110 kcal",
+    "nutrition_protein": "约 3g",
+    "substitutes": [
+      "r-huajuan",
+      "r-soft-rice"
+    ],
+    "substituteStaples": [
+      "小米粥",
+      "蒸红薯"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "自己做不加糖不加添加剂，比外面买的干净",
+      "一次多蒸几个冷冻，随时复热",
+      "复热用蒸锅 8 分钟，微波炉会让馒头变硬"
+    ],
+    "difficulty": "中等",
+    "duration": "90 分钟"
+  },
+  {
+    "id": "r-huajuan",
+    "name": "花卷",
+    "category": "staple",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份（1 个）",
+    "ingredients": [
+      "中筋面粉 120g",
+      "温水 66g",
+      "酵母 1g",
+      "植物油 3g"
+    ],
+    "steps": [
+      "酵母用温水化开，与面粉揉成光滑面团::10 分钟::",
+      "发酵 40 分钟至 2 倍大::40 分钟::",
+      "擀成长方形薄片，刷薄油，撒少许盐，切成 5 条::5 分钟::",
+      "两条一组叠起，用筷子从中间压出花形，卷起成型::6 分钟::",
+      "二次醒发 20 分钟，冷水上锅蒸 15 分钟，关火焖 3 分钟::20 分钟::"
+    ],
+    "nutrition_kcal": "约 150 kcal",
+    "nutrition_protein": "约 4g",
+    "substitutes": [
+      "r-mantou",
+      "r-soft-rice"
+    ],
+    "substituteStaples": [
+      "小米粥",
+      "蒸南瓜"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "花卷比馒头更松软，胃不舒服时更容易接受",
+      "油只刷薄薄一层，别贪多"
+    ],
+    "difficulty": "中等",
+    "duration": "95 分钟"
+  },
+  {
+    "id": "r-pork-cabbage-dumpling",
+    "name": "白菜猪肉蒸饺",
+    "category": "staple",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份（8 个）",
+    "ingredients": [
+      "猪肉末 120g",
+      "白菜 150g",
+      "饺子皮 20 张",
+      "姜末 5g",
+      "香油 3g",
+      "盐 1.5g"
+    ],
+    "steps": [
+      "白菜剁碎加 1g 盐腌 10 分钟，挤干水分::10 分钟::挤水是为了不出汤",
+      "肉末加姜末、盐 0.5g、3g 清水搅上劲，拌入白菜::5 分钟::朝一个方向搅到发黏",
+      "淋入香油拌匀::1 分钟::香油最后放能锁住水分",
+      "包成饺子，摆在刷油的蒸屉上::12 分钟::",
+      "水开后中火蒸 12 分钟::12 分钟::关火焖 2 分钟再揭盖"
+    ],
+    "nutrition_kcal": "约 320 kcal",
+    "nutrition_protein": "约 16g",
+    "substitutes": [
+      "r-chicken-dumpling",
+      "r-mantou"
+    ],
+    "substituteStaples": [
+      "小米粥",
+      "蒸红薯"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "白菜水分大，一定要挤干，否则一蒸就破皮",
+      "一次多包些生冻，随时蒸",
+      "蒸饺比水饺油少，更适合月子期"
+    ],
+    "difficulty": "中等",
+    "duration": "50 分钟"
+  },
+  {
+    "id": "r-egg-fried-rice",
+    "name": "蛋炒饭",
+    "category": "staple",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "隔夜米饭 200g",
+      "鸡蛋 2 个",
+      "胡萝卜 30g",
+      "青豆 30g",
+      "植物油 8g",
+      "盐 1g"
+    ],
+    "steps": [
+      "隔夜饭用手抓散，米粒粒粒分开::3 分钟::新煮的米饭太湿，炒出来会结团",
+      "鸡蛋打散，锅热后倒油炒成蛋块盛出::3 分钟::蛋液下锅不要立刻搅，等边缘凝固再推",
+      "锅中补少许油，下胡萝卜丁青豆炒 2 分钟::2 分钟::",
+      "倒入米饭大火翻炒 3 分钟，用锅铲压散米团::3 分钟::",
+      "倒回鸡蛋炒匀，加盐，出锅前撒几滴香油::2 分钟::"
+    ],
+    "nutrition_kcal": "约 400 kcal",
+    "nutrition_protein": "约 13g",
+    "substitutes": [
+      "r-chicken-fried-rice",
+      "r-soft-rice"
+    ],
+    "substituteStaples": [
+      "蒸红薯",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "蛋炒饭要用隔夜饭，新米饭水分太多",
+      "油量控制在 8g（约 1 汤匙）",
+      "P3 之后胃功能恢复才可以吃炒的"
+    ],
+    "difficulty": "简单",
+    "duration": "15 分钟"
+  },
+  {
+    "id": "r-red-date-millet-congee",
+    "name": "红枣小米粥",
+    "category": "staple",
+    "phaseTags": [
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "小米 50g",
+      "红枣 3 颗（去核）",
+      "清水 550ml"
+    ],
+    "steps": [
+      "红枣温水泡 10 分钟后去核切片::10 分钟::去核不上火也减少糖",
+      "小米淘净，与红枣一起下锅大火煮开::5 分钟::",
+      "转小火煮 25 分钟至浓稠::25 分钟::",
+      "关火焖 5 分钟::5 分钟::"
+    ],
+    "nutrition_kcal": "约 210 kcal",
+    "nutrition_protein": "约 4g",
+    "substitutes": [
+      "r-millet-porridge",
+      "r-yam-congee"
+    ],
+    "substituteStaples": [
+      "蒸红薯",
+      "软米饭"
+    ],
+    "tabooFlags": [
+      "KB-ING-RED-DATE"
+    ],
+    "tips": [
+      "红枣每天不超过 5 颗，糖分偏高",
+      "上火、口腔溃疡、血糖高的时候不要喝这碗粥",
+      "红枣的补铁效果被高估了，真正缺铁要靠动物血和红肉"
+    ],
+    "difficulty": "简单",
+    "duration": "40 分钟"
+  },
+  {
+    "id": "r-corn-pumpkin-congee",
+    "name": "玉米南瓜粥",
+    "category": "staple",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "甜玉米 1 根（200g）",
+      "南瓜 100g",
+      "大米 40g",
+      "清水 650ml"
+    ],
+    "steps": [
+      "玉米剥粒，留玉米须（一起煮更香）::5 分钟::",
+      "南瓜切小块::3 分钟::",
+      "大米淘净，与玉米粒、南瓜一起下锅，大火煮开::5 分钟::",
+      "转小火煮 30 分钟至食材软烂::30 分钟::",
+      "用勺子压碎部分南瓜搅匀，关火焖 3 分钟::3 分钟::"
+    ],
+    "nutrition_kcal": "约 215 kcal",
+    "nutrition_protein": "约 6g",
+    "substitutes": [
+      "r-pumpkin-congee",
+      "r-millet-porridge"
+    ],
+    "substituteStaples": [
+      "蒸红薯",
+      "软面条"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "甜玉米是主食不是蔬菜，算进主食量里",
+      "膳食纤维和钾都足，对便秘和水肿友好",
+      "玉米须煮水喝有轻微利尿作用，产后水肿可以适量喝"
+    ],
+    "difficulty": "简单",
+    "duration": "45 分钟"
+  },
+  {
+    "id": "r-lotus-root-congee",
+    "name": "莲藕粥",
+    "category": "staple",
+    "phaseTags": [
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "莲藕 100g",
+      "大米 50g",
+      "清水 600ml"
+    ],
+    "steps": [
+      "莲藕去皮切 1cm 小丁，泡水防氧化::8 分钟::",
+      "大米淘净，加水大火煮开::5 分钟::",
+      "转小火煮 25 分钟::25 分钟::",
+      "加入藕丁煮 15 分钟至能用勺子压碎::15 分钟::",
+      "关火焖 5 分钟::5 分钟::"
+    ],
+    "nutrition_kcal": "约 200 kcal",
+    "nutrition_protein": "约 4g",
+    "substitutes": [
+      "r-millet-porridge",
+      "r-yam-congee"
+    ],
+    "substituteStaples": [
+      "蒸山药",
+      "软米饭"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "莲藕补铁效果一般，但膳食纤维丰富",
+      "适合 P5 之后肠道功能稳定时吃",
+      "产后第 1–2 周不建议，纤维太多易胀气"
+    ],
+    "difficulty": "简单",
+    "duration": "50 分钟"
+  },
+  {
+    "id": "r-chicken-congee",
+    "name": "香菇鸡丝粥",
+    "category": "staple",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "鸡腿肉 60g",
+      "干香菇 2 朵",
+      "大米 50g",
+      "姜 2 片",
+      "清水 650ml"
+    ],
+    "steps": [
+      "香菇泡发 30 分钟切片，泡菇水留用::30 分钟::",
+      "鸡腿肉冷水下锅，加姜片煮 10 分钟，捞出撕丝::12 分钟::",
+      "大米加水和泡菇水大火煮开，转小火煮 25 分钟::25 分钟::",
+      "加香菇片再煮 8 分钟::8 分钟::",
+      "下鸡丝，加盐搅匀关火::2 分钟::"
+    ],
+    "nutrition_kcal": "约 270 kcal",
+    "nutrition_protein": "约 16g",
+    "substitutes": [
+      "r-meat-congee",
+      "r-fish-congee",
+      "r-millet-porridge"
+    ],
+    "substituteStaples": [
+      "蒸红薯",
+      "软米饭"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "鸡丝粥蛋白质够、口感软，是很好的产后正餐",
+      "泡菇水代替清水，鲜味翻倍",
+      "盐要少放"
+    ],
+    "difficulty": "简单",
+    "duration": "80 分钟"
+  },
+  {
+    "id": "r-fish-congee",
+    "name": "鱼肉粥",
+    "category": "staple",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "龙利鱼 80g",
+      "大米 50g",
+      "姜 3 片",
+      "青菜 30g",
+      "盐 1g",
+      "清水 650ml"
+    ],
+    "steps": [
+      "龙利鱼去皮去刺切小丁::5 分钟::",
+      "大米淘净，加水与姜片大火煮开::5 分钟::",
+      "转小火煮 30 分钟至米汤浓稠::30 分钟::",
+      "下鱼丁煮 3 分钟至变白::3 分钟::鱼丁一变色就熟",
+      "加青菜煮 1 分钟，加盐关火::2 分钟::"
+    ],
+    "nutrition_kcal": "约 240 kcal",
+    "nutrition_protein": "约 18g",
+    "substitutes": [
+      "r-meat-congee",
+      "r-chicken-congee",
+      "r-millet-porridge"
+    ],
+    "substituteStaples": [
+      "蒸红薯",
+      "软米饭"
+    ],
+    "tabooFlags": [
+      "KB-TAB-HIGH-MERCURY-FISH"
+    ],
+    "tips": [
+      "鱼肉粥低脂高蛋白，是体重管理期的好选择",
+      "选低汞鱼，避开金枪鱼、鲨鱼、剑鱼",
+      "鱼一定要确认无刺"
+    ],
+    "difficulty": "简单",
+    "duration": "45 分钟"
+  },
+  {
+    "id": "r-chicken-dumpling",
+    "name": "鸡肉白菜蒸饺",
+    "category": "staple",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份（8 个）",
+    "ingredients": [
+      "鸡胸肉末 120g",
+      "白菜 150g",
+      "姜末 5g",
+      "香油 3g",
+      "盐 1.5g",
+      "饺子皮 20 张"
+    ],
+    "steps": [
+      "白菜剁碎加盐腌 10 分钟，挤干水分::10 分钟::",
+      "鸡肉末加姜末、盐和 15ml 水，同向搅至发黏::6 分钟::",
+      "拌入白菜碎和香油::2 分钟::",
+      "包成饺子摆在刷油的蒸屉上::12 分钟::",
+      "水开后中火蒸 12 分钟，关火焖 2 分钟::12 分钟::"
+    ],
+    "nutrition_kcal": "约 300 kcal",
+    "nutrition_protein": "约 20g",
+    "substitutes": [
+      "r-pork-cabbage-dumpling",
+      "r-mantou",
+      "r-chicken-congee"
+    ],
+    "substituteStaples": [
+      "小米粥",
+      "蒸红薯"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "鸡胸肉做馅比猪肉更清爽低脂",
+      "蒸饺比水饺少油，月子期更合适",
+      "一次多包些生冻，随时蒸 12 分钟"
+    ],
+    "difficulty": "中等",
+    "duration": "55 分钟"
+  },
+  {
+    "id": "r-chicken-fried-rice",
+    "name": "鸡丝炒饭",
+    "category": "staple",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "隔夜米饭 200g",
+      "鸡胸肉 80g",
+      "鸡蛋 1 个",
+      "胡萝卜 30g",
+      "青豆 30g",
+      "植物油 8g",
+      "盐 1g"
+    ],
+    "steps": [
+      "鸡胸肉切丝，加生抽淀粉腌 10 分钟::10 分钟::",
+      "鸡蛋打散，锅热后炒成蛋块盛出::3 分钟::",
+      "锅内下鸡丝炒 2 分钟至变白盛出::2 分钟::",
+      "下胡萝卜青豆炒 2 分钟，倒入米饭大火炒 3 分钟并压散::5 分钟::",
+      "倒回鸡蛋和鸡丝，加盐炒匀出锅::2 分钟::"
+    ],
+    "nutrition_kcal": "约 380 kcal",
+    "nutrition_protein": "约 22g",
+    "substitutes": [
+      "r-egg-fried-rice",
+      "r-chicken-congee",
+      "r-soft-rice"
+    ],
+    "substituteStaples": [
+      "蒸红薯",
+      "蔬菜汤"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "鸡胸低脂高蛋白，是炒饭里的最优选",
+      "一定要用隔夜饭，新饭会结团",
+      "P3 之后胃功能恢复再吃炒的"
+    ],
+    "difficulty": "简单",
+    "duration": "30 分钟"
+  },
+  {
+    "id": "r-egg-yolk-congee",
+    "name": "蛋黄小米粥",
+    "category": "staple",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "小米 50g",
+      "熟蛋黄 1 个",
+      "清水 550ml"
+    ],
+    "steps": [
+      "小米淘洗干净，冷水泡 20 分钟::20 分钟::",
+      "鸡蛋冷水下锅煮 8 分钟，取出剥壳只取蛋黄::8 分钟::全熟，蛋黄要压碎",
+      "小米加清水小火煮 25 分钟至浓稠::25 分钟::",
+      "压碎的蛋黄拌入粥中搅匀::1 分钟::蛋黄遇热会结小颗粒，压得越细越均匀",
+      "再煮 1 分钟关火::1 分钟::"
+    ],
+    "nutrition_kcal": "约 215 kcal",
+    "nutrition_protein": "约 7g",
+    "substitutes": [
+      "r-millet-porridge",
+      "r-pumpkin-congee",
+      "r-yam-congee"
+    ],
+    "substituteStaples": [
+      "软面条",
+      "蒸蛋羹"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "只取蛋黄不取蛋白，胆固醇更低、口感更顺",
+      "这是术后胃口最差时的优质蛋白来源",
+      "蛋黄里的卵磷脂和维A、D 对恢复都有帮助"
+    ],
+    "difficulty": "简单",
+    "duration": "40 分钟"
+  },
+  {
+    "id": "r-fish-milk-congee",
+    "name": "鳕鱼牛奶粥",
+    "category": "staple",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "鳕鱼 50g",
+      "大米 50g",
+      "纯牛奶 150ml",
+      "清水 400ml",
+      "姜 2 片"
+    ],
+    "steps": [
+      "鳕鱼去皮去刺，加姜片腌 8 分钟::8 分钟::",
+      "大米淘净，加清水和姜片大火煮开，转小火煮 25 分钟::25 分钟::",
+      "鱼肉剁成细泥，去掉姜片::4 分钟::",
+      "倒入牛奶和鱼泥，小火再煮 5 分钟并不断搅拌::5 分钟::边煮边搅才不糊底不结块",
+      "加少许盐调味关火::1 分钟::"
+    ],
+    "nutrition_kcal": "约 275 kcal",
+    "nutrition_protein": "约 17g",
+    "substitutes": [
+      "r-fish-congee",
+      "r-chicken-congee",
+      "r-millet-porridge"
+    ],
+    "substituteStaples": [
+      "蒸蛋羹",
+      "蒸南瓜"
+    ],
+    "tabooFlags": [
+      "KB-TAB-HIGH-MERCURY-FISH",
+      "KB-TAB-RAW-FOOD"
+    ],
+    "tips": [
+      "鱼+奶+米，术后一天就凑齐蛋白、钙和碳水",
+      "低汞鱼，哺乳期安全",
+      "乳糖不耐受者把牛奶换成无乳糖奶"
+    ],
+    "difficulty": "简单",
+    "duration": "45 分钟"
+  },
+  {
+    "id": "r-chicken-millet-congee",
+    "name": "鸡肉小米粥",
+    "category": "staple",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "小米 50g::约 1 小碗; 鸡胸肉 40g::适量; 姜 2 片::适量; 清水 650ml::适量",
+    "steps": "小米淘洗两遍，冷水浸泡 15 分钟::15 分钟::泡过的小米更容易煮出米油; 鸡胸肉去筋膜切小丁，用少许淀粉抓匀::5 分钟::抓浆后肉不柴; 锅中加水烧开，下姜片和小米，搅拌 3 分钟::5 分钟::小米容易沉底，要不停搅; 转小火熬 20 分钟，中途加一次热水::20 分钟::一次加够水，中途加水会变稀; 放入鸡丁再煮 5 分钟，关火焖 3 分钟::8 分钟::鸡丁嫩一点更好消化",
+    "nutrition_kcal": "约 235 kcal",
+    "nutrition_protein": "约 15g",
+    "substitutes": [
+      "r-meat-congee",
+      "r-fish-congee",
+      "r-chicken-congee"
+    ],
+    "substituteStaples": [
+      "蒸山药",
+      "蒸红薯",
+      "软米饭"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "小米养胃，产后胃口差时的首选主食",
+      "想更补就换成排骨汤底，但汤要撇净浮油"
+    ],
+    "difficulty": "简单",
+    "duration": "40 分钟"
+  },
+  {
+    "id": "r-cod-mousse-congee",
+    "name": "鳕鱼泥粥",
+    "category": "staple",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "鳕鱼 50g::适量; 大米 45g::适量; 姜 2 片::适量; 清水 650ml::适量",
+    "steps": "鳕鱼解冻后用姜片腌 5 分钟去腥::5 分钟::姜能去腥，也能暖胃; 大米洗净，加水大火烧开转小火::5 分钟::米水比例约 1:12; 小火熬 25 分钟至米粒开花::25 分钟::中途搅拌一次防糊底; 鳕鱼蒸 5 分钟后压成细泥::8 分钟::一定要检查有无小刺; 把鱼泥拌进粥里，再煮 2 分钟::2 分钟::不煮太久，鱼肉会散",
+    "nutrition_kcal": "约 210 kcal",
+    "nutrition_protein": "约 14g",
+    "substitutes": [
+      "r-fish-congee",
+      "r-fish-milk-congee",
+      "r-meat-congee"
+    ],
+    "substituteStaples": [
+      "蒸山药",
+      "蒸紫薯",
+      "软米饭"
+    ],
+    "tabooFlags": [
+      "KB-TAB-RAW-FOOD"
+    ],
+    "tips": [
+      "鳕鱼低汞高蛋白，是剖宫产恢复期最推荐的鱼",
+      "深海鱼每周 2–3 次即可，不用天天吃"
+    ],
+    "difficulty": "简单",
+    "duration": "40 分钟"
+  },
+  {
+    "id": "r-pumpkin-egg-congee",
+    "name": "南瓜蛋花小米粥",
+    "category": "staple",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "小米 45g::适量; 南瓜 80g::适量; 鸡蛋 1 个::适量; 清水 650ml::适量",
+    "steps": "南瓜去皮切小丁::6 分钟::切丁更容易煮化; 小米淘净，加水与南瓜同煮::5 分钟::南瓜的甜味会融进粥里; 大火烧开转小火熬 25 分钟::25 分钟::熬到南瓜完全化开; 鸡蛋打散，沿着锅边缓缓淋入，边淋边搅::2 分钟::这样才有蛋花不会成块; 再煮 1 分钟关火::1 分钟::别久煮，蛋花会老",
+    "nutrition_kcal": "约 230 kcal",
+    "nutrition_protein": "约 9g",
+    "substitutes": [
+      "r-pumpkin-congee",
+      "r-egg-yolk-congee",
+      "r-millet-porridge"
+    ],
+    "substituteStaples": [
+      "蒸山药",
+      "软米饭"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "一锅同时解决主食 + 蛋白 + 蔬菜，胃口差时最省力",
+      "南瓜升糖偏快，糖尿病妈妈要控量"
+    ],
+    "difficulty": "简单",
+    "duration": "35 分钟"
+  },
+  {
+    "id": "r-veg-soft-noodles",
+    "name": "青菜软面条",
+    "category": "staple",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "挂面 60g::适量; 小白菜 100g::适量; 鸡胸肉 30g::切丝; 香油 2g::几滴; 清水 600ml::适量",
+    "steps": "挂面折成两段，冷水泡 10 分钟::10 分钟::折断更容易煮软不坨; 锅中水烧开，先下鸡丝汆 2 分钟::3 分钟::肉丝汆熟再下面; 下挂面，用筷子拨散::3 分钟::别让面粘在锅底; 小火煮 5 分钟至无硬芯::5 分钟::剖宫产前几天要煮到软烂; 最后放小白菜烫 1 分钟，捞出沥水，淋香油::3 分钟::菜单独焯，不在面汤里煮更清爽",
+    "nutrition_kcal": "约 275 kcal",
+    "nutrition_protein": "约 14g",
+    "substitutes": [
+      "r-soft-noodles",
+      "r-tomato-egg-noodles",
+      "r-chicken-noodles"
+    ],
+    "substituteStaples": [],
+    "tabooFlags": [],
+    "tips": [
+      "面煮软一点，汤别太多，产后腹胀会舒服很多",
+      "想加汤就单独盛一碗清汤，别把面泡在汤里"
+    ],
+    "difficulty": "简单",
+    "duration": "25 分钟"
+  },
+  {
+    "id": "r-black-rice-yam-congee",
+    "name": "黑米山药粥",
+    "category": "staple",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "黑米 40g::适量; 山药 100g::适量; 红枣 2 颗::去核，可省; 清水 700ml::适量",
+    "steps": "黑米提前用清水泡 2 小时以上::2 小时::不泡煮不烂，这一步别省; 山药去皮切小块，泡在清水中防氧化::8 分钟::山药去皮时手会痒，戴手套; 黑米加 700ml 水大火烧开，转小火熬 30 分钟::30 分钟::熬到米粒开花; 放入山药继续熬 15 分钟::15 分钟::山药后放，保持完整口感; 关火焖 5 分钟，红枣去核点缀::5 分钟::红枣每天不超过 3 颗",
+    "nutrition_kcal": "约 245 kcal",
+    "nutrition_protein": "约 5g",
+    "substitutes": [
+      "r-mixed-grain-rice",
+      "r-oat-porridge",
+      "r-millet-porridge"
+    ],
+    "substituteStaples": [
+      "水煮蛋",
+      "蒸蛋羹"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "黑米是全谷物，膳食纤维和花青素都比白米高，产后便秘友好",
+      "粗粮要煮到软烂，不然伤口恢复期容易腹胀"
+    ],
+    "difficulty": "简单",
+    "duration": "50 分钟"
+  },
+  {
+    "id": "r-oat-milk-porridge",
+    "name": "燕麦牛奶粥",
+    "category": "staple",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "即食燕麦片 40g::适量; 纯牛奶 200ml::适量; 清水 100ml::适量; 核桃仁 10g::可省",
+    "steps": "牛奶加清水倒入小锅，小火加热::4 分钟::别用大火，牛奶容易糊底; 燕麦片缓缓倒入，边倒边搅::2 分钟::一次倒太多会结块; 小火煮 3 分钟至浓稠，关火焖 3 分钟::6 分钟::焖过的燕麦更软滑; 撒上核桃碎，温热食用::1 分钟::坚果一天不超过 10–20g",
+    "nutrition_kcal": "约 260 kcal",
+    "nutrition_protein": "约 12g",
+    "substitutes": [
+      "r-oat-porridge",
+      "r-millet-porridge",
+      "r-yam-milk"
+    ],
+    "substituteStaples": [
+      "水煮蛋",
+      "蒸蛋羹"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "燕麦的 β-葡聚糖能降胆固醇、稳住血糖，产后减脂期很友好",
+      "选「原味纯燕麦片」，不要买甜味的即冲麦片"
+    ],
+    "difficulty": "简单",
+    "duration": "12 分钟"
+  },
+  {
+    "id": "r-quinoa-rice",
+    "name": "藜麦饭",
+    "category": "staple",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "藜麦 50g::适量; 大米 30g::适量; 清水 600ml::适量",
+    "steps": "藜麦洗净，冷水浸泡 30 分钟::30 分钟::泡过更好煮，口感不涩; 藜麦与大米一起下电饭锅，加水按平时量即可::2 分钟::藜麦吸水比大米少，水要比平时少一点; 按正常煮饭程序焖煮::35 分钟::也可以用蒸锅代替电饭锅; 开盖撒松、用饭勺拨散::3 分钟::藜麦会结团，焖好后先拨散",
+    "nutrition_kcal": "约 270 kcal",
+    "nutrition_protein": "约 9g",
+    "substitutes": [
+      "r-mixed-grain-rice",
+      "r-brown-rice-millet",
+      "r-purple-potato-mixed-rice"
+    ],
+    "substituteStaples": [
+      "清蒸鲈鱼",
+      "白灼鸡胸肉丝",
+      "番茄炖牛腩"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "藜麦是完全蛋白，氨基酸比例接近人体需要，替代部分米饭很划算",
+      "第一次吃从小半碗开始，观察肠胃反应"
+    ],
+    "difficulty": "简单",
+    "duration": "45 分钟"
+  },
+  {
+    "id": "r-purple-potato-mixed-rice",
+    "name": "紫薯杂粮饭",
+    "category": "staple",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "紫薯 100g::适量; 大米 40g::适量; 小米 20g::适量; 清水 600ml::适量",
+    "steps": "紫薯去皮切 1cm 小丁::8 分钟::切小一点才熟得均匀; 大米、小米淘洗干净::3 分钟::粗细粮一起煮，粗细搭配; 所有材料加清水入电饭锅::2 分钟::水量比平时略少，紫薯会出水; 按正常程序焖熟，开盖拨散::35 分钟::焖好后用饭勺把紫薯压散",
+    "nutrition_kcal": "约 265 kcal",
+    "nutrition_protein": "约 7g",
+    "substitutes": [
+      "r-mixed-grain-rice",
+      "r-steamed-purple-potato",
+      "r-quinoa-rice"
+    ],
+    "substituteStaples": [
+      "香菇蒸鸡",
+      "清蒸鲈鱼",
+      "蒜蓉西兰花"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "粗细粮 2:1 搭配，血糖更平稳、肠道更舒服",
+      "紫薯别吃太多，容易胀气，一次 100g 足够"
+    ],
+    "difficulty": "简单",
+    "duration": "45 分钟"
+  },
+  {
+    "id": "r-cornmeal-congee",
+    "name": "玉米面粥",
+    "category": "staple",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "玉米面 50g::适量; 清水 700ml::适量; 鸡蛋 1 个::可选",
+    "steps": "玉米面用冷水调成稀糊，静置 5 分钟::5 分钟::先调糊再下锅，才不会结块; 锅中水烧开，缓缓倒入玉米面糊，边倒边搅::3 分钟::倒慢一点，汤才够稠; 小火煮 15 分钟，不停搅拌防糊底::15 分钟::玉米面容易沉底; 想要更细腻可以打一个鸡蛋进去::2 分钟::蛋液能增加稠度和蛋白",
+    "nutrition_kcal": "约 200 kcal",
+    "nutrition_protein": "约 7g",
+    "substitutes": [
+      "r-millet-porridge",
+      "r-oat-porridge",
+      "r-vegetable-congee"
+    ],
+    "substituteStaples": [
+      "蒸蛋羹",
+      "水煮蛋"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "玉米面是带皮粗粮，膳食纤维比白粥高很多",
+      "第一次喝建议熬久一点，太稠可以多加水"
+    ],
+    "difficulty": "简单",
+    "duration": "25 分钟"
+  },
+  {
+    "id": "r-brown-rice-millet",
+    "name": "糙米小米饭",
+    "category": "staple",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "糙米 40g::适量; 小米 20g::适量; 大米 20g::适量; 清水 620ml::适量",
+    "steps": "糙米提前泡 1 小时，小米和大米洗净::60 分钟::糙米不泡很难煮软; 三种米混合，倒入电饭锅::2 分钟::粗细按 2:1 搭配; 加水后轻按两下，让米粒均匀吸水::1 分钟::不要反复搅，糙米容易碎; 煮好后焖 10 分钟再开盖拨散::10 分钟::焖过口感更均匀",
+    "nutrition_kcal": "约 260 kcal",
+    "nutrition_protein": "约 7g",
+    "substitutes": [
+      "r-quinoa-rice",
+      "r-mixed-grain-rice",
+      "r-purple-potato-mixed-rice"
+    ],
+    "substituteStaples": [
+      "清蒸鲈鱼",
+      "蒸牛肉丸",
+      "清炒油菜"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "糙米保留了胚芽，B 族维生素比白米多",
+      "糙米纤维高，产后便秘和血糖控制都靠它"
+    ],
+    "difficulty": "简单",
+    "duration": "50 分钟"
+  },
+  {
+    "id": "r-black-bean-congee",
+    "name": "黑豆粥",
+    "category": "staple",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "黑豆 40g::适量; 大米 30g::适量; 清水 700ml::适量",
+    "steps": "黑豆提前泡 2 小时（或用温水泡一夜）::2 小时::泡豆能让豆子软得更快; 锅中加水烧开，下黑豆小火煮 30 分钟::30 分钟::豆子要煮到能用勺子压碎; 加大米继续煮 20 分钟至浓稠::20 分钟::米汤浓稠时膳食纤维更好; 关火焖 5 分钟::5 分钟::喜欢的话可以加一点点红枣",
+    "nutrition_kcal": "约 235 kcal",
+    "nutrition_protein": "约 12g",
+    "substitutes": [
+      "r-millet-porridge",
+      "r-black-rice-yam-congee",
+      "r-vegetable-congee"
+    ],
+    "substituteStaples": [
+      "水煮蛋",
+      "蒸蛋羹"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "黑豆是植物蛋白 + 铁 + 膳食纤维的组合，产后补铁可以搭红肉一起吃",
+      "豆类容易胀气，第一次少量试，喝水配着喝"
+    ],
+    "difficulty": "简单",
+    "duration": "55 分钟"
+  },
+  {
+    "id": "r-cornmeal-cake",
+    "name": "玉米面窝头",
+    "category": "staple",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "玉米面 100g::适量; 面粉 50g::适量; 酵母 2g::适量; 温水 130ml::适量",
+    "steps": "玉米面和面粉混合，加酵母::3 分钟::玉米面吸水差，比例别超过 2:1; 分次加温水，揉成软面团::8 分钟::面团按下去能缓慢回弹即可; 盖湿布发酵至两倍大::40 分钟::温度 30℃ 左右发酵最快; 排气后团成窝头，上锅蒸 25 分钟::25 分钟::冷水上锅，蒸足时间避免夹生; 关火焖 5 分钟再取出::5 分钟::避免骤冷回缩",
+    "nutrition_kcal": "约 245 kcal",
+    "nutrition_protein": "约 7g",
+    "substitutes": [
+      "r-mantou",
+      "r-huajuan",
+      "r-millet-steam-cake"
+    ],
+    "substituteStaples": [
+      "清蒸鲈鱼",
+      "白灼鸡胸肉丝",
+      "蒸蛋羹"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "粗粮主食做出来更顶饱，产后容易饿的人可以把一部分米饭换成它",
+      "第一次做别追求造型，圆的就行"
+    ],
+    "difficulty": "简单",
+    "duration": "80 分钟"
+  },
+  {
+    "id": "r-lamb-millet-congee",
+    "name": "羊肉小米粥",
+    "category": "staple",
+    "phaseTags": [
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "小米 50g::适量; 羊腿肉 80g::切末; 姜丝 少许::适量; 清水 800ml::适量",
+    "steps": "羊肉末加姜丝腌 10 分钟::10 分钟::腌过再煮没有腥味; 小米淘洗干净，冷水下锅大火烧开::6 分钟::小米要一次淘够，别反复搓; 转小火熬 30 分钟，中途搅拌防粘底::30 分钟::熬到米油浮起; 放入腌好的羊肉末继续煮 15 分钟::15 分钟::肉末最后放，口感更嫩; 关火焖 5 分钟再喝::5 分钟::焖过的粥更稠更香",
+    "nutrition_kcal": "约 275 kcal",
+    "nutrition_protein": "约 14g",
+    "substitutes": [
+      "r-millet-porridge",
+      "r-yam-congee",
+      "r-chicken-millet-congee"
+    ],
+    "substituteStaples": [
+      "水煮蛋",
+      "蒸蛋羹"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "小米养胃，羊肉温补，一碗粥同时解决「气血虚」和「消化弱」",
+      "第一次喝别超过半碗，观察肠胃反应"
+    ],
+    "difficulty": "简单",
+    "duration": "60 分钟"
+  },
+  {
+    "id": "r-rice-water",
+    "name": "米汤",
+    "category": "staple",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "大米 30g::适量; 清水 700ml::适量",
+    "steps": "大米淘洗 2 遍，加清水浸泡 30 分钟::30 分钟::泡过更好出米油; 大火烧开转小火熬 40 分钟::40 分钟::全程小火，汤才清; 用勺子撇去表面浮沫::2 分钟::浮沫撇掉口感更顺; 关火焖 5 分钟，只取上层清汤::5 分钟::米油层留着最有营养",
+    "nutrition_kcal": "约 90 kcal",
+    "nutrition_protein": "约 2g",
+    "substitutes": [
+      "r-rice-paste",
+      "r-pumpkin-paste",
+      "r-vegetable-rice-soup"
+    ],
+    "substituteStaples": [],
+    "tabooFlags": [],
+    "tips": [
+      "术后排气前的第一口食物，米汤最好吸收，不胀气",
+      "只喝上层清汤，米粒别嚼"
+    ],
+    "difficulty": "简单",
+    "duration": "75 分钟"
+  },
+  {
+    "id": "r-rice-paste",
+    "name": "稀米糊",
+    "category": "staple",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "大米 30g::适量; 清水 500ml::适量",
+    "steps": "大米淘净，冷水下锅大火烧开::6 分钟::水一次加够; 转小火熬 30 分钟至米粒开花::30 分钟::中间搅拌防粘底; 用勺背把米粒压碎成糊::5 分钟::压得越细越好消化; 太稠就加温水调稀，小火加热到微微冒泡::5 分钟::月子里一次喝 150ml 左右",
+    "nutrition_kcal": "约 130 kcal",
+    "nutrition_protein": "约 3g",
+    "substitutes": [
+      "r-rice-water",
+      "r-pumpkin-paste",
+      "r-carrot-paste"
+    ],
+    "substituteStaples": [],
+    "tabooFlags": [],
+    "tips": [
+      "比白粥好消化得多，胃口差的时候先喝米糊",
+      "米糊养胃，产后第 2–4 天很合适"
+    ],
+    "difficulty": "简单",
+    "duration": "50 分钟"
+  },
+  {
+    "id": "r-pumpkin-paste",
+    "name": "南瓜米糊",
+    "category": "staple",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "大米 25g::适量; 南瓜 80g::切小块; 清水 550ml::适量",
+    "steps": "南瓜去皮切小块，上锅蒸 12 分钟至软烂::14 分钟::南瓜必须蒸到一压就碎; 大米加清水熬成稀米糊::35 分钟::米糊打底，南瓜增甜; 南瓜压成泥倒进米糊搅匀::4 分钟::搅到没有颗粒; 小火煮 3 分钟至微微冒泡::3 分钟::别煮沸，糊容易焦",
+    "nutrition_kcal": "约 165 kcal",
+    "nutrition_protein": "约 4g",
+    "substitutes": [
+      "r-rice-paste",
+      "r-carrot-paste",
+      "r-pumpkin-puree"
+    ],
+    "substituteStaples": [],
+    "tabooFlags": [],
+    "tips": [
+      "南瓜的果胶能帮助产后排便，比白米糊更适合",
+      "天然甜味，不用加糖"
+    ],
+    "difficulty": "简单",
+    "duration": "55 分钟"
+  },
+  {
+    "id": "r-carrot-paste",
+    "name": "胡萝卜米糊",
+    "category": "staple",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "大米 25g::适量; 胡萝卜 80g::切小块; 清水 550ml::适量",
+    "steps": "胡萝卜去皮切小块，蒸 12 分钟::14 分钟::胡萝卜要蒸透才化得开; 大米加清水熬成稀米糊::35 分钟::米糊熬到米油浮起; 胡萝卜压泥拌入米糊::4 分钟::压细一点更好消化; 小火煮 3 分钟::3 分钟::关火焖 2 分钟更稠",
+    "nutrition_kcal": "约 160 kcal",
+    "nutrition_protein": "约 4g",
+    "substitutes": [
+      "r-pumpkin-paste",
+      "r-rice-paste",
+      "r-pumpkin-egg-congee"
+    ],
+    "substituteStaples": [],
+    "tabooFlags": [],
+    "tips": [
+      "胡萝卜的β-胡萝卜素在油脂里吸收更好，配一点汤里的油更佳",
+      "产后眼睛干涩、便秘时每天喝一次"
+    ],
+    "difficulty": "简单",
+    "duration": "55 分钟"
+  },
+  {
+    "id": "r-potato-puree",
+    "name": "土豆泥",
+    "category": "staple",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "土豆 150g::适量; 清水 适量::适量; 牛奶 30ml::D4 起可加",
+    "steps": "土豆去皮切薄片，上锅蒸 20 分钟::22 分钟::土豆要蒸到能一压就碎; 趁热用勺子压成泥，或过一遍压泥器::5 分钟::压得越细越顺滑; 慢慢加温牛奶调稀，边加边搅::3 分钟::不加牛奶也可以，清淡更好; 装碗温热食用::1 分钟::一次 100g 左右，别过量",
+    "nutrition_kcal": "约 155 kcal",
+    "nutrition_protein": "约 4g",
+    "substitutes": [
+      "r-pumpkin-paste",
+      "r-steamed-sweet-potato",
+      "r-yam-puree"
+    ],
+    "substituteStaples": [],
+    "tabooFlags": [],
+    "tips": [
+      "土豆是钾和膳食纤维的好来源，产后勤尿消肿可以吃",
+      "发芽、变绿的土豆绝对不能吃"
+    ],
+    "difficulty": "简单",
+    "duration": "30 分钟"
+  },
+  {
+    "id": "r-egg-flower-millet-congee",
+    "name": "蛋花小米粥",
+    "category": "staple",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "小米 40g::适量; 鸡蛋 1 个::约 50g; 清水 700ml::适量",
+    "steps": "小米淘洗干净，冷水下锅大火烧开::6 分钟::一次淘够，别反复搓; 转小火熬 30 分钟，粥面浮起米油::30 分钟::米油是小米最有营养的部分; 鸡蛋打散，粥沸腾时沿锅边缓缓淋入::3 分钟::边淋边搅才能出蛋花; 再熬 2 分钟关火焖 3 分钟::5 分钟::蛋花嫩一点更好消化",
+    "nutrition_kcal": "约 210 kcal",
+    "nutrition_protein": "约 8g",
+    "substitutes": [
+      "r-millet-porridge",
+      "r-yam-congee",
+      "r-egg-yolk-congee"
+    ],
+    "substituteStaples": [
+      "水煮蛋",
+      "蒸蛋羹"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "小米养胃 + 蛋花补蛋白，一碗就是一顿完整的早餐",
+      "蛋液一定要沿边淋，直接倒会结成蛋块"
+    ],
+    "difficulty": "简单",
+    "duration": "45 分钟"
+  }
+]

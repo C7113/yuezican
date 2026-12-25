@@ -1,0 +1,1928 @@
+[
+  {
+    "day": 1,
+    "phase": "P1",
+    "kcal": 1330,
+    "protein": 69,
+    "kcalTarget": [
+      1100,
+      1350
+    ],
+    "proteinTarget": [
+      56,
+      72
+    ],
+    "vegG": 485,
+    "proteinSources": [
+      "蛋类",
+      "鱼类",
+      "猪肉"
+    ],
+    "calcium": [],
+    "iron": [
+      "猪肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": false,
+      "coarse": true,
+      "dairy": false,
+      "nut": false
+    },
+    "tips": [
+      "低汞鱼虾在今天，补 DHA",
+      "红肉在今天，补铁又补蛋白",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 2,
+    "phase": "P1",
+    "kcal": 1205,
+    "protein": 69,
+    "kcalTarget": [
+      1150,
+      1420
+    ],
+    "proteinTarget": [
+      58,
+      76
+    ],
+    "vegG": 250,
+    "proteinSources": [
+      "蛋类",
+      "禽肉"
+    ],
+    "calcium": [],
+    "iron": [],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": false,
+      "coarse": true,
+      "dairy": false,
+      "nut": false
+    },
+    "tips": [
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 3,
+    "phase": "P1",
+    "kcal": 1385,
+    "protein": 66,
+    "kcalTarget": [
+      1250,
+      1550
+    ],
+    "proteinTarget": [
+      64,
+      84
+    ],
+    "vegG": 340,
+    "proteinSources": [
+      "蛋类",
+      "鱼类",
+      "虾蟹",
+      "猪肉"
+    ],
+    "calcium": [
+      "虾蟹"
+    ],
+    "iron": [
+      "猪肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": false,
+      "coarse": true,
+      "dairy": false,
+      "nut": false
+    },
+    "tips": [
+      "低汞鱼虾在今天，补 DHA",
+      "红肉在今天，补铁又补蛋白",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 4,
+    "phase": "P1",
+    "kcal": 1650,
+    "protein": 93,
+    "kcalTarget": [
+      1400,
+      1750
+    ],
+    "proteinTarget": [
+      65,
+      90
+    ],
+    "vegG": 530,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "猪肉",
+      "豆制品"
+    ],
+    "calcium": [
+      "奶制品",
+      "豆制品",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "猪肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": false
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "红肉在今天，补铁又补蛋白",
+      "豆制品在今天，植物蛋白 + 钙",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 5,
+    "phase": "P1",
+    "kcal": 1700,
+    "protein": 96,
+    "kcalTarget": [
+      1400,
+      1750
+    ],
+    "proteinTarget": [
+      65,
+      90
+    ],
+    "vegG": 650,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "禽肉",
+      "猪肉",
+      "豆制品"
+    ],
+    "calcium": [
+      "奶制品",
+      "豆制品",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "猪肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": false
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "红肉在今天，补铁又补蛋白",
+      "豆制品在今天，植物蛋白 + 钙",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 6,
+    "phase": "P1",
+    "kcal": 1465,
+    "protein": 67,
+    "kcalTarget": [
+      1400,
+      1750
+    ],
+    "proteinTarget": [
+      65,
+      90
+    ],
+    "vegG": 670,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "豆制品"
+    ],
+    "calcium": [
+      "奶制品",
+      "豆制品",
+      "深色蔬菜"
+    ],
+    "iron": [],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": false
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "豆制品在今天，植物蛋白 + 钙",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 7,
+    "phase": "P1",
+    "kcal": 1610,
+    "protein": 87,
+    "kcalTarget": [
+      1400,
+      1750
+    ],
+    "proteinTarget": [
+      65,
+      90
+    ],
+    "vegG": 455,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "鱼类",
+      "猪肉",
+      "豆制品"
+    ],
+    "calcium": [
+      "奶制品",
+      "豆制品",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "猪肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": false
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "低汞鱼虾在今天，补 DHA",
+      "红肉在今天，补铁又补蛋白",
+      "豆制品在今天，植物蛋白 + 钙",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 8,
+    "phase": "P2",
+    "kcal": 1740,
+    "protein": 99,
+    "kcalTarget": [
+      1800,
+      2000
+    ],
+    "proteinTarget": [
+      85,
+      120
+    ],
+    "vegG": 555,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "虾蟹"
+    ],
+    "calcium": [
+      "奶制品",
+      "坚果种子",
+      "虾蟹",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "动物血"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": true
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "低汞鱼虾在今天，补 DHA",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维",
+      "补铁食材在今天，搭配维C食物吸收更好"
+    ]
+  },
+  {
+    "day": 9,
+    "phase": "P2",
+    "kcal": 1930,
+    "protein": 111,
+    "kcalTarget": [
+      1800,
+      2000
+    ],
+    "proteinTarget": [
+      85,
+      120
+    ],
+    "vegG": 530,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "鱼类",
+      "禽肉",
+      "猪肉",
+      "豆制品"
+    ],
+    "calcium": [
+      "奶制品",
+      "豆制品",
+      "坚果种子",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "猪肉",
+      "动物血"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": true
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "低汞鱼虾在今天，补 DHA",
+      "红肉在今天，补铁又补蛋白",
+      "豆制品在今天，植物蛋白 + 钙",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维",
+      "补铁食材在今天，搭配维C食物吸收更好"
+    ]
+  },
+  {
+    "day": 10,
+    "phase": "P2",
+    "kcal": 1880,
+    "protein": 114,
+    "kcalTarget": [
+      1800,
+      2000
+    ],
+    "proteinTarget": [
+      85,
+      120
+    ],
+    "vegG": 620,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "鱼类",
+      "禽肉",
+      "猪肉",
+      "豆制品"
+    ],
+    "calcium": [
+      "奶制品",
+      "豆制品",
+      "坚果种子",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "猪肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": true
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "低汞鱼虾在今天，补 DHA",
+      "红肉在今天，补铁又补蛋白",
+      "豆制品在今天，植物蛋白 + 钙",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 11,
+    "phase": "P2",
+    "kcal": 2030,
+    "protein": 110,
+    "kcalTarget": [
+      1800,
+      2000
+    ],
+    "proteinTarget": [
+      85,
+      120
+    ],
+    "vegG": 830,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "猪肉"
+    ],
+    "calcium": [
+      "奶制品",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "猪肉",
+      "动物肝脏"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": false
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "红肉在今天，补铁又补蛋白",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维",
+      "补铁食材在今天，搭配维C食物吸收更好"
+    ]
+  },
+  {
+    "day": 12,
+    "phase": "P2",
+    "kcal": 2015,
+    "protein": 103,
+    "kcalTarget": [
+      1800,
+      2000
+    ],
+    "proteinTarget": [
+      85,
+      120
+    ],
+    "vegG": 540,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "猪肉",
+      "牛肉"
+    ],
+    "calcium": [
+      "奶制品",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "猪肉",
+      "牛肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": false
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "红肉在今天，补铁又补蛋白",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 13,
+    "phase": "P2",
+    "kcal": 1850,
+    "protein": 110,
+    "kcalTarget": [
+      1800,
+      2000
+    ],
+    "proteinTarget": [
+      85,
+      120
+    ],
+    "vegG": 460,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "鱼类",
+      "虾蟹",
+      "禽肉"
+    ],
+    "calcium": [
+      "奶制品",
+      "坚果种子",
+      "虾蟹",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "动物肝脏"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": true
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "低汞鱼虾在今天，补 DHA",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维",
+      "补铁食材在今天，搭配维C食物吸收更好"
+    ]
+  },
+  {
+    "day": 14,
+    "phase": "P2",
+    "kcal": 1820,
+    "protein": 99,
+    "kcalTarget": [
+      1800,
+      2000
+    ],
+    "proteinTarget": [
+      85,
+      120
+    ],
+    "vegG": 625,
+    "proteinSources": [
+      "蛋类",
+      "鱼类",
+      "禽肉",
+      "豆制品"
+    ],
+    "calcium": [
+      "豆制品",
+      "坚果种子",
+      "深色蔬菜"
+    ],
+    "iron": [],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": false,
+      "nut": true
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "低汞鱼虾在今天，补 DHA",
+      "豆制品在今天，植物蛋白 + 钙",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 15,
+    "phase": "P3",
+    "kcal": 2100,
+    "protein": 125,
+    "kcalTarget": [
+      2000,
+      2200
+    ],
+    "proteinTarget": [
+      90,
+      130
+    ],
+    "vegG": 535,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "鱼类",
+      "虾蟹",
+      "禽肉",
+      "猪肉",
+      "豆制品"
+    ],
+    "calcium": [
+      "奶制品",
+      "豆制品",
+      "虾蟹",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "猪肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": false
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "低汞鱼虾在今天，补 DHA",
+      "红肉在今天，补铁又补蛋白",
+      "豆制品在今天，植物蛋白 + 钙",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 16,
+    "phase": "P3",
+    "kcal": 2220,
+    "protein": 120,
+    "kcalTarget": [
+      2000,
+      2200
+    ],
+    "proteinTarget": [
+      90,
+      130
+    ],
+    "vegG": 453,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "鱼类",
+      "禽肉",
+      "牛肉",
+      "豆制品"
+    ],
+    "calcium": [
+      "奶制品",
+      "豆制品",
+      "坚果种子",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "牛肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": true
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "低汞鱼虾在今天，补 DHA",
+      "红肉在今天，补铁又补蛋白",
+      "豆制品在今天，植物蛋白 + 钙",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 17,
+    "phase": "P3",
+    "kcal": 2235,
+    "protein": 121,
+    "kcalTarget": [
+      2000,
+      2200
+    ],
+    "proteinTarget": [
+      90,
+      130
+    ],
+    "vegG": 740,
+    "proteinSources": [
+      "蛋类",
+      "鱼类",
+      "猪肉"
+    ],
+    "calcium": [
+      "坚果种子",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "猪肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": false,
+      "nut": true
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "低汞鱼虾在今天，补 DHA",
+      "红肉在今天，补铁又补蛋白",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 18,
+    "phase": "P3",
+    "kcal": 2190,
+    "protein": 116,
+    "kcalTarget": [
+      2000,
+      2200
+    ],
+    "proteinTarget": [
+      90,
+      130
+    ],
+    "vegG": 560,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "猪肉",
+      "牛肉",
+      "豆制品"
+    ],
+    "calcium": [
+      "奶制品",
+      "豆制品",
+      "坚果种子",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "猪肉",
+      "牛肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": true
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "红肉在今天，补铁又补蛋白",
+      "豆制品在今天，植物蛋白 + 钙",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 19,
+    "phase": "P3",
+    "kcal": 2120,
+    "protein": 110,
+    "kcalTarget": [
+      2000,
+      2200
+    ],
+    "proteinTarget": [
+      90,
+      130
+    ],
+    "vegG": 510,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "禽肉",
+      "猪肉",
+      "豆制品"
+    ],
+    "calcium": [
+      "奶制品",
+      "豆制品",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "猪肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": false
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "红肉在今天，补铁又补蛋白",
+      "豆制品在今天，植物蛋白 + 钙",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 20,
+    "phase": "P3",
+    "kcal": 1905,
+    "protein": 98,
+    "kcalTarget": [
+      2000,
+      2200
+    ],
+    "proteinTarget": [
+      90,
+      130
+    ],
+    "vegG": 650,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "禽肉",
+      "牛肉",
+      "豆制品"
+    ],
+    "calcium": [
+      "奶制品",
+      "豆制品",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "牛肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": false
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "红肉在今天，补铁又补蛋白",
+      "豆制品在今天，植物蛋白 + 钙",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 21,
+    "phase": "P3",
+    "kcal": 2055,
+    "protein": 122,
+    "kcalTarget": [
+      2000,
+      2200
+    ],
+    "proteinTarget": [
+      90,
+      130
+    ],
+    "vegG": 518,
+    "proteinSources": [
+      "蛋类",
+      "鱼类",
+      "牛肉",
+      "豆制品"
+    ],
+    "calcium": [
+      "豆制品",
+      "坚果种子",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "牛肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": false,
+      "nut": true
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "低汞鱼虾在今天，补 DHA",
+      "红肉在今天，补铁又补蛋白",
+      "豆制品在今天，植物蛋白 + 钙",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 22,
+    "phase": "P4",
+    "kcal": 2120,
+    "protein": 119,
+    "kcalTarget": [
+      2000,
+      2200
+    ],
+    "proteinTarget": [
+      95,
+      130
+    ],
+    "vegG": 805,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "鱼类",
+      "虾蟹",
+      "猪肉",
+      "牛肉",
+      "羊肉"
+    ],
+    "calcium": [
+      "奶制品",
+      "坚果种子",
+      "虾蟹",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "猪肉",
+      "牛肉",
+      "羊肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": true
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "低汞鱼虾在今天，补 DHA",
+      "红肉在今天，补铁又补蛋白",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 23,
+    "phase": "P4",
+    "kcal": 2035,
+    "protein": 113,
+    "kcalTarget": [
+      2000,
+      2200
+    ],
+    "proteinTarget": [
+      95,
+      130
+    ],
+    "vegG": 605,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "鱼类",
+      "猪肉",
+      "豆制品"
+    ],
+    "calcium": [
+      "奶制品",
+      "豆制品",
+      "坚果种子",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "猪肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": true
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "低汞鱼虾在今天，补 DHA",
+      "红肉在今天，补铁又补蛋白",
+      "豆制品在今天，植物蛋白 + 钙",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 24,
+    "phase": "P4",
+    "kcal": 2035,
+    "protein": 124,
+    "kcalTarget": [
+      2000,
+      2200
+    ],
+    "proteinTarget": [
+      95,
+      130
+    ],
+    "vegG": 430,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "鱼类",
+      "虾蟹",
+      "禽肉",
+      "豆制品"
+    ],
+    "calcium": [
+      "奶制品",
+      "豆制品",
+      "坚果种子",
+      "虾蟹",
+      "深色蔬菜"
+    ],
+    "iron": [],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": true
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "低汞鱼虾在今天，补 DHA",
+      "豆制品在今天，植物蛋白 + 钙",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 25,
+    "phase": "P4",
+    "kcal": 2215,
+    "protein": 122,
+    "kcalTarget": [
+      2000,
+      2200
+    ],
+    "proteinTarget": [
+      95,
+      130
+    ],
+    "vegG": 703,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "牛肉",
+      "羊肉",
+      "豆制品"
+    ],
+    "calcium": [
+      "奶制品",
+      "豆制品",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "牛肉",
+      "羊肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": false
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "红肉在今天，补铁又补蛋白",
+      "豆制品在今天，植物蛋白 + 钙",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 26,
+    "phase": "P4",
+    "kcal": 2195,
+    "protein": 111,
+    "kcalTarget": [
+      2000,
+      2200
+    ],
+    "proteinTarget": [
+      95,
+      130
+    ],
+    "vegG": 550,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "猪肉",
+      "牛肉"
+    ],
+    "calcium": [
+      "奶制品",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "猪肉",
+      "牛肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": false
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "红肉在今天，补铁又补蛋白",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 27,
+    "phase": "P4",
+    "kcal": 2125,
+    "protein": 126,
+    "kcalTarget": [
+      2000,
+      2200
+    ],
+    "proteinTarget": [
+      95,
+      130
+    ],
+    "vegG": 555,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "鱼类",
+      "虾蟹",
+      "禽肉",
+      "猪肉"
+    ],
+    "calcium": [
+      "奶制品",
+      "坚果种子",
+      "虾蟹",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "猪肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": true
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "低汞鱼虾在今天，补 DHA",
+      "红肉在今天，补铁又补蛋白",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 28,
+    "phase": "P4",
+    "kcal": 2105,
+    "protein": 116,
+    "kcalTarget": [
+      2000,
+      2200
+    ],
+    "proteinTarget": [
+      95,
+      130
+    ],
+    "vegG": 705,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "禽肉",
+      "猪肉",
+      "牛肉"
+    ],
+    "calcium": [
+      "奶制品",
+      "坚果种子",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "猪肉",
+      "牛肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": true
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "红肉在今天，补铁又补蛋白",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 29,
+    "phase": "P5",
+    "kcal": 1985,
+    "protein": 106,
+    "kcalTarget": [
+      1900,
+      2100
+    ],
+    "proteinTarget": [
+      85,
+      120
+    ],
+    "vegG": 670,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "鱼类",
+      "猪肉",
+      "豆制品"
+    ],
+    "calcium": [
+      "奶制品",
+      "豆制品",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "猪肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": false
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "低汞鱼虾在今天，补 DHA",
+      "红肉在今天，补铁又补蛋白",
+      "豆制品在今天，植物蛋白 + 钙",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 30,
+    "phase": "P5",
+    "kcal": 2130,
+    "protein": 117,
+    "kcalTarget": [
+      1900,
+      2100
+    ],
+    "proteinTarget": [
+      85,
+      120
+    ],
+    "vegG": 533,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "禽肉",
+      "牛肉"
+    ],
+    "calcium": [
+      "奶制品",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "牛肉",
+      "动物肝脏"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": false
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "红肉在今天，补铁又补蛋白",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维",
+      "补铁食材在今天，搭配维C食物吸收更好"
+    ]
+  },
+  {
+    "day": 31,
+    "phase": "P5",
+    "kcal": 2095,
+    "protein": 120,
+    "kcalTarget": [
+      1900,
+      2100
+    ],
+    "proteinTarget": [
+      85,
+      120
+    ],
+    "vegG": 640,
+    "proteinSources": [
+      "蛋类",
+      "鱼类",
+      "猪肉",
+      "豆制品"
+    ],
+    "calcium": [
+      "豆制品",
+      "坚果种子",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "猪肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": false,
+      "nut": true
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "低汞鱼虾在今天，补 DHA",
+      "红肉在今天，补铁又补蛋白",
+      "豆制品在今天，植物蛋白 + 钙",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 32,
+    "phase": "P5",
+    "kcal": 2110,
+    "protein": 104,
+    "kcalTarget": [
+      1900,
+      2100
+    ],
+    "proteinTarget": [
+      85,
+      120
+    ],
+    "vegG": 630,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "猪肉",
+      "羊肉",
+      "豆制品"
+    ],
+    "calcium": [
+      "奶制品",
+      "豆制品",
+      "坚果种子",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "猪肉",
+      "羊肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": true
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "红肉在今天，补铁又补蛋白",
+      "豆制品在今天，植物蛋白 + 钙",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 33,
+    "phase": "P5",
+    "kcal": 2050,
+    "protein": 115,
+    "kcalTarget": [
+      1900,
+      2100
+    ],
+    "proteinTarget": [
+      85,
+      120
+    ],
+    "vegG": 640,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "禽肉",
+      "猪肉",
+      "豆制品"
+    ],
+    "calcium": [
+      "奶制品",
+      "豆制品",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "猪肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": false
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "红肉在今天，补铁又补蛋白",
+      "豆制品在今天，植物蛋白 + 钙",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 34,
+    "phase": "P5",
+    "kcal": 1860,
+    "protein": 86,
+    "kcalTarget": [
+      1900,
+      2100
+    ],
+    "proteinTarget": [
+      85,
+      120
+    ],
+    "vegG": 640,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "牛肉",
+      "豆制品"
+    ],
+    "calcium": [
+      "奶制品",
+      "豆制品",
+      "坚果种子",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "牛肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": true
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "红肉在今天，补铁又补蛋白",
+      "豆制品在今天，植物蛋白 + 钙",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 35,
+    "phase": "P5",
+    "kcal": 2015,
+    "protein": 105,
+    "kcalTarget": [
+      1900,
+      2100
+    ],
+    "proteinTarget": [
+      85,
+      120
+    ],
+    "vegG": 495,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "鱼类",
+      "牛肉",
+      "豆制品"
+    ],
+    "calcium": [
+      "奶制品",
+      "豆制品",
+      "坚果种子",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "牛肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": true
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "低汞鱼虾在今天，补 DHA",
+      "红肉在今天，补铁又补蛋白",
+      "豆制品在今天，植物蛋白 + 钙",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 36,
+    "phase": "P6",
+    "kcal": 2000,
+    "protein": 110,
+    "kcalTarget": [
+      1800,
+      2000
+    ],
+    "proteinTarget": [
+      80,
+      110
+    ],
+    "vegG": 808,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "鱼类",
+      "虾蟹",
+      "猪肉",
+      "牛肉"
+    ],
+    "calcium": [
+      "奶制品",
+      "坚果种子",
+      "虾蟹",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "猪肉",
+      "牛肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": true
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "低汞鱼虾在今天，补 DHA",
+      "红肉在今天，补铁又补蛋白",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 37,
+    "phase": "P6",
+    "kcal": 1750,
+    "protein": 110,
+    "kcalTarget": [
+      1800,
+      2000
+    ],
+    "proteinTarget": [
+      80,
+      110
+    ],
+    "vegG": 560,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "鱼类",
+      "禽肉",
+      "猪肉",
+      "豆制品"
+    ],
+    "calcium": [
+      "奶制品",
+      "豆制品",
+      "坚果种子",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "猪肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": true
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "低汞鱼虾在今天，补 DHA",
+      "红肉在今天，补铁又补蛋白",
+      "豆制品在今天，植物蛋白 + 钙",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 38,
+    "phase": "P6",
+    "kcal": 1925,
+    "protein": 105,
+    "kcalTarget": [
+      1800,
+      2000
+    ],
+    "proteinTarget": [
+      80,
+      110
+    ],
+    "vegG": 515,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "鱼类",
+      "禽肉"
+    ],
+    "calcium": [
+      "奶制品",
+      "坚果种子",
+      "深色蔬菜"
+    ],
+    "iron": [],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": true
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "低汞鱼虾在今天，补 DHA",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 39,
+    "phase": "P6",
+    "kcal": 2110,
+    "protein": 115,
+    "kcalTarget": [
+      1800,
+      2000
+    ],
+    "proteinTarget": [
+      80,
+      110
+    ],
+    "vegG": 603,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "牛肉",
+      "羊肉"
+    ],
+    "calcium": [
+      "奶制品",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "牛肉",
+      "羊肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": false
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "红肉在今天，补铁又补蛋白",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 40,
+    "phase": "P6",
+    "kcal": 2025,
+    "protein": 90,
+    "kcalTarget": [
+      1800,
+      2000
+    ],
+    "proteinTarget": [
+      80,
+      110
+    ],
+    "vegG": 560,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "猪肉",
+      "牛肉",
+      "豆制品"
+    ],
+    "calcium": [
+      "奶制品",
+      "豆制品",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "猪肉",
+      "牛肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": false
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "红肉在今天，补铁又补蛋白",
+      "豆制品在今天，植物蛋白 + 钙",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 41,
+    "phase": "P6",
+    "kcal": 1845,
+    "protein": 107,
+    "kcalTarget": [
+      1800,
+      2000
+    ],
+    "proteinTarget": [
+      80,
+      110
+    ],
+    "vegG": 500,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "鱼类",
+      "虾蟹",
+      "禽肉",
+      "猪肉",
+      "豆制品"
+    ],
+    "calcium": [
+      "奶制品",
+      "豆制品",
+      "虾蟹",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "猪肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": false
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "低汞鱼虾在今天，补 DHA",
+      "红肉在今天，补铁又补蛋白",
+      "豆制品在今天，植物蛋白 + 钙",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  },
+  {
+    "day": 42,
+    "phase": "P6",
+    "kcal": 2025,
+    "protein": 102,
+    "kcalTarget": [
+      1800,
+      2000
+    ],
+    "proteinTarget": [
+      80,
+      110
+    ],
+    "vegG": 665,
+    "proteinSources": [
+      "蛋类",
+      "奶制品",
+      "虾蟹",
+      "禽肉",
+      "牛肉",
+      "豆制品"
+    ],
+    "calcium": [
+      "奶制品",
+      "豆制品",
+      "坚果种子",
+      "虾蟹",
+      "深色蔬菜"
+    ],
+    "iron": [
+      "牛肉"
+    ],
+    "has": {
+      "soup": true,
+      "fruit": true,
+      "darkVeg": true,
+      "coarse": true,
+      "dairy": true,
+      "nut": true
+    },
+    "tips": [
+      "深色蔬菜已安排，补铁 + 维C",
+      "奶制品已安排，补钙",
+      "低汞鱼虾在今天，补 DHA",
+      "红肉在今天，补铁又补蛋白",
+      "豆制品在今天，植物蛋白 + 钙",
+      "粗杂粮 / 薯类已搭配，防便秘",
+      "水果已安排，维生素和纤维"
+    ]
+  }
+]

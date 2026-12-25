@@ -1,0 +1,121 @@
+[
+  {
+    "id": "rm-daily-lochia",
+    "title": "记录恶露",
+    "frequency": "daily",
+    "category": "lochia",
+    "body": "每天记录恶露的量、颜色、有无血块与气味。1 小时湿透一片产褥垫属于异常，立即就医。",
+    "priority": 3
+  },
+  {
+    "id": "rm-daily-wound",
+    "title": "观察切口",
+    "frequency": "daily",
+    "category": "wound",
+    "body": "保持切口清洁干燥。咳嗽、起身、抱娃时用手或枕头按压切口；红肿渗液及时就医。",
+    "priority": 3
+  },
+  {
+    "id": "rm-activity-early",
+    "title": "尽早下床活动",
+    "frequency": "daily",
+    "category": "activity",
+    "body": "麻醉清醒后尽早下床，每天累计活动 20–40 分钟，每小时做 20 次踝泵，预防血栓与肠麻痹。",
+    "priority": 2
+  },
+  {
+    "id": "rm-daily-baby",
+    "title": "按需哺乳与排空",
+    "frequency": "daily",
+    "category": "breast",
+    "body": "每 2–3 小时哺乳一次并排空。喂前热敷软化、喂后冷敷消肿，出现硬块不要暴力揉搓。",
+    "priority": 2
+  },
+  {
+    "id": "rm-daily-medication",
+    "title": "按时服药",
+    "frequency": "daily",
+    "category": "medication",
+    "body": "铁剂、钙剂、宫缩药按医嘱服用；铁剂与钙剂间隔 2 小时，避开茶与咖啡。",
+    "priority": 2
+  },
+  {
+    "id": "rm-daily-hydration",
+    "title": "保证饮水",
+    "frequency": "daily",
+    "category": "nutrition",
+    "body": "每天 2000–3000ml 水，小口多次，晨起空腹一杯温水。汤、粥、奶都计入总量。",
+    "priority": 2
+  },
+  {
+    "id": "rm-daily-protein",
+    "title": "吃够蛋白质",
+    "frequency": "daily",
+    "category": "nutrition",
+    "body": "哺乳期每天 80–105g 蛋白质，剖宫产伤口愈合期要达体重 1.2–1.5g/kg。每餐都要有一份掌心大小的肉、蛋或鱼。",
+    "priority": 2
+  },
+  {
+    "id": "rm-daily-rest",
+    "title": "优先休息",
+    "frequency": "daily",
+    "category": "sleep",
+    "body": "宝宝睡你也睡。与家人协商夜间轮班，咖啡因最晚不超过下午 3 点。",
+    "priority": 2
+  },
+  {
+    "id": "rm-diet-transition",
+    "title": "按排气进度进食",
+    "frequency": "fromDay",
+    "fromDay": 1,
+    "endDay": 7,
+    "category": "nutrition",
+    "body": "排气前只吃流质与半流质，排气后每 1–2 天进阶一档：流质 → 半流质 → 软食 → 普通软食。",
+    "priority": 3
+  },
+  {
+    "id": "rm-checkup-7",
+    "title": "拆线/复诊",
+    "frequency": "once",
+    "day": 7,
+    "category": "checkup",
+    "body": "术后第 7 天通常复诊拆线，提前带上出院小结与母子健康手册。",
+    "priority": 3
+  },
+  {
+    "id": "rm-checkup-30",
+    "title": "满月检查",
+    "frequency": "once",
+    "day": 30,
+    "category": "checkup",
+    "body": "产后满月复查：评估恶露是否干净、子宫复旧、切口愈合与奶量情况。",
+    "priority": 2
+  },
+  {
+    "id": "rm-checkup-42",
+    "title": "产后 42 天复查",
+    "frequency": "once",
+    "day": 42,
+    "category": "checkup",
+    "body": "产后 42 天到产科复查：恶露、子宫复旧、切口、盆底肌、血常规与情绪评估。",
+    "priority": 3
+  },
+  {
+    "id": "rm-pelvic-start",
+    "title": "开始盆底肌训练",
+    "frequency": "fromDay",
+    "fromDay": 15,
+    "category": "activity",
+    "body": "每天 3 组凯格尔运动（收缩 5 秒放松 5 秒，每组 10 次），配合散步，避免提重物。",
+    "priority": 2
+  },
+  {
+    "id": "rm-weight-monitor",
+    "title": "关注体重但不节食",
+    "frequency": "fromDay",
+    "fromDay": 29,
+    "category": "nutrition",
+    "body": "每周固定时间称一次体重即可。哺乳期每天不低于 1800 kcal，每周减重不超过 0.5kg。",
+    "priority": 1
+  }
+]

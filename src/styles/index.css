@@ -1,0 +1,166 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --fs-adjust: 16px;
+  color-scheme: light;
+}
+
+html {
+  font-size: var(--fs-adjust);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  @apply bg-canvas text-ink antialiased;
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB',
+    'Microsoft YaHei', Inter, system-ui, sans-serif;
+  overscroll-behavior-y: none;
+  background-image:
+    radial-gradient(1100px 520px at 50% -8%, #FBE9D7 0%, rgba(251, 233, 215, 0) 62%),
+    radial-gradient(760px 420px at 108% 4%, #EDF1EA 0%, rgba(237, 241, 234, 0) 58%);
+  background-attachment: fixed;
+}
+
+@layer base {
+  ::selection {
+    background: #F3D9C2;
+  }
+  input[type='number']::-webkit-outer-spin-button,
+  input[type='number']::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  input[type='number'] {
+    -moz-appearance: textfield;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-3xl bg-surface shadow-card ring-1 ring-line/70;
+  }
+  .card-flat {
+    @apply rounded-3xl bg-surface2 ring-1 ring-line/70;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-[0.72rem] font-medium leading-none;
+  }
+  .btn {
+    @apply inline-flex min-h-[46px] items-center justify-center gap-1.5 rounded-2xl px-4 text-[0.92rem] font-medium transition active:scale-[0.98];
+  }
+  .btn-primary {
+    @apply btn bg-accent text-white shadow-lift active:bg-accent-deep;
+  }
+  .btn-ghost {
+    @apply btn bg-surface text-ink2 ring-1 ring-line active:bg-surface2;
+  }
+  .btn-soft {
+    @apply btn bg-accent-soft text-accent-deep active:bg-accent-mist;
+  }
+  .field {
+    @apply w-full rounded-2xl border-0 bg-surface2 px-4 py-3 text-[0.95rem] text-ink ring-1 ring-line outline-none transition placeholder:text-ink3 focus:bg-surface focus:ring-2 focus:ring-accent/40;
+  }
+  .stat-num {
+    @apply text-[1.6rem] font-semibold leading-none tracking-tightest;
+    font-variant-numeric: tabular-nums;
+  }
+  .section-label {
+    @apply text-[0.72rem] font-semibold uppercase tracking-[0.14em] text-ink3;
+  }
+  .hairline {
+    @apply h-px w-full bg-line;
+  }
+}
+
+.safe-bottom {
+  padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 0.5rem);
+}
+
+/* 折叠面板 */
+.collapse-grid {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.34s cubic-bezier(0.22, 0.8, 0.3, 1);
+}
+.collapse-grid[data-open='true'] {
+  grid-template-rows: 1fr;
+}
+.collapse-inner {
+  overflow: hidden;
+}
+
+/* 底部抽屉（记录喂奶用） */
+.sheet-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: rgba(46, 41, 37, 0.42);
+  backdrop-filter: blur(3px);
+  animation: yz-fade-in 0.22s ease both;
+}
+.sheet-panel {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 61;
+  margin: 0 auto;
+  max-width: 32rem;
+  max-height: 92dvh;
+  overflow-y: auto;
+  border-radius: 28px 28px 0 0;
+  background: #fff;
+  box-shadow: 0 -18px 50px -18px rgba(46, 41, 37, 0.35);
+  padding: 0 16px calc(env(safe-area-inset-bottom, 0px) + 18px);
+  animation: yz-slide-up 0.3s cubic-bezier(0.22, 0.8, 0.3, 1) both;
+  -webkit-overflow-scrolling: touch;
+}
+.sheet-grabber {
+  width: 38px;
+  height: 4px;
+  border-radius: 99px;
+  background: #e6d9cc;
+  margin: 8px auto 4px;
+}
+.step-btn {
+  display: inline-flex;
+  height: 46px;
+  width: 46px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  background: #f4ebe0;
+  color: #2e2925;
+  font-size: 1.35rem;
+  font-weight: 500;
+  line-height: 1;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+.step-btn:active {
+  transform: scale(0.93);
+  background: #eadfd0;
+}
+.step-btn:disabled {
+  opacity: 0.35;
+}
+
+@keyframes yz-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes yz-slide-up {
+  from {
+    transform: translateY(26px);
+    opacity: 0.55;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

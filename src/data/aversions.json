@@ -1,0 +1,313 @@
+[
+  {
+    "id": "KB-TAB-ALCOHOL",
+    "name": "酒精及含酒精饮品",
+    "aliases": [
+      "酒",
+      "月子酒",
+      "酒酿",
+      "醪糟",
+      "白酒",
+      "啤酒"
+    ],
+    "category": "饮品",
+    "scope": "all",
+    "phases": [],
+    "conditions": [],
+    "severity": "forbidden",
+    "reason": "酒精会通过乳汁进入婴儿体内，即使少量也可能影响婴儿神经发育与睡眠",
+    "substitute": "用姜片、葱段、香醋、香菇提味；做菜用料酒要彻底挥发"
+  },
+  {
+    "id": "KB-TAB-TOBACCO",
+    "name": "香烟与二手烟",
+    "aliases": [
+      "抽烟",
+      "烟草",
+      "二手烟",
+      "电子烟"
+    ],
+    "category": "其他",
+    "scope": "all",
+    "phases": [],
+    "conditions": [],
+    "severity": "forbidden",
+    "reason": "二手烟影响宝宝呼吸道，也影响母乳分泌与妈妈心血管恢复",
+    "substitute": "家中与来访者均不吸烟"
+  },
+  {
+    "id": "KB-TAB-RAW-FOOD",
+    "name": "生食与高风险食品",
+    "aliases": [
+      "生鱼片",
+      "溏心蛋",
+      "生腌",
+      "沙拉",
+      "寿司",
+      "未消毒牛奶"
+    ],
+    "category": "食材",
+    "scope": "all",
+    "phases": [],
+    "conditions": [],
+    "severity": "forbidden",
+    "reason": "产后免疫力偏低，生食的沙门氏菌、李斯特菌感染风险明显升高",
+    "substitute": "所有肉蛋奶彻底加热，只选巴氏奶与正规酸奶"
+  },
+  {
+    "id": "KB-TAB-COLD-FOOD",
+    "name": "生冷食物与冰饮",
+    "aliases": [
+      "冰水",
+      "冰淇淋",
+      "刺身",
+      "冷饮",
+      "凉拌"
+    ],
+    "category": "饮品",
+    "scope": "phase",
+    "phases": [
+      "P1"
+    ],
+    "conditions": [],
+    "severity": "forbidden",
+    "reason": "大量生冷易诱发腹痛腹泻，影响切口恢复；产后 3 周内尤其要避免",
+    "substitute": "水果常温或蒸熟，饮品室温或温热"
+  },
+  {
+    "id": "KB-TAB-BEANS-GAS",
+    "name": "产气豆类与碳酸饮料",
+    "aliases": [
+      "豆浆",
+      "豆类",
+      "洋葱",
+      "碳酸饮料",
+      "可乐",
+      "豆芽"
+    ],
+    "category": "食材",
+    "scope": "phase",
+    "phases": [
+      "P1"
+    ],
+    "conditions": [],
+    "severity": "limit",
+    "reason": "术后肠道功能未恢复，产气食物会加重腹胀腹痛，甚至诱发肠麻痹",
+    "substitute": "排气前改喝小米粥、烂面条、蒸蛋羹、南瓜"
+  },
+  {
+    "id": "KB-TAB-COARSE-FIBER",
+    "name": "过量粗纤维",
+    "aliases": [
+      "粗粮过量",
+      "麸皮",
+      "全麦过量"
+    ],
+    "category": "主食",
+    "scope": "phase",
+    "phases": [
+      "P1"
+    ],
+    "conditions": [],
+    "severity": "limit",
+    "reason": "粗纤维吸水膨胀，肠蠕动弱时会加重腹胀；纤维过多还会干扰铁钙吸收",
+    "substitute": "术后 2 周内主食以小米粥、软面条、白米饭为主，第 3 周再逐步加粗粮"
+  },
+  {
+    "id": "KB-TAB-THICK-BROTH",
+    "name": "浓油高汤与老母鸡汤",
+    "aliases": [
+      "浓汤",
+      "老母鸡",
+      "骨头汤",
+      "肉汤",
+      "猪蹄汤"
+    ],
+    "category": "汤羹",
+    "scope": "phase",
+    "phases": [
+      "P1"
+    ],
+    "conditions": [
+      "涨奶"
+    ],
+    "severity": "limit",
+    "reason": "一碗浓汤脂肪与热量极高，会抑制奶量排出、加重涨奶，也拖慢切口愈合",
+    "substitute": "改喝撇净浮油的鲫鱼汤、瘦肉汤、菌菇汤，汤肉同吃"
+  },
+  {
+    "id": "KB-TAB-BLOOD-ACTIVATING",
+    "name": "活血化瘀类食材药材",
+    "aliases": [
+      "红花",
+      "藏红花",
+      "当归",
+      "三七",
+      "益母草",
+      "生化汤",
+      "山楂"
+    ],
+    "category": "药材",
+    "scope": "phase",
+    "phases": [
+      "P1"
+    ],
+    "conditions": [
+      "恶露偏多"
+    ],
+    "severity": "forbidden",
+    "reason": "这些药材能兴奋子宫平滑肌，恶露未净时使用可能增加出血量",
+    "substitute": "恶露干净（约产后 3–4 周）后再在医生指导下使用"
+  },
+  {
+    "id": "KB-TAB-PICKLED-SMOKED",
+    "name": "腌制、烟熏与加工肉",
+    "aliases": [
+      "腊肉",
+      "香肠",
+      "咸菜",
+      "培根",
+      "熏肉",
+      "腊肠"
+    ],
+    "category": "加工食品",
+    "scope": "all",
+    "phases": [],
+    "conditions": [],
+    "severity": "limit",
+    "reason": "高钠加重肾脏负担与水肿，加工肉长期摄入与结直肠癌风险相关",
+    "substitute": "选新鲜瘦肉、鲜鱼、鲜蔬，每天食盐不超过 5g"
+  },
+  {
+    "id": "KB-ING-CHIVES",
+    "name": "韭菜（回奶）",
+    "aliases": [
+      "韭菜",
+      "韭菜饺子"
+    ],
+    "category": "蔬菜",
+    "scope": "condition",
+    "phases": [],
+    "conditions": [
+      "涨奶",
+      "堵奶",
+      "追奶"
+    ],
+    "severity": "limit",
+    "reason": "传统认为韭菜有回奶作用，涨奶或堵奶期没必要冒险",
+    "substitute": "换成菠菜、茼蒿、油麦菜"
+  },
+  {
+    "id": "KB-ING-BARLEY",
+    "name": "麦芽与大麦（回奶）",
+    "aliases": [
+      "麦芽",
+      "大麦",
+      "生麦芽",
+      "麦芽茶"
+    ],
+    "category": "饮品",
+    "scope": "all",
+    "phases": [],
+    "conditions": [
+      "追奶"
+    ],
+    "severity": "forbidden",
+    "reason": "生麦芽有明确的回乳作用，追奶期误食会导致奶量下降",
+    "substitute": "需要粗粮时用燕麦、小米"
+  },
+  {
+    "id": "KB-ING-RICE-WINE",
+    "name": "米酒、酒酿、醪糟",
+    "aliases": [
+      "米酒",
+      "酒酿",
+      "醪糟",
+      "月子酒"
+    ],
+    "category": "饮品",
+    "scope": "all",
+    "phases": [],
+    "conditions": [],
+    "severity": "forbidden",
+    "reason": "含酒精月子酒同样进入乳汁，且高脂高酒不利于伤口愈合",
+    "substitute": "无酒版月子汤，用姜葱提味"
+  },
+  {
+    "id": "KB-ING-HAWTHORN",
+    "name": "山楂",
+    "aliases": [
+      "山楂",
+      "山楂片",
+      "冰糖葫芦"
+    ],
+    "category": "水果",
+    "scope": "phase",
+    "phases": [
+      "P1"
+    ],
+    "conditions": [
+      "恶露偏多"
+    ],
+    "severity": "forbidden",
+    "reason": "山楂能兴奋子宫平滑肌，恶露未净时可能增加出血量",
+    "substitute": "换成苹果、南瓜、山药"
+  },
+  {
+    "id": "KB-ING-YOIMI",
+    "name": "薏米",
+    "aliases": [
+      "薏米",
+      "薏仁",
+      "薏米红豆水"
+    ],
+    "category": "杂粮",
+    "scope": "phase",
+    "phases": [
+      "P1"
+    ],
+    "conditions": [],
+    "severity": "limit",
+    "reason": "薏苡仁油有传统活血作用，且性凉，脾胃虚寒者易腹泻",
+    "substitute": "恶露干净后每周 1–2 次煮粥，或换成小米、山药"
+  },
+  {
+    "id": "KB-ING-RED-DATE",
+    "name": "红枣、桂圆（限量）",
+    "aliases": [
+      "红枣",
+      "大枣",
+      "桂圆",
+      "龙眼",
+      "枸杞"
+    ],
+    "category": "干货",
+    "scope": "condition",
+    "phases": [],
+    "conditions": [
+      "上火",
+      "血糖偏高",
+      "涨奶"
+    ],
+    "severity": "limit",
+    "reason": "糖分高、热量高，过量易上火口腔溃疡，涨奶期高糖高热量不利",
+    "substitute": "每天 3–5 颗红枣泡水，或用黑木耳、瘦肉替代"
+  },
+  {
+    "id": "KB-ING-COFFEE",
+    "name": "咖啡与浓茶（限量）",
+    "aliases": [
+      "咖啡",
+      "美式",
+      "拿铁",
+      "浓茶"
+    ],
+    "category": "饮品",
+    "scope": "all",
+    "phases": [],
+    "conditions": [],
+    "severity": "limit",
+    "reason": "哺乳期咖啡因每天不超过 200mg，过量影响妈妈与宝宝睡眠，也会干扰铁吸收",
+    "substitute": "喂奶后喝 1 杯中杯美式，与补铁餐间隔 1–2 小时"
+  }
+]

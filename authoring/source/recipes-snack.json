@@ -1,0 +1,1245 @@
+[
+  {
+    "id": "r-boiled-egg",
+    "name": "水煮蛋",
+    "category": "snack",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份（1 个）",
+    "ingredients": [
+      "鸡蛋 1 个",
+      "清水 500ml"
+    ],
+    "steps": [
+      "鸡蛋室温放 10 分钟回温::10 分钟::冷水下锅壳会裂",
+      "冷水下锅，水开后煮 7 分钟::7 分钟::煮 7 分钟全熟且蛋黄不老",
+      "捞出立刻放冷水浸 3 分钟::3 分钟::好剥壳",
+      "剥壳后即可食用::1 分钟::"
+    ],
+    "nutrition_kcal": "约 80 kcal",
+    "nutrition_protein": "约 7g",
+    "substitutes": [
+      "r-braised-egg",
+      "r-egg-milk-custard"
+    ],
+    "substituteStaples": [
+      "小米粥",
+      "牛奶"
+    ],
+    "tabooFlags": [
+      "KB-TAB-RAW-FOOD"
+    ],
+    "tips": [
+      "每天 1 个蛋最合适，不要超过 2 个",
+      "蛋黄含胆碱，对婴儿神经发育有益",
+      "吃全熟蛋，不要溏心"
+    ],
+    "difficulty": "简单",
+    "duration": "15 分钟"
+  },
+  {
+    "id": "r-steamed-apple",
+    "name": "蒸苹果",
+    "category": "snack",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "苹果 1 个（200g）"
+    ],
+    "steps": [
+      "苹果洗净去核，带皮切成厚片::6 分钟::带皮保留果胶",
+      "摆入蒸屉，水开后蒸 12 分钟::12 分钟::",
+      "关火焖 3 分钟::3 分钟::",
+      "稍温即可食用::2 分钟::"
+    ],
+    "nutrition_kcal": "约 110 kcal",
+    "nutrition_protein": "约 1g",
+    "substitutes": [
+      "r-steamed-yam",
+      "r-banana-milk",
+      "r-yam-puree"
+    ],
+    "substituteStaples": [
+      "小米粥",
+      "牛奶"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "蒸过的苹果更温和，肠胃不适或腹泻时适合",
+      "带皮吃果胶，有助通便",
+      "苹果蒸后糖分更高，血糖异常者减量"
+    ],
+    "difficulty": "简单",
+    "duration": "22 分钟"
+  },
+  {
+    "id": "r-warm-milk",
+    "name": "温牛奶",
+    "category": "snack",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份（250ml）",
+    "ingredients": [
+      "纯牛奶 250ml"
+    ],
+    "steps": [
+      "选巴氏或超高温灭菌的正规纯牛奶::1 分钟::绝不喝生牛乳",
+      "倒入杯子，微波炉中火加热 1 分钟，或用锅隔水加热::2 分钟::温度 40℃ 左右即可",
+      "静置 1 分钟再喝::1 分钟::太烫伤口腔"
+    ],
+    "nutrition_kcal": "约 160 kcal",
+    "nutrition_protein": "约 8g",
+    "substitutes": [
+      "r-plain-yogurt",
+      "r-yam-milk",
+      "r-milk-pumpkin"
+    ],
+    "substituteStaples": [
+      "全麦馒头",
+      "蒸红薯"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "每天 300–500ml，是哺乳期补钙最省事的办法",
+      "牛奶不会回奶，放心喝",
+      "乳糖不耐受者选无乳糖奶或随餐饮用"
+    ],
+    "difficulty": "简单",
+    "duration": "5 分钟"
+  },
+  {
+    "id": "r-plain-yogurt",
+    "name": "无糖酸奶",
+    "category": "snack",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份（150g）",
+    "ingredients": [
+      "无糖原味酸奶 150g",
+      "核桃仁 5g（可选）"
+    ],
+    "steps": [
+      "选配料表只有生牛乳和菌种的产品::1 分钟::看配料表，避开各种糖浆",
+      "从冰箱取出回温 10 分钟再吃::10 分钟::太凉对脾胃不好",
+      "搭配 5g 核桃仁或半根香蕉::1 分钟::补点优质脂肪"
+    ],
+    "nutrition_kcal": "约 120 kcal",
+    "nutrition_protein": "约 7g",
+    "substitutes": [
+      "r-warm-milk",
+      "r-yam-milk",
+      "r-milk-pumpkin"
+    ],
+    "substituteStaples": [
+      "全麦馒头",
+      "蒸山药"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "酸奶的乳糖已被部分分解，乳糖不耐受者也更容易耐受",
+      "酸奶里的益生菌对产后肠道和免疫力有帮助",
+      "选无糖款，甜味酸奶加的糖比你想的多"
+    ],
+    "difficulty": "简单",
+    "duration": "12 分钟"
+  },
+  {
+    "id": "r-steamed-edamame",
+    "name": "水煮毛豆",
+    "category": "snack",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份（100g 豆荚）",
+    "ingredients": [
+      "毛豆 200g（含荚）",
+      "姜 2 片",
+      "盐 1g"
+    ],
+    "steps": [
+      "毛豆洗净剪去两端::5 分钟::",
+      "锅中加 700ml 水和姜片烧开::4 分钟::",
+      "下毛豆煮 8 分钟至能轻松剥开::8 分钟::",
+      "捞出沥干，加少许盐::2 分钟::"
+    ],
+    "nutrition_kcal": "约 130 kcal",
+    "nutrition_protein": "约 12g",
+    "substitutes": [
+      "r-steamed-chestnut",
+      "r-boiled-egg"
+    ],
+    "substituteStaples": [
+      "小米粥",
+      "蒸红薯"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "毛豆是植物蛋白和叶酸的好来源",
+      "豆类产气，胀气明显时减量",
+      "剥壳吃，一次 100g 豆荚足够"
+    ],
+    "difficulty": "简单",
+    "duration": "25 分钟"
+  },
+  {
+    "id": "r-steamed-chestnut",
+    "name": "蒸板栗",
+    "category": "snack",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份（80g）",
+    "ingredients": [
+      "板栗 250g"
+    ],
+    "steps": [
+      "板栗洗净，在底部划十字口::6 分钟::划口才容易剥",
+      "水开后蒸 20 分钟::20 分钟::",
+      "趁热剥壳，剥掉内皮::4 分钟::内皮涩，趁热更好剥",
+      "每次吃 6–8 颗::1 分钟::"
+    ],
+    "nutrition_kcal": "约 170 kcal",
+    "nutrition_protein": "约 4g",
+    "substitutes": [
+      "r-steamed-edamame",
+      "r-steamed-sweet-potato",
+      "r-walnut"
+    ],
+    "substituteStaples": [
+      "蒸红薯",
+      "杂粮饭"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "板栗是淀粉类，吃了要减主食",
+      "养胃，但胀气的人少吃",
+      "每天不超过 100g，血糖高的更要控制"
+    ],
+    "difficulty": "简单",
+    "duration": "30 分钟"
+  },
+  {
+    "id": "r-walnut",
+    "name": "核桃仁",
+    "category": "snack",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份（20g）",
+    "ingredients": [
+      "核桃仁 20g（约 3 个）"
+    ],
+    "steps": [
+      "选原味无盐无糖的核桃仁::1 分钟::避免加盐和糖衣的",
+      "每天一小把，分 2 次吃完::1 分钟::约 20g，够补充 α-亚麻酸",
+      "也可以撒在粥或酸奶里::1 分钟::"
+    ],
+    "nutrition_kcal": "约 130 kcal",
+    "nutrition_protein": "约 3g",
+    "substitutes": [
+      "r-black-sesame-powder",
+      "r-steamed-chestnut",
+      "r-sesame-paste"
+    ],
+    "substituteStaples": [
+      "小米粥",
+      "牛奶"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "核桃的 α-亚麻酸可在体内转化为 DHA",
+      "热量密度很高，20g 就是 130 kcal，别超量",
+      "受潮的核桃会哈喇味，挑出来别吃"
+    ],
+    "difficulty": "简单",
+    "duration": "1 分钟"
+  },
+  {
+    "id": "r-sesame-paste",
+    "name": "芝麻糊",
+    "category": "snack",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份（200ml）",
+    "ingredients": [
+      "黑芝麻粉 20g",
+      "糯米粉 10g",
+      "温水 200ml",
+      "蜂蜜 5g（可选）"
+    ],
+    "steps": [
+      "黑芝麻炒熟后研磨成粉，或直接买纯黑芝麻粉::10 分钟::炒过才香",
+      "黑芝麻粉与糯米粉先用少量温水调成糊::2 分钟::先调糊再加水才不结块",
+      "剩余温水倒入锅中加热至微沸::3 分钟::",
+      "倒入调好的糊，边倒边搅 2 分钟::2 分钟::小火防止糊底",
+      "关火后加 5g 蜂蜜调匀::1 分钟::"
+    ],
+    "nutrition_kcal": "约 200 kcal",
+    "nutrition_protein": "约 5g",
+    "substitutes": [
+      "r-black-sesame-powder",
+      "r-yam-milk",
+      "r-milk-pumpkin"
+    ],
+    "substituteStaples": [
+      "全麦馒头",
+      "蒸山药"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "黑芝麻含钙和不饱和脂肪酸",
+      "用糯米粉是为了更稠，没有可以减量",
+      "血糖高的不加蜂蜜"
+    ],
+    "difficulty": "简单",
+    "duration": "20 分钟"
+  },
+  {
+    "id": "r-silver-ear-snow-pear",
+    "name": "银耳雪梨羹",
+    "category": "snack",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "干银耳 10g",
+      "雪梨 1 个（200g）",
+      "冰糖 5g（可省）"
+    ],
+    "steps": [
+      "银耳温水泡发 1 小时，剪去黄色根部，撕成小朵::60 分钟::",
+      "银耳加 600ml 水，小火炖 40 分钟至出胶::40 分钟::出胶是银耳的关键",
+      "雪梨去皮切块，放入再炖 10 分钟::10 分钟::",
+      "加 5g 冰糖调味，血糖高可以不加::2 分钟::"
+    ],
+    "nutrition_kcal": "约 130 kcal",
+    "nutrition_protein": "约 2g",
+    "substitutes": [
+      "r-sesame-paste",
+      "r-yam-milk",
+      "r-milk-pumpkin"
+    ],
+    "substituteStaples": [
+      "全麦馒头",
+      "蒸红薯"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "银耳的多糖对产后皮肤和免疫都有帮助",
+      "冰糖也算糖，能不加就不加",
+      "润燥，秋冬或干燥上火时很合适"
+    ],
+    "difficulty": "简单",
+    "duration": "110 分钟"
+  },
+  {
+    "id": "r-yam-milk",
+    "name": "山药牛奶羹",
+    "category": "snack",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "山药 150g",
+      "纯牛奶 200ml"
+    ],
+    "steps": [
+      "山药去皮切小丁，泡水防氧化::8 分钟::戴手套防手痒",
+      "山药加 100ml 牛奶，小火煮 10 分钟至软烂::10 分钟::用勺子能压碎即熟",
+      "补足牛奶到 200ml，小火再煮 2 分钟::2 分钟::",
+      "搅匀即可，不要久煮防止营养流失::1 分钟::"
+    ],
+    "nutrition_kcal": "约 220 kcal",
+    "nutrition_protein": "约 8g",
+    "substitutes": [
+      "r-milk-pumpkin",
+      "r-plain-yogurt",
+      "r-sesame-paste"
+    ],
+    "substituteStaples": [
+      "全麦馒头",
+      "蒸红薯"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "山药养胃加牛奶补钙，是很好的加餐",
+      "乳糖不耐受者把牛奶换成无乳糖奶",
+      "一次喝 200ml，正好是半杯奶的量"
+    ],
+    "difficulty": "简单",
+    "duration": "20 分钟"
+  },
+  {
+    "id": "r-millet-steam-cake",
+    "name": "小米发糕",
+    "category": "snack",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份（1 小块）",
+    "ingredients": [
+      "小米面 80g",
+      "酵母 1g",
+      "温水 40ml",
+      "红枣 2 颗（去核，可省）"
+    ],
+    "steps": [
+      "酵母用 35℃ 温水化开，静置 3 分钟::3 分钟::",
+      "分次加入小米面，揉成软面团::6 分钟::小米面吸水慢，要预留水分",
+      "发酵 40 分钟至 2 倍大::40 分钟::",
+      "倒入模具，撒 2 颗去核红枣碎::3 分钟::",
+      "水开后中火蒸 25 分钟，关火焖 5 分钟::25 分钟::"
+    ],
+    "nutrition_kcal": "约 190 kcal",
+    "nutrition_protein": "约 5g",
+    "substitutes": [
+      "r-mantou",
+      "r-yam-puree",
+      "r-huajuan"
+    ],
+    "substituteStaples": [
+      "温牛奶",
+      "蒸红薯"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "小米制品比精白面更温和，养胃",
+      "一次多做冷冻，早上复蒸 8 分钟",
+      "红枣限量，不放也行"
+    ],
+    "difficulty": "中等",
+    "duration": "80 分钟"
+  },
+  {
+    "id": "r-yam-puree",
+    "name": "山药泥",
+    "category": "snack",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份（150g）",
+    "ingredients": [
+      "铁棍山药 200g",
+      "配方奶 10ml（可省）"
+    ],
+    "steps": [
+      "山药去皮切段，蒸 20 分钟至软透::20 分钟::戴手套防手痒",
+      "趁热压成泥，用勺子压或用料理机::3 分钟::压到没有硬块",
+      "可加 10ml 配方奶调稀，或加 1 勺温牛奶::1 分钟::不加糖，山药本身有甜味",
+      "装碗即食，可冷藏 1 天内吃完::2 分钟::"
+    ],
+    "nutrition_kcal": "约 130 kcal",
+    "nutrition_protein": "约 4g",
+    "substitutes": [
+      "r-steamed-yam",
+      "r-steamed-apple",
+      "r-millet-steam-cake"
+    ],
+    "substituteStaples": [
+      "蒸蛋羹",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "术后胃口差时的理想加餐，绵软好消化",
+      "宝宝也能吃，做辅食很方便",
+      "一次多做放冷藏，两天内吃完"
+    ],
+    "difficulty": "简单",
+    "duration": "28 分钟"
+  },
+  {
+    "id": "r-banana-milk",
+    "name": "香蕉牛奶",
+    "category": "snack",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份（250ml）",
+    "ingredients": [
+      "香蕉 1 根（100g）",
+      "纯牛奶 200ml"
+    ],
+    "steps": [
+      "香蕉剥开，取熟透的部分::2 分钟::表皮有褐斑的更熟更甜",
+      "香蕉切片放入搅拌机::1 分钟::",
+      "倒入牛奶，搅打 30 秒至细腻::1 分钟::",
+      "现做现喝，不要久放::1 分钟::"
+    ],
+    "nutrition_kcal": "约 200 kcal",
+    "nutrition_protein": "约 8g",
+    "substitutes": [
+      "r-milk-pumpkin",
+      "r-yam-milk",
+      "r-warm-milk"
+    ],
+    "substituteStaples": [
+      "全麦馒头",
+      "蒸红薯"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "香蕉蒸熟后更温和，脾胃虚寒的人可以做熟香蕉奶昔",
+      "不加糖，香蕉本身的甜度够了",
+      "喝完记得漱口，牛奶加糖易蛀牙"
+    ],
+    "difficulty": "简单",
+    "duration": "6 分钟"
+  },
+  {
+    "id": "r-black-sesame-powder",
+    "name": "黑芝麻粉",
+    "category": "snack",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份（15g）",
+    "ingredients": [
+      "黑芝麻粉 15g",
+      "温水或牛奶 150ml"
+    ],
+    "steps": [
+      "黑芝麻炒熟后研成粉，装密封罐::10 分钟::炒过的才香",
+      "每次取 15g，冲入 150ml 温牛奶或温水::2 分钟::",
+      "搅匀后立即喝::1 分钟::"
+    ],
+    "nutrition_kcal": "约 110 kcal",
+    "nutrition_protein": "约 3g",
+    "substitutes": [
+      "r-walnut",
+      "r-sesame-paste",
+      "r-yam-milk"
+    ],
+    "substituteStaples": [
+      "全麦馒头",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "黑芝麻含钙、不饱和脂肪酸和黑色素",
+      "每天 15–20g 足够，多了热量超标",
+      "密封避光保存，别买散装的"
+    ],
+    "difficulty": "简单",
+    "duration": "12 分钟"
+  },
+  {
+    "id": "r-goji-barley",
+    "name": "枸杞红枣水",
+    "category": "snack",
+    "phaseTags": [
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份（300ml）",
+    "ingredients": [
+      "红枣 3 颗（去核）",
+      "枸杞 8 粒",
+      "清水 400ml"
+    ],
+    "steps": [
+      "红枣温水泡 10 分钟后去核切片::10 分钟::去核不上火",
+      "红枣加 400ml 水煮开转小火煮 15 分钟::15 分钟::",
+      "关火前 2 分钟放入枸杞::2 分钟::枸杞久煮会烂",
+      "温热饮用::1 分钟::"
+    ],
+    "nutrition_kcal": "约 80 kcal",
+    "nutrition_protein": "约 1g",
+    "substitutes": [
+      "r-warm-milk",
+      "r-steamed-chestnut"
+    ],
+    "substituteStaples": [
+      "全麦馒头",
+      "杂粮饭"
+    ],
+    "tabooFlags": [
+      "KB-ING-RED-DATE"
+    ],
+    "tips": [
+      "红枣每天不超过 5 颗，糖分偏高",
+      "上火、口腔溃疡、血糖高时不要喝",
+      "补气血是传统说法，实际补铁效果有限，别当补品大量喝"
+    ],
+    "difficulty": "简单",
+    "duration": "30 分钟"
+  },
+  {
+    "id": "r-milk-pumpkin",
+    "name": "南瓜牛奶羹",
+    "category": "snack",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "南瓜 150g",
+      "纯牛奶 200ml"
+    ],
+    "steps": [
+      "南瓜去皮切块，蒸 15 分钟至软::15 分钟::",
+      "用勺子压成泥或用料理机打细::3 分钟::",
+      "牛奶倒入锅中加热到微微冒泡，转小火::2 分钟::",
+      "加入南瓜泥搅拌 2 分钟至浓稠::2 分钟::",
+      "关火，加少许盐提味::1 分钟::"
+    ],
+    "nutrition_kcal": "约 200 kcal",
+    "nutrition_protein": "约 7g",
+    "substitutes": [
+      "r-yam-milk",
+      "r-banana-milk",
+      "r-silver-ear-snow-pear"
+    ],
+    "substituteStaples": [
+      "全麦馒头",
+      "蒸红薯"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "南瓜配牛奶，颜色好、口感顺滑",
+      "血糖高的把南瓜减到 100g",
+      "可以当早餐或加餐"
+    ],
+    "difficulty": "简单",
+    "duration": "25 分钟"
+  },
+  {
+    "id": "r-steamed-corn",
+    "name": "蒸玉米",
+    "category": "snack",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份（150g）",
+    "ingredients": [
+      "甜玉米 1 根"
+    ],
+    "steps": [
+      "玉米剥去外皮，保留玉米须::4 分钟::",
+      "水开后蒸 25 分钟::25 分钟::",
+      "稍凉后直接啃着吃::3 分钟::"
+    ],
+    "nutrition_kcal": "约 160 kcal",
+    "nutrition_protein": "约 5g",
+    "substitutes": [
+      "r-steamed-sweet-potato",
+      "r-steamed-chestnut",
+      "r-steamed-edamame"
+    ],
+    "substituteStaples": [
+      "蒸红薯",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "玉米是主食不是零食，吃了要减饭",
+      "玉米须留着，可以煮水喝，对产后水肿有点帮助",
+      "甜玉米升糖比普通玉米快，血糖高要控量"
+    ],
+    "difficulty": "简单",
+    "duration": "32 分钟"
+  },
+  {
+    "id": "r-sweet-potato-milk",
+    "name": "红薯牛奶",
+    "category": "snack",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份（250ml）",
+    "ingredients": [
+      "红薯 150g",
+      "纯牛奶 200ml"
+    ],
+    "steps": [
+      "红薯去皮切块，蒸 20 分钟至软::20 分钟::",
+      "取 100g 红薯压成泥，剩余的切片当加餐::3 分钟::",
+      "牛奶加热到微微冒泡，倒入红薯泥搅匀::3 分钟::",
+      "趁温热食用::1 分钟::"
+    ],
+    "nutrition_kcal": "约 220 kcal",
+    "nutrition_protein": "约 8g",
+    "substitutes": [
+      "r-milk-pumpkin",
+      "r-yam-milk",
+      "r-banana-milk"
+    ],
+    "substituteStaples": [
+      "全麦馒头",
+      "杂粮饭"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "红薯膳食纤维丰富，对产后便秘有帮助",
+      "红薯牛奶是主食加奶，营养密度高",
+      "当作早餐也行，配个鸡蛋更完整"
+    ],
+    "difficulty": "简单",
+    "duration": "28 分钟"
+  },
+  {
+    "id": "r-apple-puree",
+    "name": "苹果泥",
+    "category": "snack",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "苹果 200g::1 个; 清水 50ml::适量",
+    "steps": "苹果去皮去核，切成小块::5 分钟::选红富士，蒸后更甜; 上锅蒸 12 分钟至软烂::12 分钟::加热能让果肉变软，胃更省力; 连同少量蒸出的汁水一起压成泥::3 分钟::现做现吃，别久放氧化",
+    "nutrition_kcal": "约 90 kcal",
+    "nutrition_protein": "约 1g",
+    "substitutes": [
+      "r-steamed-apple",
+      "r-papaya-puree",
+      "r-steamed-pear"
+    ],
+    "substituteStaples": [],
+    "tabooFlags": [],
+    "tips": [
+      "苹果泥是产后头一周最稳妥的水果，纤维细、刺激小",
+      "室温吃或温热吃都可以，别吃冰的"
+    ],
+    "difficulty": "简单",
+    "duration": "18 分钟"
+  },
+  {
+    "id": "r-steamed-banana",
+    "name": "蒸香蕉",
+    "category": "snack",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "香蕉 100g::1 根",
+    "steps": "香蕉剥皮，去掉两端::2 分钟::要熟透的香蕉，青香蕉会加重便秘; 切成段摆盘::1 分钟::切段更容易蒸透; 水开后蒸 8 分钟::8 分钟::蒸到微微发亮、变软即可",
+    "nutrition_kcal": "约 95 kcal",
+    "nutrition_protein": "约 1g",
+    "substitutes": [
+      "r-apple-puree",
+      "r-steamed-pear",
+      "r-papaya-puree"
+    ],
+    "substituteStaples": [],
+    "tabooFlags": [],
+    "tips": [
+      "香蕉润肠通便，产后便秘可以每天半根到一根",
+      "蒸过的香蕉升糖更慢，不容易血糖波动",
+      "偏寒凉，脾胃虚寒的人一次别超过 1 根"
+    ],
+    "difficulty": "简单",
+    "duration": "12 分钟"
+  },
+  {
+    "id": "r-steamed-pear",
+    "name": "蒸雪梨",
+    "category": "snack",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "雪梨 200g::1 个; 冰糖 3g::可省",
+    "steps": "雪梨洗净去核，切成四瓣::5 分钟::核一定要挖干净; 摆入碗中，加一点点冰糖::1 分钟::不加糖也甜，糖能省则省; 上锅蒸 20 分钟至出汁::20 分钟::连汁一起吃; 稍凉后连汤带梨一起吃::2 分钟::温着吃，润燥效果更好",
+    "nutrition_kcal": "约 100 kcal",
+    "nutrition_protein": "约 1g",
+    "substitutes": [
+      "r-silver-ear-snow-pear",
+      "r-apple-puree",
+      "r-steamed-apple"
+    ],
+    "substituteStaples": [],
+    "tabooFlags": [],
+    "tips": [
+      "蒸梨润肺、缓解剖宫产咳嗽时的切口牵拉感",
+      "咳嗽时把梨汁单独喝掉也行"
+    ],
+    "difficulty": "简单",
+    "duration": "25 分钟"
+  },
+  {
+    "id": "r-papaya-puree",
+    "name": "木瓜泥",
+    "category": "snack",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "木瓜 200g::适量",
+    "steps": "木瓜去皮去籽，切块::5 分钟::青木瓜偏涩，熟黄木瓜更甜更软; 上锅蒸 10 分钟::10 分钟::蒸软后更好压泥; 压成泥，可加一点点温水调稀::3 分钟::不加糖，天然甜味",
+    "nutrition_kcal": "约 85 kcal",
+    "nutrition_protein": "约 1g",
+    "substitutes": [
+      "r-apple-puree",
+      "r-papaya-rib-soup",
+      "r-yam-puree"
+    ],
+    "substituteStaples": [],
+    "tabooFlags": [],
+    "tips": [
+      "木瓜里的木瓜蛋白酶有助消化，胃口差时很合适",
+      "青木瓜炖汤更下奶，熟黄木瓜做泥更甜"
+    ],
+    "difficulty": "简单",
+    "duration": "18 分钟"
+  },
+  {
+    "id": "r-blueberry-yogurt",
+    "name": "蓝莓酸奶杯",
+    "category": "snack",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "无糖原味酸奶 150g::1 小盒; 蓝莓 50g::约 10 颗",
+    "steps": "酸奶提前从冰箱拿出来放 10 分钟::10 分钟::太凉会刺激肠胃，回温一点再吃; 蓝莓洗净沥干::3 分钟::现洗现吃，不用泡太久; 蓝莓对半切开铺在酸奶上::2 分钟::切开比整颗更容易入口; 立刻食用，不要久放::1 分钟::酸奶久放会析水",
+    "nutrition_kcal": "约 135 kcal",
+    "nutrition_protein": "约 8g",
+    "substitutes": [
+      "r-plain-yogurt",
+      "r-kiwi-yogurt",
+      "r-banana-milk"
+    ],
+    "substituteStaples": [],
+    "tabooFlags": [],
+    "tips": [
+      "酸奶是钙 + 益生菌的组合，对产后便秘和乳腺恢复都有帮助",
+      "一定要买无糖的，糖会直接影响泌乳和体重"
+    ],
+    "difficulty": "简单",
+    "duration": "5 分钟"
+  },
+  {
+    "id": "r-kiwi-yogurt",
+    "name": "猕猴桃酸奶",
+    "category": "snack",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "无糖原味酸奶 150g::1 小盒; 猕猴桃 1 个::约 80g",
+    "steps": "酸奶回温到室温::10 分钟::常温酸奶更护胃; 猕猴桃去皮切小块::3 分钟::去皮时用勺子刮比刀切省事; 与酸奶拌匀::1 分钟::现拌现吃，维生素 C 不容易被破坏",
+    "nutrition_kcal": "约 130 kcal",
+    "nutrition_protein": "约 7g",
+    "substitutes": [
+      "r-blueberry-yogurt",
+      "r-plain-yogurt",
+      "r-steamed-apple"
+    ],
+    "substituteStaples": [],
+    "tabooFlags": [],
+    "tips": [
+      "猕猴桃的维生素 C 含量在水果里排前，能帮铁吸收",
+      "空腹别吃太多，胃酸多的人饭后吃"
+    ],
+    "difficulty": "简单",
+    "duration": "12 分钟"
+  },
+  {
+    "id": "r-walnut-oat-bowl",
+    "name": "核桃燕麦碗",
+    "category": "snack",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "即食燕麦片 35g::适量; 核桃仁 15g::约 3 个; 无糖酸奶 100g::适量; 蓝莓 30g::可省",
+    "steps": "燕麦片铺在碗底::1 分钟::选原味纯燕麦; 倒上回温的无糖酸奶::1 分钟::酸奶提前 10 分钟回温; 撒上掰碎的核桃仁和蓝莓::2 分钟::核桃掰碎吸收更好; 静置 3 分钟让燕麦吸满水分::3 分钟::想吃脆的就别泡",
+    "nutrition_kcal": "约 280 kcal",
+    "nutrition_protein": "约 12g",
+    "substitutes": [
+      "r-walnut",
+      "r-oat-milk-porridge",
+      "r-blueberry-yogurt"
+    ],
+    "substituteStaples": [],
+    "tabooFlags": [],
+    "tips": [
+      "这是「加餐里的优质蛋白 + 粗粮 + 坚果」三合一，午后最容易饿的时候吃",
+      "坚果一天总量控制在 20g 以内，热量不低"
+    ],
+    "difficulty": "简单",
+    "duration": "5 分钟"
+  },
+  {
+    "id": "r-avocado-milk",
+    "name": "牛油果牛奶",
+    "category": "snack",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "牛油果 100g::约半个; 纯牛奶 200ml::适量",
+    "steps": "牛油果对半切开去核，用勺子挖出果肉::5 分钟::选熟透的，按压有轻微凹陷即可; 果肉放进搅拌杯，加牛奶::2 分钟::也可以用勺子直接压碎; 打匀到没有块状（或用勺背压匀）::3 分钟::喜欢细腻口感就打一下; 立刻饮用::1 分钟::现做现喝，放久了会氧化变黑",
+    "nutrition_kcal": "约 240 kcal",
+    "nutrition_protein": "约 9g",
+    "substitutes": [
+      "r-banana-milk",
+      "r-milk-pumpkin",
+      "r-yam-milk"
+    ],
+    "substituteStaples": [],
+    "tabooFlags": [],
+    "tips": [
+      "牛油果的好脂肪能帮助脂溶性维生素吸收，产后恢复体力很有用",
+      "热量偏高，一天一次就够，放在两餐之间"
+    ],
+    "difficulty": "简单",
+    "duration": "8 分钟"
+  },
+  {
+    "id": "r-black-bean-sesame-paste",
+    "name": "黑豆芝麻糊",
+    "category": "snack",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "黑豆粉 25g::或炒熟黑豆打粉; 黑芝麻粉 10g::适量; 糯米粉 8g::适量; 温水 250ml::适量",
+    "steps": "黑豆提前炒熟打粉，或直接买熟黑豆粉::5 分钟::生黑豆粉有豆腥味，必须炒熟; 黑芝麻小火炒香后研成粉::5 分钟::小火慢炒，别炒糊; 黑豆粉、芝麻粉、糯米粉混合，加温水调匀::3 分钟::先调成稀糊再上锅，才不结块; 中小火不断搅拌 5 分钟至浓稠::5 分钟::一定要不停搅，否则容易糊底; 关火焖 2 分钟即可::2 分钟::稠度按喜好调整",
+    "nutrition_kcal": "约 210 kcal",
+    "nutrition_protein": "约 9g",
+    "substitutes": [
+      "r-sesame-paste",
+      "r-black-sesame-powder",
+      "r-black-bean-congee"
+    ],
+    "substituteStaples": [],
+    "tabooFlags": [],
+    "tips": [
+      "黑豆 + 黑芝麻是植物界的「补铁组合」，可以搭红肉一起吃",
+      "豆类容易胀气，第一次半碗就够"
+    ],
+    "difficulty": "简单",
+    "duration": "20 分钟"
+  },
+  {
+    "id": "r-warm-orange",
+    "name": "温橙子",
+    "category": "snack",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "橙子 1 个::约 200g",
+    "steps": "橙子洗净，对半切开::2 分钟::表皮洗掉表面农残; 切块或用手掰成小瓣::2 分钟::手掰比刀切保留更多汁水; 连皮带瓣吃，温水泡 3 分钟再吃更温::3 分钟::带一点白络一起吃，纤维更足",
+    "nutrition_kcal": "约 95 kcal",
+    "nutrition_protein": "约 2g",
+    "substitutes": [
+      "r-steamed-apple",
+      "r-steamed-pear",
+      "r-blueberry-yogurt"
+    ],
+    "substituteStaples": [],
+    "tabooFlags": [],
+    "tips": [
+      "橙子维C 高，饭后半小时吃能帮铁吸收",
+      "一天 1 个就够，糖分不低，别当水果无限量"
+    ],
+    "difficulty": "简单",
+    "duration": "8 分钟"
+  },
+  {
+    "id": "r-fresh-blueberry",
+    "name": "蓝莓",
+    "category": "snack",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "蓝莓 100g::洗净",
+    "steps": "蓝莓用淡盐水泡 3 分钟后冲洗::5 分钟::泡一下更容易洗干净; 沥干水分，挑去发坏的::2 分钟::坏的会影响口感; 常温或冷藏直接食用::1 分钟::冷藏后风味更明显",
+    "nutrition_kcal": "约 60 kcal",
+    "nutrition_protein": "约 1g",
+    "substitutes": [
+      "r-strawberry-yogurt",
+      "r-kiwi-yogurt",
+      "r-blueberry-yogurt"
+    ],
+    "substituteStaples": [],
+    "tabooFlags": [],
+    "tips": [
+      "花青素抗氧化，产后恢复期每天一小盒很合适",
+      "蓝莓容易坏，买小份多次买，买回来先洗再存"
+    ],
+    "difficulty": "简单",
+    "duration": "8 分钟"
+  },
+  {
+    "id": "r-strawberry-yogurt",
+    "name": "草莓酸奶碗",
+    "category": "snack",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "草莓 100g::洗净; 无糖酸奶 150g::1 小盒; 核桃仁 5g::可省",
+    "steps": "草莓去蒂，淡盐水泡 3 分钟后冲净::5 分钟::草莓表面容易藏农残; 草莓切片或切块::3 分钟::切大块吃着更过瘾; 酸奶倒入碗中，铺上草莓::2 分钟::选无糖酸奶，甜味靠水果; 撒少量核桃碎::1 分钟::坚果一天 10g 封顶",
+    "nutrition_kcal": "约 175 kcal",
+    "nutrition_protein": "约 8g",
+    "substitutes": [
+      "r-blueberry-yogurt",
+      "r-kiwi-yogurt",
+      "r-plain-yogurt"
+    ],
+    "substituteStaples": [],
+    "tabooFlags": [],
+    "tips": [
+      "酸奶 + 水果同时补钙和维C，是最省事的加餐",
+      "益生菌有助于产后便秘，但要和抗生素间隔 2 小时"
+    ],
+    "difficulty": "简单",
+    "duration": "12 分钟"
+  },
+  {
+    "id": "r-pumpkin-puree",
+    "name": "南瓜泥",
+    "category": "snack",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "南瓜 150g::适量",
+    "steps": "南瓜去皮切块::5 分钟::皮硬不好消化一定去掉; 上锅蒸 15 分钟至完全软烂::17 分钟::用筷子能轻松插透; 用勺子压成细泥::4 分钟::压泥器更细腻; 温热食用，一次 80–100g::1 分钟::第一次吃半勺试试",
+    "nutrition_kcal": "约 75 kcal",
+    "nutrition_protein": "约 2g",
+    "substitutes": [
+      "r-yam-puree",
+      "r-apple-puree",
+      "r-papaya-puree"
+    ],
+    "substituteStaples": [],
+    "tabooFlags": [],
+    "tips": [
+      "南瓜泥是术后第 2–3 天很推荐的加餐，甜度天然",
+      "腹胀或胀气时少吃，腹胀好了再加量"
+    ],
+    "difficulty": "简单",
+    "duration": "28 分钟"
+  },
+  {
+    "id": "r-carrot-puree",
+    "name": "胡萝卜泥",
+    "category": "snack",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "胡萝卜 120g::适量; 温水 20ml::适量",
+    "steps": "胡萝卜去皮切薄片::5 分钟::切薄一点更容易蒸透; 上锅蒸 18 分钟至软烂::20 分钟::蒸到能用手指轻松捏碎; 加少量温水，用辅食机打细或压成泥::4 分钟::不加油不加盐; 温热食用，一次 80g 左右::1 分钟::颜色天然，橙黄是正常的",
+    "nutrition_kcal": "约 55 kcal",
+    "nutrition_protein": "约 1g",
+    "substitutes": [
+      "r-pumpkin-puree",
+      "r-apple-puree",
+      "r-yam-puree"
+    ],
+    "substituteStaples": [],
+    "tabooFlags": [],
+    "tips": [
+      "胡萝卜泥一天一次，补充β-胡萝卜素",
+      "刚开始吃可能觉得有点怪，放南瓜泥里一起更香"
+    ],
+    "difficulty": "简单",
+    "duration": "30 分钟"
+  },
+  {
+    "id": "r-banana-puree",
+    "name": "香蕉泥",
+    "category": "snack",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "香蕉 1 根::约 120g",
+    "steps": "香蕉剥皮，去掉表面两根筋::2 分钟::香蕉筋不好消化，务必去掉; 用勺子压成泥，或用辅食机打细::4 分钟::熟香蕉更甜更好压; 可以加 10ml 温米汤调稀::2 分钟::太稠就调稀一点好吞咽; 现做现吃，避免氧化发黑::1 分钟::放久了会变黑发酸",
+    "nutrition_kcal": "约 105 kcal",
+    "nutrition_protein": "约 2g",
+    "substitutes": [
+      "r-papaya-puree",
+      "r-apple-puree",
+      "r-pumpkin-puree"
+    ],
+    "substituteStaples": [],
+    "tabooFlags": [
+      "寒凉水果，量要小"
+    ],
+    "tips": [
+      "香蕉润肠通便，产后便秘时很合适",
+      "香蕉属于寒凉水果，按中医讲究产后头两周少吃，量要小"
+    ],
+    "difficulty": "简单",
+    "duration": "10 分钟"
+  },
+  {
+    "id": "r-apple-steam-puree",
+    "name": "蒸苹果泥",
+    "category": "snack",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "苹果 1 个::约 200g",
+    "steps": "苹果洗净去皮，切成小块::5 分钟::带皮蒸也行，但去皮更好消化; 上锅蒸 12 分钟至软::14 分钟::蒸过的苹果不凉不生，肠胃更舒服; 压成泥或用勺子刮成泥::4 分钟::不用加糖，蒸完自带甜味; 温热食用，一次 100g 左右::1 分钟::冷藏后也可以，但别冰镇",
+    "nutrition_kcal": "约 95 kcal",
+    "nutrition_protein": "约 1g",
+    "substitutes": [
+      "r-apple-puree",
+      "r-pumpkin-puree",
+      "r-papaya-puree"
+    ],
+    "substituteStaples": [],
+    "tabooFlags": [],
+    "tips": [
+      "苹果性平，蒸熟后是月子期最安全的水果之一",
+      "蒸苹果泥适合产后没胃口、水果吃不下的时候"
+    ],
+    "difficulty": "简单",
+    "duration": "25 分钟"
+  }
+]

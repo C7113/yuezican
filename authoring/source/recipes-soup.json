@@ -1,0 +1,1463 @@
+[
+  {
+    "id": "r-crucian-tofu-soup",
+    "name": "鲫鱼豆腐汤",
+    "category": "soup",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "鲫鱼 1 条（约 400g）",
+      "嫩豆腐 100g",
+      "姜 4 片",
+      "葱段 2 根",
+      "盐 1g",
+      "植物油 5g"
+    ],
+    "steps": [
+      "鲫鱼处理干净（去腮、去鳞、刮净腹内黑膜），两面用厨房纸吸干::8 分钟::擦干再煎才不粘锅",
+      "豆腐切 1.5cm 厚块，放入淡盐水中焯 1 分钟去豆腥，捞出沥干::3 分钟::",
+      "锅中放 5g 油，中火把鱼煎至两面微黄::4 分钟::用勺子按压鱼身，能轻松翻面说明定型了",
+      "倒入 600ml 滚水，大火冲 3 分钟至汤色发白::3 分钟::必须是滚水，冷水汤不出白",
+      "转小火煮 12 分钟至汤浓白，加豆腐再煮 5 分钟::15 分钟::",
+      "加盐调味，撒葱段，连汤带肉装碗::2 分钟::浮油已经很少，不需要额外撇"
+    ],
+    "nutrition_kcal": "约 260 kcal",
+    "nutrition_protein": "约 25g",
+    "substitutes": [
+      "r-crucian-soup",
+      "r-tomato-fish-soup"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "杂粮饭"
+    ],
+    "tabooFlags": [
+      "KB-TAB-THICK-BROTH"
+    ],
+    "tips": [
+      "汤要连鱼肉一起吃，营养在肉里不在汤里",
+      "喝汤前再撇一次浮油更稳妥",
+      "涨奶明显时一周不超过 2 次，避免高脂加重涨奶"
+    ],
+    "difficulty": "中等",
+    "duration": "45 分钟"
+  },
+  {
+    "id": "r-crucian-soup",
+    "name": "鲫鱼汤",
+    "category": "soup",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "鲫鱼 1 条（约 400g）",
+      "姜 5 片",
+      "葱 2 根",
+      "盐 1g",
+      "植物油 5g"
+    ],
+    "steps": [
+      "鲫鱼去腮刮鳞，腹内黑膜务必刮净，冲洗干净::8 分钟::",
+      "用厨房纸把鱼身内外擦干，抹少许盐腌 10 分钟::10 分钟::腌过的鱼煎出来更香",
+      "锅烧热放 5g 油，下鱼中火煎 3 分钟至一面定型::3 分钟::",
+      "翻面再煎 2 分钟，两面微黄::2 分钟::",
+      "一次倒入 700ml 滚水，大火煮 5 分钟至汤变白::5 分钟::",
+      "转小火加盖煮 15 分钟，加盐、撒葱段::15 分钟::"
+    ],
+    "nutrition_kcal": "约 230 kcal",
+    "nutrition_protein": "约 24g",
+    "substitutes": [
+      "r-crucian-tofu-soup",
+      "r-yam-chicken-soup"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "蒸红薯"
+    ],
+    "tabooFlags": [
+      "KB-TAB-THICK-BROTH"
+    ],
+    "tips": [
+      "鲫鱼刺多，喝汤慢一点，吃肉时用筷子拨开鱼骨",
+      "汤白是脂肪乳化出来的，所以必须撇油",
+      "每周吃鱼 2–3 次，鲫鱼是低汞鱼"
+    ],
+    "difficulty": "中等",
+    "duration": "50 分钟"
+  },
+  {
+    "id": "r-tomato-beef-soup",
+    "name": "番茄牛腩汤",
+    "category": "soup",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "牛腩 150g",
+      "番茄 半个（75g）",
+      "洋葱 50g",
+      "姜 3 片",
+      "番茄膏 5g",
+      "盐 1.5g"
+    ],
+    "steps": [
+      "牛腩切块冷水下锅，加姜片焯水 5 分钟，撇净浮沫后捞出冲净::8 分钟::焯水是去血沫的关键",
+      "番茄去皮切块，洋葱切丝::6 分钟::",
+      "锅中放油炒香洋葱，下番茄块炒 5 分钟至出沙::5 分钟::炒出沙汤才浓",
+      "加番茄膏再炒 1 分钟，加牛腩翻炒均匀::2 分钟::",
+      "加 700ml 热水，小火炖 60 分钟至牛腩软烂::60 分钟::筷子能轻松夹断",
+      "加盐调味，撇净浮油再盛出::2 分钟::"
+    ],
+    "nutrition_kcal": "约 340 kcal",
+    "nutrition_protein": "约 26g",
+    "substitutes": [
+      "r-winter-melon-rib-soup",
+      "r-beef-potato"
+    ],
+    "substituteStaples": [
+      "杂粮饭",
+      "软米饭"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "牛肉的血红素铁吸收率远高于植物铁，产后贫血很适合",
+      "番茄的维C 还能帮助牛肉里的铁吸收",
+      "一次多做分装冷冻，随时复热"
+    ],
+    "difficulty": "中等",
+    "duration": "90 分钟"
+  },
+  {
+    "id": "r-winter-melon-rib-soup",
+    "name": "冬瓜排骨汤",
+    "category": "soup",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "猪肋排 150g",
+      "冬瓜 150g",
+      "姜 3 片",
+      "盐 1.5g"
+    ],
+    "steps": [
+      "排骨冷水下锅，加姜片焯 5 分钟，撇净浮沫捞出冲净::8 分钟::",
+      "排骨与姜片放入锅中，加 800ml 水，大火煮开转小火炖 40 分钟::40 分钟::",
+      "冬瓜去皮去瓤切 1.5cm 厚块::5 分钟::",
+      "冬瓜下锅再煮 12 分钟至透明能用筷子夹透::12 分钟::冬瓜久煮会化",
+      "加盐调味，撇去表层浮油::2 分钟::"
+    ],
+    "nutrition_kcal": "约 280 kcal",
+    "nutrition_protein": "约 18g",
+    "substitutes": [
+      "r-lean-pork-winter-melon-soup",
+      "r-corn-carrot-rib-soup"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "蒸红薯"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "冬瓜利水，产后水肿时可以喝",
+      "排骨汤的钙其实很少，别指望它补钙",
+      "撇油这步别省"
+    ],
+    "difficulty": "简单",
+    "duration": "65 分钟"
+  },
+  {
+    "id": "r-mushroom-veg-soup",
+    "name": "菌菇蔬菜汤",
+    "category": "soup",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "口蘑 60g",
+      "香菇 2 朵",
+      "白菜 100g",
+      "姜 2 片",
+      "盐 1g",
+      "香油 2g"
+    ],
+    "steps": [
+      "口蘑与香菇切片，白菜切段::6 分钟::",
+      "锅中少油，下姜片和香菇炒 2 分钟出香::2 分钟::干香菇要先泡发",
+      "加 600ml 热水煮开::4 分钟::",
+      "下口蘑煮 5 分钟，再下白菜煮 3 分钟::8 分钟::",
+      "加盐，关火后淋 2g 香油::1 分钟::"
+    ],
+    "nutrition_kcal": "约 110 kcal",
+    "nutrition_protein": "约 5g",
+    "substitutes": [
+      "r-seaweed-egg-soup",
+      "r-tomato-egg-soup"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "菌菇鲜味足，不用放味精也香",
+      "香菇含多糖，对产后免疫有帮助",
+      "汤清淡低热量，适合体重管理期"
+    ],
+    "difficulty": "简单",
+    "duration": "25 分钟"
+  },
+  {
+    "id": "r-tomato-egg-soup",
+    "name": "番茄蛋花汤",
+    "category": "soup",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "番茄 半个（75g）",
+      "鸡蛋 1 个",
+      "淀粉水 15ml",
+      "盐 1g",
+      "香油 2g"
+    ],
+    "steps": [
+      "番茄去皮切小块::4 分钟::",
+      "锅中少油炒番茄 4 分钟至软烂出汁::4 分钟::",
+      "加 500ml 热水煮开，调盐::4 分钟::",
+      "淋入淀粉水勾薄芡，边淋边搅::1 分钟::薄芡能让汤挂得住蛋花",
+      "关火后缓缓淋入蛋液，静置 20 秒再轻推成蛋花::1 分钟::"
+    ],
+    "nutrition_kcal": "约 130 kcal",
+    "nutrition_protein": "约 7g",
+    "substitutes": [
+      "r-seaweed-egg-soup",
+      "r-mushroom-veg-soup"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "蒸南瓜"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "关火后再淋蛋液，蛋花才嫩",
+      "汤里加一点点油能帮助脂溶性维生素吸收",
+      "5 分钟就能上桌，胃口差时的救急汤"
+    ],
+    "difficulty": "简单",
+    "duration": "15 分钟"
+  },
+  {
+    "id": "r-loofah-egg-soup",
+    "name": "丝瓜蛋汤",
+    "category": "soup",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "丝瓜 150g",
+      "鸡蛋 1 个",
+      "姜 2 片",
+      "盐 1g",
+      "植物油 3g"
+    ],
+    "steps": [
+      "丝瓜刮去硬皮，切成 1cm 滚刀块，泡淡盐水防氧化::6 分钟::不去外皮也行",
+      "锅中放油爆香姜片::1 分钟::",
+      "下丝瓜翻炒 1 分钟，加 500ml 热水煮开::5 分钟::",
+      "煮 3 分钟至丝瓜变软变绿::3 分钟::",
+      "关火淋蛋液成蛋花，加盐调味::1 分钟::"
+    ],
+    "nutrition_kcal": "约 120 kcal",
+    "nutrition_protein": "约 7g",
+    "substitutes": [
+      "r-tomato-egg-soup",
+      "r-mushroom-veg-soup"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "丝瓜性凉，产后畏寒时少喝",
+      "丝瓜通乳下奶是民间说法，实际作用有限",
+      "连汤带蛋一起吃才有蛋白"
+    ],
+    "difficulty": "简单",
+    "duration": "18 分钟"
+  },
+  {
+    "id": "r-corn-carrot-rib-soup",
+    "name": "玉米胡萝卜排骨汤",
+    "category": "soup",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "猪肋排 150g",
+      "甜玉米 1 根（150g）",
+      "胡萝卜 100g",
+      "姜 3 片",
+      "盐 1.5g"
+    ],
+    "steps": [
+      "排骨冷水下锅焯 5 分钟，撇沫捞出冲净::8 分钟::",
+      "玉米切段，胡萝卜切滚刀块::7 分钟::",
+      "所有材料入锅，加 800ml 水大火煮开::5 分钟::",
+      "转小火炖 45 分钟::45 分钟::",
+      "加盐调味，撇净浮油::2 分钟::"
+    ],
+    "nutrition_kcal": "约 300 kcal",
+    "nutrition_protein": "约 19g",
+    "substitutes": [
+      "r-winter-melon-rib-soup",
+      "r-lotus-rib-soup"
+    ],
+    "substituteStaples": [
+      "杂粮饭",
+      "软米饭"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "胡萝卜的 β-胡萝卜素是脂溶性的，配汤里的油吸收更好",
+      "玉米须留着一起煮，产后水肿可以喝玉米须水",
+      "这是一道营养密度比较全的汤"
+    ],
+    "difficulty": "简单",
+    "duration": "70 分钟"
+  },
+  {
+    "id": "r-yam-chicken-soup",
+    "name": "山药鸡汤",
+    "category": "soup",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "去皮鸡腿肉 150g",
+      "山药 150g",
+      "姜 3 片",
+      "枸杞 5 粒",
+      "盐 1.5g"
+    ],
+    "steps": [
+      "鸡肉冷水下锅，加姜片焯 3 分钟撇沫，捞出冲净::6 分钟::",
+      "山药去皮切段，泡水防氧化::6 分钟::",
+      "鸡肉加 700ml 水小火炖 30 分钟::30 分钟::",
+      "加山药再炖 15 分钟::15 分钟::",
+      "加枸杞煮 3 分钟，加盐调味，撇油::5 分钟::"
+    ],
+    "nutrition_kcal": "约 290 kcal",
+    "nutrition_protein": "约 22g",
+    "substitutes": [
+      "r-chicken-noodles",
+      "r-crucian-soup"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "用去皮鸡腿，去皮能去掉大部分脂肪",
+      "山药健脾，适合胃口差、容易腹泻",
+      "枸杞只是点缀，不要多放"
+    ],
+    "difficulty": "简单",
+    "duration": "60 分钟"
+  },
+  {
+    "id": "r-lotus-rib-soup",
+    "name": "莲藕排骨汤",
+    "category": "soup",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "猪肋排 150g",
+      "莲藕 200g",
+      "姜 3 片",
+      "盐 1.5g"
+    ],
+    "steps": [
+      "排骨焯水去血沫::8 分钟::",
+      "莲藕去皮切滚刀块，泡水防氧化::8 分钟::选粉藕炖汤才软糯",
+      "排骨加 800ml 水，小火炖 40 分钟::40 分钟::",
+      "加莲藕继续炖 25 分钟至藕能用筷子夹断::25 分钟::",
+      "加盐调味，撇油::2 分钟::"
+    ],
+    "nutrition_kcal": "约 320 kcal",
+    "nutrition_protein": "约 18g",
+    "substitutes": [
+      "r-winter-melon-rib-soup",
+      "r-chestnut-rib-soup"
+    ],
+    "substituteStaples": [
+      "杂粮饭",
+      "蒸山药"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "莲藕是 P3 之后的好选择，纤维足又不刺激",
+      "藕切得厚一点更耐炖",
+      "纤维含量高，术后早期不要喝"
+    ],
+    "difficulty": "简单",
+    "duration": "75 分钟"
+  },
+  {
+    "id": "r-pork-trotter-soup",
+    "name": "猪蹄黄豆汤",
+    "category": "soup",
+    "phaseTags": [
+      "P3",
+      "P4"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "猪蹄 1 只（约 500g）",
+      "黄豆 30g",
+      "姜 4 片",
+      "盐 1.5g"
+    ],
+    "steps": [
+      "黄豆提前泡 4 小时以上::240 分钟::泡不充分会胀气",
+      "猪蹄剁成块，冷水下锅焯 8 分钟，撇净浮沫捞出冲净::10 分钟::",
+      "猪蹄与姜片入锅，加 900ml 水小火炖 90 分钟::90 分钟::",
+      "加黄豆继续炖 40 分钟::40 分钟::",
+      "加盐调味，撇净表层浮油，只喝清汤吃少量肉::3 分钟::"
+    ],
+    "nutrition_kcal": "约 380 kcal",
+    "nutrition_protein": "约 20g",
+    "substitutes": [
+      "r-crucian-tofu-soup",
+      "r-yam-chicken-soup"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "杂粮饭"
+    ],
+    "tabooFlags": [
+      "KB-ING-PORK-TROTTER",
+      "KB-TAB-THICK-BROTH"
+    ],
+    "tips": [
+      "这碗汤脂肪很高，每周不超过 2 次",
+      "涨奶期和堵奶期不要喝",
+      "汤里的营养其实在肉上，尽量吃肉少喝汤"
+    ],
+    "difficulty": "中等",
+    "duration": "140 分钟"
+  },
+  {
+    "id": "r-papaya-rib-soup",
+    "name": "木瓜排骨汤",
+    "category": "soup",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "猪肋排 150g",
+      "青木瓜 200g",
+      "姜 3 片",
+      "盐 1.5g"
+    ],
+    "steps": [
+      "排骨焯水去沫::8 分钟::",
+      "青木瓜去皮去籽切块::6 分钟::不要用完全熟透的黄木瓜",
+      "排骨加 800ml 水小火炖 50 分钟::50 分钟::",
+      "加木瓜再煮 12 分钟至微软::12 分钟::",
+      "加盐调味，撇油::2 分钟::"
+    ],
+    "nutrition_kcal": "约 300 kcal",
+    "nutrition_protein": "约 18g",
+    "substitutes": [
+      "r-crucian-tofu-soup",
+      "r-winter-melon-rib-soup"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "蒸红薯"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "青木瓜的木瓜蛋白酶有助于蛋白质消化吸收",
+      "木瓜别煮太久，久了会发苦",
+      "木瓜也算水果，每天计入 200–350g 的水果量"
+    ],
+    "difficulty": "简单",
+    "duration": "70 分钟"
+  },
+  {
+    "id": "r-seaweed-egg-soup",
+    "name": "紫菜蛋花汤",
+    "category": "soup",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "紫菜 5g",
+      "鸡蛋 1 个",
+      "虾皮 3g",
+      "香油 2g",
+      "盐 0.5g"
+    ],
+    "steps": [
+      "紫菜撕小片放碗底，虾皮冲洗一下铺上::3 分钟::",
+      "锅中加 500ml 水烧开::4 分钟::",
+      "关火后缓缓淋入蛋液，静置 20 秒再推散::1 分钟::",
+      "把蛋花汤冲入碗中，加盐和香油::1 分钟::"
+    ],
+    "nutrition_kcal": "约 90 kcal",
+    "nutrition_protein": "约 7g",
+    "substitutes": [
+      "r-tomato-egg-soup",
+      "r-mushroom-veg-soup"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "紫菜含碘，哺乳期补碘选它比保健品更安全",
+      "3 分钟就能上桌，特别适合没时间做饭的时候",
+      "虾皮本身有咸味，盐要少放"
+    ],
+    "difficulty": "简单",
+    "duration": "10 分钟"
+  },
+  {
+    "id": "r-spinach-liver-soup",
+    "name": "菠菜猪肝汤",
+    "category": "soup",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "猪肝 50g",
+      "菠菜 100g",
+      "姜 3 片",
+      "盐 1g",
+      "料酒 3g"
+    ],
+    "steps": [
+      "猪肝切薄片，用清水冲洗 2 遍去血水，泡淡盐水 20 分钟::20 分钟::血水不泡掉汤会有腥味",
+      "菠菜去根洗净，切段，焯水 30 秒去草酸::3 分钟::焯水是为了去掉大部分草酸",
+      "锅中加 500ml 水和姜片烧开，下猪肝片煮 3 分钟::3 分钟::",
+      "加菠菜煮 1 分钟，关火加盐::2 分钟::",
+      "淋 3g 料酒去腥::1 分钟::"
+    ],
+    "nutrition_kcal": "约 150 kcal",
+    "nutrition_protein": "约 13g",
+    "substitutes": [
+      "r-duck-blood-tofu-soup",
+      "r-chicken-congee"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "蒸红薯"
+    ],
+    "tabooFlags": [
+      "KB-ING-LIVER"
+    ],
+    "tips": [
+      "猪肝每周 1–2 次、每次 50g 就够，维生素A 过多会中毒",
+      "补铁效率高，但同时要吃维C 食物",
+      "菠菜一定要焯水去草酸，否则影响钙吸收"
+    ],
+    "difficulty": "简单",
+    "duration": "30 分钟"
+  },
+  {
+    "id": "r-duck-blood-tofu-soup",
+    "name": "鸭血豆腐汤",
+    "category": "soup",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "鸭血 100g",
+      "嫩豆腐 100g",
+      "青菜 50g",
+      "姜 2 片",
+      "盐 1g",
+      "香油 2g"
+    ],
+    "steps": [
+      "鸭血切块，冷水下锅焯 2 分钟撇沫，捞出冲净::5 分钟::焯水去掉血沫和腥味",
+      "豆腐切块焯水 1 分钟::3 分钟::",
+      "锅中加 500ml 水和姜片烧开::4 分钟::",
+      "下鸭血和豆腐煮 5 分钟::5 分钟::",
+      "加青菜煮 1 分钟，加盐，淋香油::2 分钟::"
+    ],
+    "nutrition_kcal": "约 140 kcal",
+    "nutrition_protein": "约 13g",
+    "substitutes": [
+      "r-spinach-liver-soup",
+      "r-shrimp-tofu-soup"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "鸭血是温和的高铁食物，比猪肝更适合常规补铁",
+      "选正规厂家产品，开封后当天吃完",
+      "一定要彻底煮熟"
+    ],
+    "difficulty": "简单",
+    "duration": "20 分钟"
+  },
+  {
+    "id": "r-shrimp-tofu-soup",
+    "name": "虾仁豆腐羹",
+    "category": "soup",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "虾仁 80g",
+      "嫩豆腐 100g",
+      "鸡蛋 1 个",
+      "淀粉水 20ml",
+      "姜 2 片",
+      "盐 1g"
+    ],
+    "steps": [
+      "虾仁去虾线，用少许盐和淀粉抓洗后冲净，吸干水分::6 分钟::",
+      "豆腐切小丁，焯水 1 分钟::3 分钟::",
+      "锅中加 500ml 热水和姜片烧开，下豆腐煮 3 分钟::4 分钟::",
+      "下虾仁煮 2 分钟至变红卷曲::2 分钟::虾仁一变色就熟，久煮变柴",
+      "淋淀粉水勾芡，关火后淋蛋液成蛋花，加盐::2 分钟::"
+    ],
+    "nutrition_kcal": "约 200 kcal",
+    "nutrition_protein": "约 20g",
+    "substitutes": [
+      "r-duck-blood-tofu-soup",
+      "r-egg-drop-soup"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "蒸红薯"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "虾仁是高钙高锌食材，钙含量在食物里排前列",
+      "第一次吃虾要观察有无过敏",
+      "虾头胆固醇高，不要吃"
+    ],
+    "difficulty": "简单",
+    "duration": "20 分钟"
+  },
+  {
+    "id": "r-egg-drop-soup",
+    "name": "蛋花羹",
+    "category": "soup",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "鸡蛋 2 个",
+      "温水 350ml",
+      "盐 0.5g",
+      "香油 2g"
+    ],
+    "steps": [
+      "鸡蛋打散，加 1.5 倍温水搅匀::3 分钟::水温 40℃ 左右，别用开水",
+      "蛋液过筛去掉泡沫::2 分钟::",
+      "锅中水烧开后转小火，缓缓倒入蛋液并用勺子划圈::3 分钟::边倒边搅才能出细嫩蛋花",
+      "煮 1 分钟至蛋液凝固，加盐::2 分钟::",
+      "关火淋香油::1 分钟::"
+    ],
+    "nutrition_kcal": "约 150 kcal",
+    "nutrition_protein": "约 13g",
+    "substitutes": [
+      "r-egg-milk-custard",
+      "r-tomato-egg-soup"
+    ],
+    "substituteStaples": [
+      "小米粥",
+      "软面条"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "这是术后吃不下饭时的救急食品",
+      "过筛这步决定口感，别省",
+      "宝宝也能吃，做辅食很好用"
+    ],
+    "difficulty": "简单",
+    "duration": "12 分钟"
+  },
+  {
+    "id": "r-lean-pork-winter-melon-soup",
+    "name": "瘦肉冬瓜汤",
+    "category": "soup",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "猪里脊 80g",
+      "冬瓜 150g",
+      "姜 2 片",
+      "盐 1g",
+      "淀粉水 10ml"
+    ],
+    "steps": [
+      "里脊切薄片，用少许盐、淀粉水抓匀腌 10 分钟::10 分钟::上浆后肉片更嫩",
+      "冬瓜去皮去瓤切薄片::5 分钟::",
+      "锅中加 600ml 水和姜片烧开，下冬瓜煮 5 分钟至透明::6 分钟::",
+      "下肉片煮 2 分钟至变白::2 分钟::",
+      "加盐调味，撇净浮沫::1 分钟::"
+    ],
+    "nutrition_kcal": "约 170 kcal",
+    "nutrition_protein": "约 16g",
+    "substitutes": [
+      "r-winter-melon-rib-soup",
+      "r-mushroom-veg-soup"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "瘦肉的脂肪远低于排骨，但蛋白一样高",
+      "冬瓜利水消肿，水肿期可以常喝",
+      "肉片下锅后别搅太狠，否则散碎"
+    ],
+    "difficulty": "简单",
+    "duration": "25 分钟"
+  },
+  {
+    "id": "r-tomato-fish-soup",
+    "name": "番茄鱼片汤",
+    "category": "soup",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "龙利鱼 120g",
+      "番茄 半个（75g）",
+      "姜 3 片",
+      "淀粉水 15ml",
+      "盐 1g"
+    ],
+    "steps": [
+      "龙利鱼解冻后斜刀片成薄片，用盐和淀粉水抓匀腌 10 分钟::10 分钟::",
+      "番茄去皮切块::4 分钟::",
+      "锅中少油炒番茄 5 分钟至出沙，加 600ml 热水煮开::7 分钟::",
+      "转小火，逐片下入鱼片煮 3 分钟至变白::3 分钟::",
+      "加盐调味，撇去浮沫::1 分钟::"
+    ],
+    "nutrition_kcal": "约 200 kcal",
+    "nutrition_protein": "约 22g",
+    "substitutes": [
+      "r-crucian-tofu-soup",
+      "r-crucian-soup"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "杂粮饭"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "龙利鱼是高蛋白低脂鱼，孕期哺乳期都适合",
+      "鱼片下锅后不要用铲子翻，晃锅即可",
+      "鱼汤里的鱼一定要吃光"
+    ],
+    "difficulty": "简单",
+    "duration": "25 分钟"
+  },
+  {
+    "id": "r-chestnut-rib-soup",
+    "name": "板栗排骨汤",
+    "category": "soup",
+    "phaseTags": [
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "猪肋排 150g",
+      "板栗仁 80g",
+      "姜 3 片",
+      "盐 1.5g"
+    ],
+    "steps": [
+      "排骨焯水去血沫::8 分钟::",
+      "板栗仁提前泡 20 分钟去皮::20 分钟::",
+      "排骨加 800ml 水小火炖 45 分钟::45 分钟::",
+      "加板栗再炖 20 分钟至板栗粉糯::20 分钟::",
+      "加盐调味，撇油::2 分钟::"
+    ],
+    "nutrition_kcal": "约 340 kcal",
+    "nutrition_protein": "约 18g",
+    "substitutes": [
+      "r-lotus-rib-soup",
+      "r-winter-melon-rib-soup"
+    ],
+    "substituteStaples": [
+      "杂粮饭",
+      "蒸山药"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "板栗是主食不是零食，吃了要减其他主食",
+      "板栗淀粉含量高，血糖异常者少吃",
+      "板栗养胃，但过量容易胀气"
+    ],
+    "difficulty": "简单",
+    "duration": "90 分钟"
+  },
+  {
+    "id": "r-chicken-egg-soft-soup",
+    "name": "鸡肉蛋花汤",
+    "category": "soup",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "鸡胸肉 50g::适量; 鸡蛋 1 个::适量; 姜 3 片::适量; 清水 600ml::适量; 香油 2g::几滴",
+    "steps": "鸡胸肉剁成细泥，加少许水澥开::5 分钟::剁成泥比切丝更好入口; 锅中加水和姜片烧开::5 分钟::姜能去腥; 转小火，把鸡肉泥一点一点拨进汤里::3 分钟::边拨边搅，成絮状最好喝; 鸡蛋打散，缓缓淋入并搅出蛋花::2 分钟::汤保持微沸，蛋花才嫩; 加盐、淋香油即可::1 分钟::汤要撇净浮油",
+    "nutrition_kcal": "约 145 kcal",
+    "nutrition_protein": "约 16g",
+    "substitutes": [],
+    "substituteStaples": [],
+    "tabooFlags": [],
+    "tips": [],
+    "difficulty": "简单",
+    "duration": "20 分钟"
+  },
+  {
+    "id": "r-cabbage-egg-soup",
+    "name": "白菜蛋花汤",
+    "category": "soup",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "白菜 150g::适量; 鸡蛋 1 个::适量; 姜 2 片::适量; 清水 600ml::适量; 香油 2g::几滴",
+    "steps": "白菜取嫩叶切碎::5 分钟::只用菜叶，菜帮太硬; 锅中水烧开，下姜片和白菜煮 5 分钟::6 分钟::煮到菜叶软烂; 鸡蛋打散，缓缓淋入，边淋边搅::2 分钟::汤微沸时淋，蛋花才漂亮; 加盐、淋香油::1 分钟::清淡到底，术后肠胃不闹",
+    "nutrition_kcal": "约 120 kcal",
+    "nutrition_protein": "约 7g",
+    "substitutes": [
+      "r-mushroom-veg-soup",
+      "r-tomato-egg-soup",
+      "r-egg-drop-soup"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥",
+      "蒸山药"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "白菜水分足、纤维细，是产后缓解便秘的好选择",
+      "这碗汤连汤带菜一起喝，钙和纤维都能补到"
+    ],
+    "difficulty": "简单",
+    "duration": "15 分钟"
+  },
+  {
+    "id": "r-silken-tofu-soup",
+    "name": "嫩豆腐羹",
+    "category": "soup",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "嫩豆腐 200g::适量; 鸡蛋 1 个::适量; 清水 500ml::适量; 盐 0.5g::少许; 香油 2g::几滴",
+    "steps": "嫩豆腐切小丁::3 分钟::切小一点更易入口; 锅中加清水烧开，下豆腐丁煮 5 分钟::6 分钟::豆腐用煮不用炒，更养胃; 鸡蛋打散缓缓淋入，边淋边搅::2 分钟::蛋花能让羹更稠更滑; 加盐、淋香油即可::1 分钟::保持清淡，盐越少越好",
+    "nutrition_kcal": "约 160 kcal",
+    "nutrition_protein": "约 12g",
+    "substitutes": [
+      "r-duck-blood-tofu-soup",
+      "r-shrimp-tofu-soup",
+      "r-crucian-tofu-soup"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "杂粮饭",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "豆腐是植物蛋白 + 钙，月子期天天吃都没问题",
+      "嫩豆腐含水量高、好消化，比老豆腐更适合产后"
+    ],
+    "difficulty": "简单",
+    "duration": "15 分钟"
+  },
+  {
+    "id": "r-tofu-veg-soup",
+    "name": "豆腐蔬菜汤",
+    "category": "soup",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "嫩豆腐 150g::适量; 白菜 100g::适量; 胡萝卜 50g::适量; 姜 2 片::适量; 清水 600ml::适量; 香油 2g::几滴",
+    "steps": "豆腐切小丁，胡萝卜切细丝::6 分钟::胡萝卜切丝更容易煮软; 锅中加清水和姜片烧开::4 分钟::姜片能暖胃; 下胡萝卜丝煮 5 分钟，再下豆腐丁::6 分钟::先煮硬的再煮软的; 放白菜叶煮 2 分钟，加盐、淋香油::3 分钟::汤清淡不腻，浮油要撇掉",
+    "nutrition_kcal": "约 145 kcal",
+    "nutrition_protein": "约 10g",
+    "substitutes": [
+      "r-mushroom-veg-soup",
+      "r-cabbage-egg-soup",
+      "r-silken-tofu-soup"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥",
+      "蒸山药"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "一锅同时有钙、纤维和优质蛋白，是最省事的「一锅出」汤",
+      "别加浓汤宝和淀粉，用清水煮最养"
+    ],
+    "difficulty": "简单",
+    "duration": "20 分钟"
+  },
+  {
+    "id": "r-seaweed-tofu-soup",
+    "name": "紫菜豆腐汤",
+    "category": "soup",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "紫菜 5g::适量; 嫩豆腐 120g::适量; 虾皮 3g::适量; 姜 2 片::适量; 清水 550ml::适量; 香油 2g::几滴",
+    "steps": "紫菜撕小片，用清水快速冲洗::3 分钟::紫菜本身有沙，要洗一下; 豆腐切小丁::3 分钟::切丁入口即化; 锅中水烧开，下姜片和豆腐丁煮 5 分钟::6 分钟::豆腐要煮透; 放紫菜和虾皮，再煮 1 分钟立刻关火::2 分钟::紫菜久煮会发黄; 加盐、淋香油::1 分钟::虾皮本身有咸味，盐要少放",
+    "nutrition_kcal": "约 120 kcal",
+    "nutrition_protein": "约 10g",
+    "substitutes": [
+      "r-seaweed-egg-soup",
+      "r-silken-tofu-soup",
+      "r-duck-blood-tofu-soup"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "杂粮饭",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "紫菜补碘，哺乳期每天 1 份即可，过量反而不好",
+      "虾皮补钙，但要控盐，每天不超过 3–5g"
+    ],
+    "difficulty": "简单",
+    "duration": "15 分钟"
+  },
+  {
+    "id": "r-shrimp-seaweed-soup",
+    "name": "虾皮紫菜汤",
+    "category": "soup",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "紫菜 5g::适量; 虾皮 5g::适量; 鸡蛋 1 个::适量; 姜 2 片::适量; 清水 550ml::适量; 香油 2g::几滴",
+    "steps": "紫菜冲洗后撕小片::3 分钟::冲洗掉沙子; 锅中水烧开，下姜片煮 2 分钟::3 分钟::姜片去腥暖胃; 放虾皮煮 2 分钟::2 分钟::虾皮别煮太久，会发苦; 鸡蛋打散缓缓淋入搅出蛋花::2 分钟::汤微沸时淋; 放紫菜，加盐、淋香油::2 分钟::汤色清爽不油腻",
+    "nutrition_kcal": "约 110 kcal",
+    "nutrition_protein": "约 11g",
+    "substitutes": [
+      "r-seaweed-egg-soup",
+      "r-seaweed-tofu-soup",
+      "r-tomato-egg-soup"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥",
+      "蒸山药"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "这是「钙 + 碘 + 蛋白」的小汤，成本低、见效快",
+      "虾皮和紫菜都很咸，盐几乎不用另外加"
+    ],
+    "difficulty": "简单",
+    "duration": "15 分钟"
+  },
+  {
+    "id": "r-sea-bass-veggie-soup",
+    "name": "清蒸鲈鱼豆腐汤",
+    "category": "soup",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "鲈鱼 1 条（约 400g::适量; 嫩豆腐 120g::适量; 姜 4 片::适量; 葱 2 根::适量; 清水 600ml::适量; 蒸鱼豉油 6g::适量",
+    "steps": "鲈鱼处理干净，两面划刀，用姜片和少许料酒腌 10 分钟::10 分钟::料酒只需几滴，去腥即可; 豆腐切厚片，铺在盘底::3 分钟::豆腐垫底能吸鱼汁; 鱼放在豆腐上，水开后大火蒸 10 分钟::10 分钟::蒸 8 斤以内的鱼 10 分钟足够; 倒掉盘中腥水，淋蒸鱼豉油::2 分钟::腥水一定要倒掉; 铺葱丝，浇一勺热油激香::2 分钟::热油能逼出葱香，也别太多",
+    "nutrition_kcal": "约 260 kcal",
+    "nutrition_protein": "约 32g",
+    "substitutes": [
+      "r-crucian-tofu-soup",
+      "r-tomato-fish-soup",
+      "r-steamed-sea-bass"
+    ],
+    "substituteStaples": [
+      "杂粮饭",
+      "藜麦饭",
+      "软米饭"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "鲈鱼刺少肉嫩，是产后清蒸鱼的首选",
+      "鱼汤不要煮成浓白汤，清汤才养人"
+    ],
+    "difficulty": "简单",
+    "duration": "25 分钟"
+  },
+  {
+    "id": "r-lamb-radish-soup",
+    "name": "羊肉萝卜汤",
+    "category": "soup",
+    "phaseTags": [
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "羊腿肉 120g::切块; 白萝卜 150g::切块; 姜 3 片::适量; 花椒 3 粒::可省; 清水 700ml::适量",
+    "steps": "羊肉冷水下锅焯水，去掉浮沫后捞出::8 分钟::浮沫是腥味的主要来源; 砂锅放羊肉、姜片、花椒，加清水大火烧开::8 分钟::花椒量少即可，麻味过重会抢汤味; 转小火炖 60 分钟::60 分钟::中途别加冷水，汤会变浑; 放入白萝卜块再炖 25 分钟至透明::25 分钟::萝卜炖到透明才软甜; 关火前加一点点盐即可::1 分钟::月子汤盐要淡，每天总盐控制在 5g 内",
+    "nutrition_kcal": "约 210 kcal",
+    "nutrition_protein": "约 16g",
+    "substitutes": [
+      "r-lamb-ginger-stew",
+      "r-winter-melon-rib-soup",
+      "r-pigeon-soup"
+    ],
+    "substituteStaples": [
+      "米饭",
+      "馒头",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "白萝卜顺气，产后腹胀、切口胀痛时喝它最舒服",
+      "这道汤以喝汤为主，肉和萝卜按食量吃，别把一碗汤全喝完"
+    ],
+    "difficulty": "简单",
+    "duration": "95 分钟"
+  },
+  {
+    "id": "r-beef-veggie-soup",
+    "name": "牛肉蔬菜汤",
+    "category": "soup",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "牛里脊 100g::切薄片; 番茄 1 个::切块; 娃娃菜 100g::切段; 姜丝 少许::适量; 清水 700ml::适量",
+    "steps": "番茄去皮切块，娃娃菜洗净切段::8 分钟::番茄去皮口感更好; 锅中少油，先炒番茄出汁::5 分钟::把番茄炒出沙，汤才浓; 加清水烧开，放入娃娃菜煮 5 分钟::8 分钟::水开再下菜; 牛肉片用少许淀粉抓匀，下锅汆 2 分钟::5 分钟::汆熟即捞，久煮会变老; 加盐调味，汤面撇净浮沫::2 分钟::汤要清不要浊",
+    "nutrition_kcal": "约 185 kcal",
+    "nutrition_protein": "约 18g",
+    "substitutes": [
+      "r-tomato-beef-brisket",
+      "r-mushroom-veg-soup",
+      "r-tomato-fish-soup"
+    ],
+    "substituteStaples": [
+      "米饭",
+      "蒸蛋羹"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "番茄的维C 能帮牛肉里的铁吸收，补铁效果翻倍",
+      "汤里汆牛肉片一次别多，量少了再下"
+    ],
+    "difficulty": "简单",
+    "duration": "30 分钟"
+  },
+  {
+    "id": "r-pigeon-soup",
+    "name": "清炖鸽子汤",
+    "category": "soup",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "乳鸽 1 只::约 400g; 姜 4 片::适量; 枸杞 5 粒::可省; 料酒 少许::去腥用; 清水 800ml::适量",
+    "steps": "乳鸽洗净，冷水下锅加姜片焯水 3 分钟::8 分钟::焯水去血沫和腥味; 捞出鸽子冲洗干净，撇去浮油::3 分钟::浮油撇掉汤才清; 加姜片、清水入炖盅，炖盅加盖隔水炖::90 分钟::隔水炖汤更清更浓; 出锅前 5 分钟放枸杞::5 分钟::枸杞久煮会发酸; 只喝汤和少量肉，汤里的盐控制在 1g 以内::2 分钟::乳鸽肉偏补，别吃太多",
+    "nutrition_kcal": "约 205 kcal",
+    "nutrition_protein": "约 25g",
+    "substitutes": [
+      "r-duck-winter-melon-soup",
+      "r-yam-chicken-soup",
+      "r-chicken-egg-soft-soup"
+    ],
+    "substituteStaples": [
+      "米饭",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "乳鸽是传统月子「补气」食材，剖宫产排气后、气血虚时喝它最对症",
+      "汤要撇净油，奶涨的时候少喝浓汤"
+    ],
+    "difficulty": "中等",
+    "duration": "100 分钟"
+  },
+  {
+    "id": "r-duck-winter-melon-soup",
+    "name": "冬瓜老鸭汤",
+    "category": "soup",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "鸭肉 200g; 冬瓜 150g::切块; 姜 4 片; 干香菇 3 朵; 清水 900ml",
+    "steps": "鸭肉冷水下锅焯水 3 分钟，撇净浮沫::8 分钟::鸭肉油脂多，焯水时多撇几次; 香菇泡发洗净，泡菇水留着::20 分钟::泡菇水是鲜味来源，别倒; 鸭肉、姜片、香菇和泡菇水一起炖 60 分钟::60 分钟::汤色更鲜; 放入冬瓜块继续炖 20 分钟::20 分钟::冬瓜炖软即可，别炖成泥; 加少量盐调味::1 分钟::盐放最后",
+    "nutrition_kcal": "约 215 kcal",
+    "nutrition_protein": "约 20g",
+    "substitutes": [
+      "r-pigeon-soup",
+      "r-winter-melon-rib-soup",
+      "r-yam-chicken-soup"
+    ],
+    "substituteStaples": [
+      "米饭",
+      "杂粮饭"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "老鸭汤性偏凉，更适合产后上火、口舌生疮时喝，燥热体质别连着喝",
+      "汤里的鸭肉去皮去油，热量能减一半"
+    ],
+    "difficulty": "中等",
+    "duration": "95 分钟"
+  },
+  {
+    "id": "r-salmon-vegetable-soup",
+    "name": "三文鱼蔬菜汤",
+    "category": "soup",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "三文鱼 120g::切块; 番茄 1 个::切块; 娃娃菜 100g::切段; 洋葱 少许::切丝; 清水 700ml::适量",
+    "steps": "三文鱼切块，用厨房纸吸干::3 分钟::擦干再下锅汤才清; 番茄去皮切块，洋葱切丝::8 分钟::番茄去皮更容易化进汤里; 锅中少油炒香洋葱和番茄::6 分钟::炒出红油汤才鲜; 加清水烧开，放娃娃菜煮 5 分钟::8 分钟::汤底先煮出味; 下三文鱼块煮 3 分钟，盐调味::4 分钟::鱼最后放，肉质不柴",
+    "nutrition_kcal": "约 220 kcal",
+    "nutrition_protein": "约 24g",
+    "substitutes": [
+      "r-tomato-fish-soup",
+      "r-mushroom-veg-soup",
+      "r-seaweed-egg-soup"
+    ],
+    "substituteStaples": [
+      "杂粮饭",
+      "藜麦饭"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "三文鱼的 DHA 含量高，每周 1–2 次对婴儿神经发育有帮助",
+      "三文鱼油脂偏高，汤撇净浮油喝更清爽"
+    ],
+    "difficulty": "简单",
+    "duration": "25 分钟"
+  },
+  {
+    "id": "r-tofu-meatball-soup",
+    "name": "豆腐丸子汤",
+    "category": "soup",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "北豆腐 150g::捏碎; 鸡蛋 1 个::约 50g; 淀粉 10g::适量; 小白菜 80g::切段; 清水 700ml::适量",
+    "steps": "豆腐捏碎，加鸡蛋、淀粉和少许盐搅上劲::6 分钟::顺一个方向搅，丸子才不散; 手上蘸水，团成小丸子::5 分钟::丸子大小控制在 15g 左右; 水微开时下丸子，用勺子轻推::6 分钟::水别大滚，丸子会散; 丸子全部浮起后煮 5 分钟::5 分钟::浮起就说明熟透了; 下小白菜煮 2 分钟，加盐调味::3 分钟::青菜最后放，保持绿色",
+    "nutrition_kcal": "约 175 kcal",
+    "nutrition_protein": "约 14g",
+    "substitutes": [
+      "r-silken-tofu-soup",
+      "r-tofu-veg-soup",
+      "r-pork-cabbage-meatballs"
+    ],
+    "substituteStaples": [
+      "米饭",
+      "馒头",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "自己团的丸子不含添加剂，比成品丸子安心",
+      "汤里的豆腐和丸子都很好消化，胃口差的时候很合适"
+    ],
+    "difficulty": "简单",
+    "duration": "25 分钟"
+  },
+  {
+    "id": "r-pumpkin-milk-soup",
+    "name": "南瓜浓汤",
+    "category": "soup",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "南瓜 150g::切块; 牛奶 100ml; 洋葱 30g; 清水 300ml",
+    "steps": "南瓜去皮切块，洋葱切碎::8 分钟::南瓜皮太硬不好消化，一定去皮; 锅中少油炒香洋葱::3 分钟::炒出甜味汤才香; 加南瓜块和清水，煮 15 分钟至软烂::18 分钟::煮到能用勺子压碎; 用勺子压碎南瓜，倒入牛奶搅匀::3 分钟::想要更顺可用料理机打一遍; 小火加热到微微冒泡，不要煮沸::3 分钟::牛奶煮沸容易分层",
+    "nutrition_kcal": "约 165 kcal",
+    "nutrition_protein": "约 4g",
+    "substitutes": [
+      "r-mushroom-veg-soup",
+      "r-corn-pumpkin-congee",
+      "r-pumpkin-egg-congee"
+    ],
+    "substituteStaples": [
+      "馒头",
+      "面包",
+      "杂粮饭"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "南瓜浓汤几乎没有负担，胃口差或恶露期没食欲时来一碗",
+      "这是一道素汤，蛋白质靠加餐的奶和蛋来补"
+    ],
+    "difficulty": "简单",
+    "duration": "35 分钟"
+  },
+  {
+    "id": "r-pork-wood-ear-soup",
+    "name": "木耳肉片汤",
+    "category": "soup",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "瘦猪肉 80g::切薄片; 干木耳 5g::泡发; 胡萝卜 50g::切丝; 姜丝 少许::适量; 清水 700ml::适量",
+    "steps": "木耳温水泡发 1 小时，撕小朵洗净::60 分钟::木耳必须泡够时间，否则不软; 瘦肉切薄片，用少许淀粉抓匀::5 分钟::抓淀粉汤更清不浑; 胡萝卜丝先下锅煮 5 分钟::8 分钟::胡萝卜难熟先下; 木耳下锅煮 5 分钟::6 分钟::木耳煮软一点好消化; 下肉片汆 2 分钟，加盐调味::3 分钟::肉片一变色就好",
+    "nutrition_kcal": "约 160 kcal",
+    "nutrition_protein": "约 15g",
+    "substitutes": [
+      "r-mushroom-veg-soup",
+      "r-lean-pork-winter-melon-soup",
+      "r-seaweed-tofu-soup"
+    ],
+    "substituteStaples": [
+      "米饭",
+      "馒头",
+      "杂粮饭"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "木耳含铁又高纤维，产后便秘时可以常喝",
+      "木耳泡发时间别超过 4 小时，久泡容易变质"
+    ],
+    "difficulty": "简单",
+    "duration": "90 分钟"
+  },
+  {
+    "id": "r-vegetable-rice-soup",
+    "name": "蔬菜米汤",
+    "category": "soup",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "大米 25g::适量; 小白菜 60g::切碎; 胡萝卜 30g::切碎; 清水 650ml::适量",
+    "steps": "大米加水熬 30 分钟成稀粥::32 分钟::米先熬，菜后放; 小白菜和胡萝卜切得很碎::6 分钟::切碎一点，流质期才好消化; 菜末下锅煮 8 分钟::10 分钟::菜煮软但不要煮成水; 关火焖 3 分钟，只喝上半部分::3 分钟::菜渣留在碗底别喝",
+    "nutrition_kcal": "约 110 kcal",
+    "nutrition_protein": "约 3g",
+    "substitutes": [
+      "r-rice-water",
+      "r-mushroom-veg-soup",
+      "r-tomato-egg-soup"
+    ],
+    "substituteStaples": [],
+    "tabooFlags": [],
+    "tips": [
+      "有菜有米有汤，是排气期最省事的「一锅出」",
+      "胡萝卜和白菜都不产气，比豆芽友好"
+    ],
+    "difficulty": "简单",
+    "duration": "50 分钟"
+  },
+  {
+    "id": "r-pumpkin-veg-soup",
+    "name": "南瓜蔬菜汤",
+    "category": "soup",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "南瓜 150g::切块; 娃娃菜 80g::切段; 清水 600ml::适量",
+    "steps": "南瓜去皮切块，蒸 12 分钟至软::14 分钟::蒸过的南瓜一压就碎; 娃娃菜洗净切段::4 分钟::梗和叶分开，梗先煮; 锅中加水烧开，先下娃娃菜梗煮 5 分钟::8 分钟::难熟先下; 放南瓜块煮 8 分钟至软烂::10 分钟::想更绵密可以压碎; 关火焖 3 分钟::3 分钟::不加油不加盐也清甜",
+    "nutrition_kcal": "约 105 kcal",
+    "nutrition_protein": "约 3g",
+    "substitutes": [
+      "r-pumpkin-milk-soup",
+      "r-vegetable-rice-soup",
+      "r-mushroom-veg-soup"
+    ],
+    "substituteStaples": [
+      "米汤",
+      "稀米糊",
+      "馒头"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "这一锅自带南瓜和蔬菜，排气期肠胃没负担",
+      "月子里汤水也是营养，不能只盯着肉"
+    ],
+    "difficulty": "简单",
+    "duration": "30 分钟"
+  }
+]

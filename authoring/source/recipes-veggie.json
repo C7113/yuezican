@@ -1,0 +1,1645 @@
+[
+  {
+    "id": "r-garlic-broccoli",
+    "name": "蒜蓉西兰花",
+    "category": "veggie",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "西兰花 190g",
+      "蒜 3 瓣",
+      "盐 1g",
+      "植物油 5g"
+    ],
+    "steps": [
+      "西兰花掰小朵，淡盐水泡 10 分钟去残留::10 分钟::",
+      "沸水加少许盐和油，焯 90 秒至断生::2 分钟::焯水后过冷水更翠绿",
+      "蒜切末::2 分钟::",
+      "锅中放油，小火炒香蒜末，下西兰花大火翻炒 1 分钟::2 分钟::蒜末别炒糊",
+      "加盐翻匀立即出锅::1 分钟::久炒会发黄出水"
+    ],
+    "nutrition_kcal": "约 110 kcal",
+    "nutrition_protein": "约 7g",
+    "substitutes": [
+      "r-garlic-lettuce",
+      "r-garlic-amaranth",
+      "r-stir-fried-greens"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "蒸蛋羹"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "西兰花的维C 和叶酸含量在蔬菜里很突出",
+      "焯水时间短一点，保留脆感",
+      "每天深色蔬菜要占到一半，西兰花算深色"
+    ],
+    "difficulty": "简单",
+    "duration": "20 分钟"
+  },
+  {
+    "id": "r-stir-fried-greens",
+    "name": "清炒油菜",
+    "category": "veggie",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "小油菜 190g",
+      "蒜 2 瓣",
+      "盐 1g",
+      "植物油 6g"
+    ],
+    "steps": [
+      "油菜洗净对半切开，沥干水分::6 分钟::沥干再炒不会出水",
+      "蒜切片::1 分钟::",
+      "热锅热油，下蒜片爆香::1 分钟::",
+      "大火下油菜快速翻炒 90 秒至断生::2 分钟::",
+      "加盐翻匀出锅::1 分钟::"
+    ],
+    "nutrition_kcal": "约 100 kcal",
+    "nutrition_protein": "约 3g",
+    "substitutes": [
+      "r-garlic-lettuce",
+      "r-blanched-choy-sum",
+      "r-garlic-broccoli"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "油菜含钙，母乳喂养期补钙的常客",
+      "一定要炒到断生，生菜叶有细菌风险",
+      "全程大火，1 分半钟足够"
+    ],
+    "difficulty": "简单",
+    "duration": "12 分钟"
+  },
+  {
+    "id": "r-stir-fried-spinach",
+    "name": "炒菠菜",
+    "category": "veggie",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "菠菜 190g",
+      "蒜 2 瓣",
+      "盐 1g",
+      "植物油 6g"
+    ],
+    "steps": [
+      "菠菜洗净切段::5 分钟::",
+      "沸水焯 30 秒去草酸，捞出挤干水分::2 分钟::焯水能去掉大部分草酸，也避免钙流失",
+      "蒜切片::1 分钟::",
+      "热锅下油爆香蒜片，大火下菠菜翻炒 1 分钟::2 分钟::",
+      "加盐翻匀出锅::1 分钟::"
+    ],
+    "nutrition_kcal": "约 110 kcal",
+    "nutrition_protein": "约 5g",
+    "substitutes": [
+      "r-garlic-amaranth",
+      "r-stir-fried-greens",
+      "r-garlic-broccoli"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "蒸蛋羹"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "菠菜必须焯水，草酸会影响钙铁吸收",
+      "菠菜含铁但吸收率低，补铁还是靠红肉和动物血",
+      "产气多，胀气明显时减量"
+    ],
+    "difficulty": "简单",
+    "duration": "12 分钟"
+  },
+  {
+    "id": "r-steamed-eggplant",
+    "name": "蒸茄子",
+    "category": "veggie",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "长茄子 190g",
+      "蒜 3 瓣",
+      "生抽 6g",
+      "香油 3g",
+      "植物油 5g"
+    ],
+    "steps": [
+      "茄子洗净切 1.5cm 厚片，撒少许盐腌 10 分钟::10 分钟::杀水后茄子更软还不吸油",
+      "用手攥掉茄子表面的水，挤干::2 分钟::",
+      "蒜切末，用 5g 油炒香，晾凉::3 分钟::",
+      "茄子摆盘，水开后蒸 10 分钟至软透::10 分钟::",
+      "淋蒜末、生抽和香油，拌匀::1 分钟::"
+    ],
+    "nutrition_kcal": "约 120 kcal",
+    "nutrition_protein": "约 3g",
+    "substitutes": [
+      "r-stir-fried-loofah",
+      "r-steamed-winter-melon",
+      "r-stir-fried-three-shreds"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "茄子海绵状结构特别吸油，蒸着吃能少吸 3 倍油",
+      "蒸之前用盐腌一下挤水，是控油关键",
+      "茄子皮含花青素，尽量不去皮"
+    ],
+    "difficulty": "简单",
+    "duration": "20 分钟"
+  },
+  {
+    "id": "r-upper-soup-baby-cabbage",
+    "name": "上汤娃娃菜",
+    "category": "veggie",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "娃娃菜 190g",
+      "皮蛋 1 个",
+      "咸鸭蛋 1 个",
+      "蒜 3 瓣",
+      "植物油 5g",
+      "盐 0.5g"
+    ],
+    "steps": [
+      "娃娃菜纵向切条，皮蛋和咸鸭蛋切丁::8 分钟::",
+      "锅中放油爆香蒜片，下皮蛋咸蛋丁炒香::2 分钟::",
+      "加 400ml 热水煮开::4 分钟::",
+      "下娃娃菜煮 5 分钟至变软::5 分钟::",
+      "加盐调味，连汤一起吃::1 分钟::"
+    ],
+    "nutrition_kcal": "约 130 kcal",
+    "nutrition_protein": "约 7g",
+    "substitutes": [
+      "r-mushroom-veg-soup",
+      "r-blanched-choy-sum"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "皮蛋咸蛋含钠，盐别再放",
+      "上汤娃娃菜本身热量很低",
+      "咸鸭蛋可以用咸蛋白代替，咸度更低"
+    ],
+    "difficulty": "简单",
+    "duration": "20 分钟"
+  },
+  {
+    "id": "r-blanched-choy-sum",
+    "name": "白灼菜心",
+    "category": "veggie",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "菜心 190g",
+      "姜 2 片",
+      "蒸鱼豉油 8g",
+      "植物油 3g"
+    ],
+    "steps": [
+      "菜心洗净，老梗斜切掉::6 分钟::",
+      "锅中加 600ml 水和姜片，水烧开::4 分钟::",
+      "下菜心焯 60–90 秒至叶绿梗脆::2 分钟::水滚时放，全程不加盐",
+      "捞出摆盘，淋 8g 蒸鱼豉油::1 分钟::",
+      "淋 3g 热油激香::1 分钟::"
+    ],
+    "nutrition_kcal": "约 80 kcal",
+    "nutrition_protein": "约 3g",
+    "substitutes": [
+      "r-stir-fried-greens",
+      "r-blanched-lettuce",
+      "r-garlic-broccoli"
+    ],
+    "substituteStaples": [
+      "蒸鱼",
+      "白灼虾"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "白灼是最能保留维生素 C 的做法",
+      "焯水时间越短营养保留越多",
+      "搭配一个蒸鱼或白灼虾，就是标准的低脂高蛋白一餐"
+    ],
+    "difficulty": "简单",
+    "duration": "12 分钟"
+  },
+  {
+    "id": "r-stir-fried-stem-lettuce",
+    "name": "清炒莴笋丝",
+    "category": "veggie",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "莴笋 190g",
+      "胡萝卜 30g",
+      "蒜 2 瓣",
+      "盐 1g",
+      "植物油 6g"
+    ],
+    "steps": [
+      "莴笋去皮切细丝，胡萝卜切丝::8 分钟::莴笋丝切得细更易熟",
+      "莴笋丝加少许盐腌 5 分钟，挤去水分::5 分钟::去水后炒出来不涩",
+      "蒜切片::1 分钟::",
+      "热锅下油爆香蒜片，下胡萝卜丝炒 1 分钟::1 分钟::",
+      "下莴笋丝大火炒 1 分钟，加盐出锅::2 分钟::"
+    ],
+    "nutrition_kcal": "约 90 kcal",
+    "nutrition_protein": "约 2g",
+    "substitutes": [
+      "r-stir-fried-three-shreds",
+      "r-stir-fried-cabbage",
+      "r-carrot-wood-ear"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "莴笋钾含量高，产后水肿可以多吃",
+      "莴笋丝很爽口，胃口差时的好选择",
+      "莴笋叶也别扔，焯水后拌着吃"
+    ],
+    "difficulty": "简单",
+    "duration": "20 分钟"
+  },
+  {
+    "id": "r-stir-fried-pumpkin",
+    "name": "炒南瓜丝",
+    "category": "veggie",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "南瓜 190g",
+      "蒜 2 瓣",
+      "盐 0.5g",
+      "植物油 5g"
+    ],
+    "steps": [
+      "南瓜去皮去瓤切细丝::8 分钟::",
+      "蒜切片::1 分钟::",
+      "热锅下油爆香蒜片::1 分钟::",
+      "下南瓜丝中火炒 3 分钟::3 分钟::南瓜要炒到软但不要炒烂",
+      "加盐炒匀出锅::1 分钟::"
+    ],
+    "nutrition_kcal": "约 100 kcal",
+    "nutrition_protein": "约 2g",
+    "substitutes": [
+      "r-steamed-winter-melon",
+      "r-stir-fried-loofah",
+      "r-garlic-broccoli"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "南瓜升糖偏高，血糖异常者减到 150g",
+      "当成蔬菜吃时，主食要相应减少",
+      "贝贝南瓜比普通南瓜更甜更面"
+    ],
+    "difficulty": "简单",
+    "duration": "15 分钟"
+  },
+  {
+    "id": "r-blanched-okra",
+    "name": "白灼秋葵",
+    "category": "veggie",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "秋葵 150g",
+      "姜 2 片",
+      "蒸鱼豉油 8g",
+      "植物油 3g"
+    ],
+    "steps": [
+      "秋葵洗净，整根不要去蒂::5 分钟::整根焯才不流失黏液",
+      "锅中加 600ml 水和姜片烧开::4 分钟::",
+      "下秋葵焯 2 分钟至刚好断生::2 分钟::时间久了会发黏烂掉",
+      "捞出斜切成段摆盘，淋 8g 蒸鱼豉油::2 分钟::",
+      "淋 3g 热油激香::1 分钟::"
+    ],
+    "nutrition_kcal": "约 80 kcal",
+    "nutrition_protein": "约 3g",
+    "substitutes": [
+      "r-blanched-lettuce",
+      "r-blanched-choy-sum",
+      "r-garlic-broccoli"
+    ],
+    "substituteStaples": [
+      "蒸鱼",
+      "白灼虾"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "秋葵黏液含可溶性膳食纤维，对肠道好",
+      "切开后不要久放，黏液会流失",
+      "焯水时间短，颜色翠绿口感脆"
+    ],
+    "difficulty": "简单",
+    "duration": "15 分钟"
+  },
+  {
+    "id": "r-garlic-lettuce",
+    "name": "蒜蓉油麦菜",
+    "category": "veggie",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "油麦菜 250g",
+      "蒜 3 瓣",
+      "盐 1g",
+      "植物油 5g"
+    ],
+    "steps": [
+      "油麦菜洗净切段，甩干水分::6 分钟::",
+      "蒜切末::2 分钟::",
+      "锅中放油，小火炒香蒜末::1 分钟::",
+      "大火下油麦菜翻炒 1 分钟至塌软::2 分钟::",
+      "加盐翻匀立即出锅::1 分钟::"
+    ],
+    "nutrition_kcal": "约 90 kcal",
+    "nutrition_protein": "约 3g",
+    "substitutes": [
+      "r-garlic-broccoli",
+      "r-garlic-water-spinach",
+      "r-stir-fried-greens"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "油麦菜维生素A和钙含量高",
+      "全程大火快炒，颜色和脆度都保住",
+      "出锅前再放蒜末会更香"
+    ],
+    "difficulty": "简单",
+    "duration": "12 分钟"
+  },
+  {
+    "id": "r-steamed-winter-melon",
+    "name": "蒸冬瓜",
+    "category": "veggie",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "冬瓜 170g",
+      "蒜 2 瓣",
+      "蒸鱼豉油 6g",
+      "植物油 3g"
+    ],
+    "steps": [
+      "冬瓜去皮去瓤切 1cm 厚块::8 分钟::",
+      "摆入盘中，水开后蒸 12 分钟至透明::12 分钟::",
+      "蒜切末，用热油激香::2 分钟::",
+      "淋 6g 蒸鱼豉油，撒蒜末::1 分钟::",
+      "拌匀即可::1 分钟::"
+    ],
+    "nutrition_kcal": "约 60 kcal",
+    "nutrition_protein": "约 2g",
+    "substitutes": [
+      "r-stir-fried-loofah",
+      "r-stir-fried-pumpkin",
+      "r-steamed-eggplant"
+    ],
+    "substituteStaples": [
+      "蒸鱼",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "冬瓜利水消肿，水肿期很合适",
+      "热量极低，控卡期可以多吃",
+      "冬瓜皮和瓤别扔，瓤可以煮汤"
+    ],
+    "difficulty": "简单",
+    "duration": "18 分钟"
+  },
+  {
+    "id": "r-stir-fried-loofah",
+    "name": "清炒丝瓜",
+    "category": "veggie",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "丝瓜 190g",
+      "蒜 2 瓣",
+      "盐 1g",
+      "植物油 6g"
+    ],
+    "steps": [
+      "丝瓜刮去硬皮切滚刀块，泡淡盐水防氧化::6 分钟::",
+      "蒜切片::1 分钟::",
+      "热锅下油爆香蒜片::1 分钟::",
+      "下丝瓜中大火炒 3 分钟至微软::3 分钟::",
+      "加盐炒匀出锅::1 分钟::"
+    ],
+    "nutrition_kcal": "约 80 kcal",
+    "nutrition_protein": "约 2g",
+    "substitutes": [
+      "r-steamed-winter-melon",
+      "r-stir-fried-pumpkin",
+      "r-garlic-lettuce"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "丝瓜性凉，产后畏寒时少吃",
+      "丝瓜易熟，炒久会塌烂",
+      "搭配蛋汤或豆腐更好"
+    ],
+    "difficulty": "简单",
+    "duration": "15 分钟"
+  },
+  {
+    "id": "r-stir-fried-cabbage",
+    "name": "炝炒圆白菜",
+    "category": "veggie",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "圆白菜 190g",
+      "干辣椒 1 个（可省）",
+      "蒜 2 瓣",
+      "生抽 5g",
+      "盐 0.5g",
+      "植物油 6g"
+    ],
+    "steps": [
+      "圆白菜用手撕成大片，洗净沥干::6 分钟::手撕比刀切更入味",
+      "蒜切片，干辣椒剪段::2 分钟::",
+      "热锅下油爆香蒜片和干辣椒::1 分钟::不吃辣就省掉辣椒",
+      "大火下圆白菜翻炒 2 分钟::2 分钟::",
+      "沿锅边淋 5g 生抽，加盐炒匀出锅::1 分钟::"
+    ],
+    "nutrition_kcal": "约 90 kcal",
+    "nutrition_protein": "约 2g",
+    "substitutes": [
+      "r-stir-fried-stem-lettuce",
+      "r-stir-fried-three-shreds",
+      "r-cabbage-mushroom-stew"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "圆白菜富含维生素U，对胃黏膜有保护",
+      "炒到微微塌软最好吃",
+      "整个孕期都能吃，也是很好的回奶期配菜"
+    ],
+    "difficulty": "简单",
+    "duration": "15 分钟"
+  },
+  {
+    "id": "r-shiitake-greens",
+    "name": "香菇青菜",
+    "category": "veggie",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "小青菜 250g",
+      "鲜香菇 80g",
+      "蒜 2 瓣",
+      "蚝油 5g",
+      "植物油 6g"
+    ],
+    "steps": [
+      "香菇去根切片，青菜洗净对半切::8 分钟::",
+      "蒜切片::1 分钟::",
+      "热锅下油爆香蒜片，下香菇炒 3 分钟至出香::3 分钟::",
+      "下青菜大火翻炒 1 分钟至断生::2 分钟::",
+      "淋 5g 蚝油翻匀出锅::1 分钟::"
+    ],
+    "nutrition_kcal": "约 120 kcal",
+    "nutrition_protein": "约 5g",
+    "substitutes": [
+      "r-stir-fried-greens",
+      "r-cabbage-mushroom-stew",
+      "r-garlic-broccoli"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "蚝油含钠，用 5g 就够，别多放",
+      "香菇提鲜，荤素搭配很自然",
+      "青菜先洗后切，维C 流失少"
+    ],
+    "difficulty": "简单",
+    "duration": "18 分钟"
+  },
+  {
+    "id": "r-wood-ear-yam",
+    "name": "木耳炒山药",
+    "category": "veggie",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "干木耳 10g",
+      "山药 200g",
+      "青椒 30g",
+      "蒜 2 瓣",
+      "盐 1g",
+      "植物油 6g"
+    ],
+    "steps": [
+      "木耳冷水泡发 2 小时，撕小朵::120 分钟::",
+      "山药去皮切片，泡淡盐水防氧化::8 分钟::戴手套防手痒",
+      "木耳沸水焯 2 分钟，沥干::3 分钟::",
+      "蒜末爆香，下山药片炒 2 分钟::2 分钟::",
+      "下木耳和青椒炒 2 分钟，加盐出锅::3 分钟::"
+    ],
+    "nutrition_kcal": "约 130 kcal",
+    "nutrition_protein": "约 4g",
+    "substitutes": [
+      "r-carrot-wood-ear",
+      "r-stir-fried-three-shreds",
+      "r-pepper-wood-ear"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "山药健脾，木耳润肠，这个组合对产后肠道友好",
+      "P2 之前肠道弱，先别吃木耳",
+      "木耳不能泡过夜，会滋生细菌"
+    ],
+    "difficulty": "中等",
+    "duration": "140 分钟"
+  },
+  {
+    "id": "r-stir-fried-three-shreds",
+    "name": "素炒三丝",
+    "category": "veggie",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "土豆 100g",
+      "胡萝卜 80g",
+      "青椒 60g",
+      "蒜 2 瓣",
+      "盐 1g",
+      "植物油 8g"
+    ],
+    "steps": [
+      "土豆、胡萝卜、青椒全部切细丝::12 分钟::土豆丝切完泡水去淀粉",
+      "土豆丝冲掉淀粉后沥干::2 分钟::这样炒出来不粘",
+      "蒜切片::1 分钟::",
+      "热锅下油先下胡萝卜丝炒 2 分钟，再下土豆丝::3 分钟::",
+      "加青椒丝炒 1 分钟，加盐出锅::2 分钟::"
+    ],
+    "nutrition_kcal": "约 160 kcal",
+    "nutrition_protein": "约 3g",
+    "substitutes": [
+      "r-stir-fried-stem-lettuce",
+      "r-carrot-wood-ear",
+      "r-stir-fried-cabbage"
+    ],
+    "substituteStaples": [
+      "米饭",
+      "软面条"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "土豆算主食，吃了这道菜主食要减",
+      "三种颜色三种营养素，是很标准的搭配",
+      "土豆丝一定要泡水，否则容易粘锅"
+    ],
+    "difficulty": "简单",
+    "duration": "25 分钟"
+  },
+  {
+    "id": "r-carrot-wood-ear",
+    "name": "胡萝卜炒木耳",
+    "category": "veggie",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "胡萝卜 150g",
+      "干木耳 10g",
+      "蒜 2 瓣",
+      "生抽 5g",
+      "盐 0.5g",
+      "植物油 8g"
+    ],
+    "steps": [
+      "木耳冷水泡发 2 小时，撕小朵::120 分钟::",
+      "胡萝卜切菱形薄片::6 分钟::",
+      "木耳沸水焯 2 分钟，捞出沥干::3 分钟::",
+      "锅中放油爆香蒜片，下胡萝卜片炒 3 分钟::3 分钟::",
+      "下木耳翻炒 2 分钟，加生抽和盐出锅::3 分钟::"
+    ],
+    "nutrition_kcal": "约 140 kcal",
+    "nutrition_protein": "约 4g",
+    "substitutes": [
+      "r-wood-ear-yam",
+      "r-pepper-wood-ear",
+      "r-stir-fried-three-shreds"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "胡萝卜的 β-胡萝卜素要配油才能吸收",
+      "木耳补铁效果被夸大了，主要价值是膳食纤维",
+      "腹胀明显的阶段先少吃木耳"
+    ],
+    "difficulty": "简单",
+    "duration": "140 分钟"
+  },
+  {
+    "id": "r-garlic-water-spinach",
+    "name": "蒜蓉空心菜",
+    "category": "veggie",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "空心菜 190g",
+      "蒜 3 瓣",
+      "盐 1g",
+      "植物油 5g"
+    ],
+    "steps": [
+      "空心菜择洗干净，粗梗撕开::6 分钟::",
+      "蒜切末::2 分钟::",
+      "热锅下油，小火炒香蒜末::1 分钟::",
+      "大火下空心菜翻炒 90 秒至叶软梗脆::2 分钟::",
+      "加盐翻匀出锅::1 分钟::"
+    ],
+    "nutrition_kcal": "约 90 kcal",
+    "nutrition_protein": "约 4g",
+    "substitutes": [
+      "r-garlic-lettuce",
+      "r-garlic-broccoli",
+      "r-sweet-potato-leaves"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "空心菜含钙和叶酸，哺乳期友好",
+      "梗比叶更有嚼劲，一起吃没问题",
+      "炒太久会发黄，90 秒足够"
+    ],
+    "difficulty": "简单",
+    "duration": "12 分钟"
+  },
+  {
+    "id": "r-steamed-carrot",
+    "name": "蒸胡萝卜",
+    "category": "veggie",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "胡萝卜 150g"
+    ],
+    "steps": [
+      "胡萝卜去皮切 1cm 厚片::6 分钟::",
+      "摆入蒸屉，水开后蒸 15 分钟::15 分钟::",
+      "筷子能轻松插透即熟::1 分钟::",
+      "稍微晾凉后食用::2 分钟::"
+    ],
+    "nutrition_kcal": "约 90 kcal",
+    "nutrition_protein": "约 2g",
+    "substitutes": [
+      "r-stir-fried-pumpkin",
+      "r-carrot-wood-ear",
+      "r-steamed-winter-melon"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "β-胡萝卜素是脂溶性的，蒸后拌 2g 香油更吸收",
+      "蒸胡萝卜很甜，天然糖分也计入",
+      "减肥期也能吃，100g 才 40 kcal"
+    ],
+    "difficulty": "简单",
+    "duration": "22 分钟"
+  },
+  {
+    "id": "r-stir-fried-asparagus",
+    "name": "清炒芦笋",
+    "category": "veggie",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "芦笋 150g",
+      "蒜 2 瓣",
+      "盐 1g",
+      "植物油 6g"
+    ],
+    "steps": [
+      "芦笋根部老皮削掉，切 5cm 段::8 分钟::",
+      "蒜切片::1 分钟::",
+      "热锅下油爆香蒜片::1 分钟::",
+      "下芦笋大火翻炒 2 分钟::2 分钟::",
+      "加盐炒匀出锅::1 分钟::"
+    ],
+    "nutrition_kcal": "约 70 kcal",
+    "nutrition_protein": "约 3g",
+    "substitutes": [
+      "r-blanched-okra",
+      "r-garlic-broccoli",
+      "r-blanched-lettuce"
+    ],
+    "substituteStaples": [
+      "蒸鱼",
+      "白灼虾"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "芦笋含叶酸，对备孕和产后都友好",
+      "细嫩，焯水 30 秒也可以",
+      "春天的芦笋纤维嫩，7–9 月的偏老"
+    ],
+    "difficulty": "简单",
+    "duration": "15 分钟"
+  },
+  {
+    "id": "r-blanched-lettuce",
+    "name": "白灼生菜",
+    "category": "veggie",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "生菜 190g",
+      "姜 2 片",
+      "蒸鱼豉油 8g",
+      "植物油 3g"
+    ],
+    "steps": [
+      "生菜手撕成大片，洗净::5 分钟::",
+      "锅中加 600ml 水和姜片烧开::4 分钟::",
+      "下生菜焯 45 秒至叶软::1 分钟::时间短才脆",
+      "捞出摆盘，淋 8g 蒸鱼豉油::1 分钟::",
+      "淋 3g 热油激香::1 分钟::"
+    ],
+    "nutrition_kcal": "约 60 kcal",
+    "nutrition_protein": "约 2g",
+    "substitutes": [
+      "r-blanched-choy-sum",
+      "r-blanched-okra",
+      "r-garlic-lettuce"
+    ],
+    "substituteStaples": [
+      "蒸鱼",
+      "白灼虾"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "生菜几乎不含热量，水分和叶酸丰富",
+      "焯 45 秒就能吃，颜色很翠",
+      "适合搭配高蛋白主菜平衡一顿"
+    ],
+    "difficulty": "简单",
+    "duration": "10 分钟"
+  },
+  {
+    "id": "r-stir-fried-beansprouts",
+    "name": "清炒豆芽",
+    "category": "veggie",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "绿豆芽 250g",
+      "蒜 2 瓣",
+      "盐 0.5g",
+      "植物油 5g"
+    ],
+    "steps": [
+      "豆芽洗净，择去根部::6 分钟::",
+      "蒜切片::1 分钟::",
+      "热锅下油爆香蒜片::1 分钟::",
+      "大火下豆芽翻炒 1 分半钟::2 分钟::豆芽要脆，久炒会烂",
+      "加盐翻匀立即出锅::1 分钟::"
+    ],
+    "nutrition_kcal": "约 70 kcal",
+    "nutrition_protein": "约 6g",
+    "substitutes": [
+      "r-stir-fried-greens",
+      "r-blanched-lettuce",
+      "r-garlic-broccoli"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥"
+    ],
+    "tabooFlags": [
+      "KB-TAB-BEANS-GAS"
+    ],
+    "tips": [
+      "豆芽产气，术后排气期坚决不吃",
+      "胀气明显的阶段也要减量",
+      "P3 之后吃豆芽对补充植物蛋白有帮助"
+    ],
+    "difficulty": "简单",
+    "duration": "12 分钟"
+  },
+  {
+    "id": "r-cabbage-mushroom-stew",
+    "name": "杂菌炖白菜",
+    "category": "veggie",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "白菜 150g",
+      "口蘑 80g",
+      "香菇 4 朵",
+      "胡萝卜 50g",
+      "植物油 5g",
+      "盐 1g"
+    ],
+    "steps": [
+      "干香菇泡发 30 分钟切片，泡菇水留用::30 分钟::",
+      "口蘑切片，白菜切块，胡萝卜切片::10 分钟::",
+      "锅中放油炒香菇和口蘑 3 分钟::3 分钟::",
+      "加 300ml 泡菇水，中火煮 10 分钟::10 分钟::",
+      "下白菜和胡萝卜再煮 8 分钟，加盐::8 分钟::"
+    ],
+    "nutrition_kcal": "约 140 kcal",
+    "nutrition_protein": "约 6g",
+    "substitutes": [
+      "r-mushroom-veg-soup",
+      "r-shiitake-greens",
+      "r-stir-fried-cabbage"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "蒸鱼"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "菌菇富含多糖，产后免疫友好",
+      "泡菇水是天然味精，用起来能少放盐",
+      "这道菜几乎不需要额外调味就够鲜"
+    ],
+    "difficulty": "简单",
+    "duration": "50 分钟"
+  },
+  {
+    "id": "r-cucumber-salad",
+    "name": "凉拌黄瓜",
+    "category": "veggie",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "黄瓜 半根（100g）",
+      "蒜 3 瓣",
+      "生抽 6g",
+      "香醋 5g",
+      "香油 2g",
+      "盐 0.5g"
+    ],
+    "steps": [
+      "黄瓜拍裂后切段::4 分钟::拍裂比切块更入味",
+      "撒少许盐腌 8 分钟，倒掉渗出的水::8 分钟::杀水后才脆",
+      "蒜切末::1 分钟::",
+      "用生抽、香醋、蒜末、香油调成料汁::2 分钟::",
+      "黄瓜倒入料汁拌匀冷藏 10 分钟::10 分钟::冷藏后更爽口"
+    ],
+    "nutrition_kcal": "约 60 kcal",
+    "nutrition_protein": "约 1g",
+    "substitutes": [
+      "r-wood-ear-salad",
+      "r-seaweed-shreds"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥"
+    ],
+    "tabooFlags": [
+      "KB-TAB-COLD-FOOD"
+    ],
+    "tips": [
+      "生冷食物，产后 2 周内不吃",
+      "黄瓜含水量高，能补充水分但不能替代喝水",
+      "维生素C 怕酸久放，拌好尽快吃"
+    ],
+    "difficulty": "简单",
+    "duration": "25 分钟"
+  },
+  {
+    "id": "r-wood-ear-salad",
+    "name": "凉拌木耳",
+    "category": "veggie",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "干木耳 12g",
+      "胡萝卜 50g",
+      "香菜 10g",
+      "蒜 3 瓣",
+      "生抽 6g",
+      "香醋 6g",
+      "香油 2g"
+    ],
+    "steps": [
+      "木耳冷水泡发 2 小时，撕小朵::120 分钟::",
+      "沸水焯 3 分钟，捞出过凉开水::4 分钟::过凉水口感更脆",
+      "胡萝卜切丝焯 1 分钟::2 分钟::",
+      "蒜切末，调入生抽、香醋、香油::2 分钟::",
+      "所有材料拌匀，撒香菜::2 分钟::"
+    ],
+    "nutrition_kcal": "约 90 kcal",
+    "nutrition_protein": "约 3g",
+    "substitutes": [
+      "r-seaweed-shreds",
+      "r-cucumber-salad",
+      "r-carrot-wood-ear"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥"
+    ],
+    "tabooFlags": [
+      "KB-TAB-COLD-FOOD"
+    ],
+    "tips": [
+      "生冷，产后 2 周内不要吃",
+      "木耳必须泡发并充分焯熟",
+      "木耳不能泡过夜，室温泡发超过 4 小时有食物中毒风险"
+    ],
+    "difficulty": "简单",
+    "duration": "140 分钟"
+  },
+  {
+    "id": "r-seaweed-shreds",
+    "name": "凉拌海带丝",
+    "category": "veggie",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "干海带丝 30g",
+      "胡萝卜 50g",
+      "蒜 3 瓣",
+      "生抽 6g",
+      "香醋 6g",
+      "香油 2g"
+    ],
+    "steps": [
+      "干海带丝冲洗干净，泡发 2 小时::120 分钟::",
+      "海带丝沸水焯 5 分钟至软::6 分钟::焯一下能去腥和多余盐分",
+      "捞出过凉开水，沥干切段::3 分钟::",
+      "胡萝卜切丝焯 1 分钟，蒜切末::2 分钟::",
+      "所有材料加生抽、香醋、香油拌匀::2 分钟::"
+    ],
+    "nutrition_kcal": "约 70 kcal",
+    "nutrition_protein": "约 3g",
+    "substitutes": [
+      "r-wood-ear-salad",
+      "r-cucumber-salad"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥"
+    ],
+    "tabooFlags": [
+      "KB-TAB-COLD-FOOD"
+    ],
+    "tips": [
+      "海带补碘，哺乳期每天碘需求 240μg",
+      "甲状腺疾病者按医嘱限碘",
+      "生冷，产后 2 周内避免"
+    ],
+    "difficulty": "简单",
+    "duration": "140 分钟"
+  },
+  {
+    "id": "r-sweet-potato-leaves",
+    "name": "蒜蓉红薯叶",
+    "category": "veggie",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "红薯叶 190g",
+      "蒜 3 瓣",
+      "盐 1g",
+      "植物油 5g"
+    ],
+    "steps": [
+      "红薯叶择洗干净，粗梗撕开::8 分钟::",
+      "沸水焯 30 秒去涩，捞出沥干::2 分钟::焯水能去掉草酸和涩味",
+      "蒜切末::1 分钟::",
+      "热锅下油炒香蒜末，下红薯叶大火翻炒 1 分钟::2 分钟::",
+      "加盐翻匀出锅::1 分钟::"
+    ],
+    "nutrition_kcal": "约 110 kcal",
+    "nutrition_protein": "约 4g",
+    "substitutes": [
+      "r-garlic-water-spinach",
+      "r-garlic-lettuce",
+      "r-garlic-broccoli"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "蒸红薯"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "红薯叶的叶酸和维A 含量在蔬菜里很突出",
+      "一定要焯水去涩",
+      "买回来的先挑掉黄叶老梗"
+    ],
+    "difficulty": "简单",
+    "duration": "20 分钟"
+  },
+  {
+    "id": "r-garlic-amaranth",
+    "name": "蒜蓉苋菜",
+    "category": "veggie",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "苋菜 190g",
+      "蒜 3 瓣",
+      "盐 1g",
+      "植物油 5g"
+    ],
+    "steps": [
+      "苋菜择洗干净::6 分钟::根部的老梗去掉",
+      "沸水焯 30 秒，捞出沥干::2 分钟::苋菜草酸高，必须焯水",
+      "蒜切末::1 分钟::",
+      "热锅下油炒香蒜末，下苋菜大火翻炒 1 分钟::2 分钟::",
+      "加盐翻匀出锅::1 分钟::"
+    ],
+    "nutrition_kcal": "约 100 kcal",
+    "nutrition_protein": "约 5g",
+    "substitutes": [
+      "r-stir-fried-spinach",
+      "r-garlic-water-spinach",
+      "r-stir-fried-greens"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "苋菜铁含量在蔬菜里排前列，但吸收率一般",
+      "苋菜汤别喝，草酸溶于水",
+      "红苋菜颜色来自花青素，可以和汤一起煮"
+    ],
+    "difficulty": "简单",
+    "duration": "20 分钟"
+  },
+  {
+    "id": "r-pepper-wood-ear",
+    "name": "彩椒炒木耳",
+    "category": "veggie",
+    "phaseTags": [
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "干木耳 10g",
+      "彩椒 120g",
+      "蒜 2 瓣",
+      "生抽 5g",
+      "植物油 6g"
+    ],
+    "steps": [
+      "木耳冷水泡发 2 小时，撕小朵::120 分钟::",
+      "彩椒去籽切块::5 分钟::",
+      "木耳沸水焯 2 分钟，捞出沥干::3 分钟::",
+      "蒜末爆香，下彩椒炒 2 分钟::2 分钟::",
+      "下木耳炒 2 分钟，加生抽出锅::3 分钟::"
+    ],
+    "nutrition_kcal": "约 110 kcal",
+    "nutrition_protein": "约 3g",
+    "substitutes": [
+      "r-carrot-wood-ear",
+      "r-wood-ear-yam",
+      "r-stir-fried-three-shreds"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "彩椒的维C 含量是柑橘的 3 倍以上",
+      "和木耳一起吃，维C 还能帮助铁吸收",
+      "补铁餐就配这道菜"
+    ],
+    "difficulty": "简单",
+    "duration": "140 分钟"
+  },
+  {
+    "id": "r-stir-fried-chayote",
+    "name": "清炒西葫芦",
+    "category": "veggie",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": [
+      "西葫芦 190g",
+      "蒜 2 瓣",
+      "盐 1g",
+      "植物油 6g"
+    ],
+    "steps": [
+      "西葫芦洗净切半圆片::6 分钟::",
+      "蒜切片::1 分钟::",
+      "热锅下油爆香蒜片::1 分钟::",
+      "大火下西葫芦翻炒 2 分钟::2 分钟::",
+      "加盐炒匀出锅::1 分钟::"
+    ],
+    "nutrition_kcal": "约 80 kcal",
+    "nutrition_protein": "约 2g",
+    "substitutes": [
+      "r-stir-fried-cabbage",
+      "r-garlic-lettuce",
+      "r-stir-fried-loofah"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "西葫芦水分足、热量低，控卡期友好",
+      "炒久了会出很多水，口感变差",
+      "能连皮吃，皮里营养不少"
+    ],
+    "difficulty": "简单",
+    "duration": "15 分钟"
+  },
+  {
+    "id": "r-steamed-broccoli",
+    "name": "蒸西兰花",
+    "category": "veggie",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "西兰花 190g::适量; 蒜 2 瓣; 盐 0.5g; 香油 2g",
+    "steps": "西兰花掰成小朵，淡盐水泡 10 分钟后冲净::10 分钟::泡盐水能去掉花球缝隙里的杂质; 水烧开，滴几滴油，下西兰花焯 2 分钟::2 分钟::加油焯水颜色更翠绿; 捞出立刻过一遍凉开水::1 分钟::过凉水能锁住脆嫩口感，也避免余热变黄; 蒜切末，与盐、香油拌匀，铺在盘底再放西兰花::3 分钟::先调味再铺菜，味道更均匀; 上锅大火蒸 3 分钟出锅::3 分钟::已焯过水，蒸一下更软烂，适合术后",
+    "nutrition_kcal": "约 90 kcal",
+    "nutrition_protein": "约 6g",
+    "substitutes": [
+      "r-stir-fried-spinach",
+      "r-soft-bok-choy",
+      "r-blanched-okra"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "小米粥",
+      "蒸山药"
+    ],
+    "tabooFlags": [
+      "KB-TAB-RAW-FOOD"
+    ],
+    "tips": [
+      "西兰花的维生素 C 和叶酸含量高，是月子期补维 C 的主力蔬菜",
+      "一定要焯透，产后牙龈敏感不建议生吃"
+    ],
+    "difficulty": "简单",
+    "duration": "15 分钟"
+  },
+  {
+    "id": "r-soft-spinach",
+    "name": "焯拌菠菜",
+    "category": "veggie",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "菠菜 190g::适量; 蒜 2 瓣; 香油 3g; 盐 0.5g",
+    "steps": "菠菜去根、洗净，去掉黄叶::5 分钟::根部纤维粗，务必去掉; 沸水下锅焯 30 秒，立刻捞出::30 秒::菠菜草酸多，焯水后营养更好吸收; 过凉开水攥干，切成段::3 分钟::攥一下能去掉多余水分，拌起来不水; 蒜切末，与香油、盐一起拌入菠菜::3 分钟::只拌不放盐，出锅前再补盐",
+    "nutrition_kcal": "约 95 kcal",
+    "nutrition_protein": "约 5g",
+    "substitutes": [
+      "r-stir-fried-greens",
+      "r-garlic-lettuce",
+      "r-garlic-amaranth"
+    ],
+    "substituteStaples": [
+      "杂粮饭",
+      "小米粥",
+      "蒸红薯"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "菠菜是补铁主力，但草酸高，务必焯水；恶露未净时每天不超过 1 份",
+      "焯过的菠菜凉了也不生冷，常温吃即可"
+    ],
+    "difficulty": "简单",
+    "duration": "10 分钟"
+  },
+  {
+    "id": "r-steamed-carrot-strips",
+    "name": "蒸胡萝卜条",
+    "category": "veggie",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "胡萝卜 150g::适量; 橄榄油 3g",
+    "steps": "胡萝卜去皮，切成手指粗的条::5 分钟::切粗条蒸出来口感软而不烂; 摆入盘中，淋少许橄榄油::1 分钟::油能帮助脂溶性维生素吸收; 水开后上锅蒸 12 分钟::12 分钟::筷子能轻松插透即可",
+    "nutrition_kcal": "约 80 kcal",
+    "nutrition_protein": "约 2g",
+    "substitutes": [
+      "r-steamed-carrot",
+      "r-steamed-pumpkin",
+      "r-wood-ear-yam"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "杂粮饭",
+      "小米粥"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "胡萝卜的 β-胡萝卜素是脂溶性的，配一点油吸收更好"
+    ],
+    "difficulty": "简单",
+    "duration": "15 分钟"
+  },
+  {
+    "id": "r-steamed-pumpkin",
+    "name": "蒸南瓜",
+    "category": "veggie",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "南瓜 230g::适量",
+    "steps": "南瓜去皮、去瓤，切成 1.5cm 厚片::8 分钟::贝贝南瓜最甜最粉; 码入盘中，水开后上锅蒸 15 分钟::15 分钟::筷子能轻松插透就是刚好; 关火焖 2 分钟再取出::2 分钟::焖一下更软糯",
+    "nutrition_kcal": "约 70 kcal",
+    "nutrition_protein": "约 2g",
+    "substitutes": [
+      "r-yam-puree",
+      "r-pumpkin-congee",
+      "r-milk-pumpkin"
+    ],
+    "substituteStaples": [
+      "小米粥",
+      "软米饭",
+      "蒸山药"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "南瓜是「主食型蔬菜」，吃了要相应减一点米饭",
+      "天然甜味，胃不舒服时最 tolerated 的一道菜"
+    ],
+    "difficulty": "简单",
+    "duration": "20 分钟"
+  },
+  {
+    "id": "r-soft-bok-choy",
+    "name": "上汤小白菜",
+    "category": "veggie",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "小白菜 190g::适量; 蒜 2 瓣; 盐 0.5g; 香油 2g",
+    "steps": "小白菜洗净，梗叶分开切::5 分钟::梗比叶难熟，先下锅; 锅中少油，蒜末炒香::1 分钟::蒜末不要炒糊; 先下菜梗炒 1 分钟，再下菜叶::2 分钟::梗先叶后，出锅才脆; 加少量热水焖 1 分钟，加盐、香油出锅::2 分钟::焖出的汤汁可以拌饭",
+    "nutrition_kcal": "约 85 kcal",
+    "nutrition_protein": "约 3g",
+    "substitutes": [
+      "r-blanched-choy-sum",
+      "r-upper-soup-baby-cabbage",
+      "r-garlic-lettuce"
+    ],
+    "substituteStaples": [
+      "软米饭",
+      "杂粮饭",
+      "清煮软面条"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "小白菜含钙量在绿叶菜里排前列，月子期补钙性价比很高",
+      "汤汁别倒，拌饭能多补一点钙"
+    ],
+    "difficulty": "简单",
+    "duration": "12 分钟"
+  },
+  {
+    "id": "r-garlic-kale",
+    "name": "蒜蓉芥蓝",
+    "category": "veggie",
+    "phaseTags": [
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "芥蓝 150g::切段; 蒜 3 瓣; 盐 少许; 食用油 5g",
+    "steps": "芥蓝洗净切段，粗梗部分斜刀切薄::6 分钟::梗比叶难熟，要切薄一点; 水中加几滴油和少许盐，水开焯 40 秒::3 分钟::焯水去草酸，加油保色; 捞出过冷水沥干::1 分钟::过冷水颜色更翠绿; 锅中少油爆香蒜末，下芥蓝大火快炒::4 分钟::全程大火，30 秒起锅; 加盐调味立刻出锅::1 分钟::炒久会发黄出水",
+    "nutrition_kcal": "约 95 kcal",
+    "nutrition_protein": "约 4g",
+    "substitutes": [
+      "r-garlic-broccoli",
+      "r-garlic-lettuce",
+      "r-stir-fried-spinach"
+    ],
+    "substituteStaples": [
+      "米饭",
+      "杂粮饭"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "深绿叶菜的叶酸、钙和维K 含量高，是产后蔬菜主力",
+      "焯水后快炒，颜色翠、口感脆，钙吸收也更好"
+    ],
+    "difficulty": "简单",
+    "duration": "15 分钟"
+  },
+  {
+    "id": "r-steam-zucchini",
+    "name": "蒸西葫芦",
+    "category": "veggie",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "西葫芦 150g::切厚片; 蒜末 少许::可省; 清水 适量::适量",
+    "steps": "西葫芦去皮切厚片::5 分钟::去皮口感更嫩; 上锅蒸 10 分钟至能轻松夹起::12 分钟::蒸到软而不烂; 淋一点点蒜末汁::1 分钟::蒜末用温水泡一下更温和; 不加油少盐，趁热吃::1 分钟::清淡才不胀气",
+    "nutrition_kcal": "约 45 kcal",
+    "nutrition_protein": "约 2g",
+    "substitutes": [
+      "r-steamed-pumpkin",
+      "r-steamed-carrot",
+      "r-steamed-winter-melon"
+    ],
+    "substituteStaples": [
+      "米汤",
+      "稀米糊"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "西葫芦水分多、纤维软，术后恢复期很好接受",
+      "一定要蒸透，生的西葫芦太凉太硬"
+    ],
+    "difficulty": "简单",
+    "duration": "18 分钟"
+  },
+  {
+    "id": "r-steam-soft-green",
+    "name": "蒸小白菜",
+    "category": "veggie",
+    "phaseTags": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6"
+    ],
+    "serves": "1 人份",
+    "ingredients": "小白菜 150g::切段; 清水 适量::适量",
+    "steps": "小白菜洗净，只取菜叶部分::6 分钟::菜梗太硬，排气期先不要; 水开后蒸 8 分钟::10 分钟::菜叶变软塌下即可; 倒掉蒸出的水::1 分钟::蒸菜的水不喝; 滴几滴香油提味::1 分钟::一点点油 helps 吸收脂溶性维生素",
+    "nutrition_kcal": "约 40 kcal",
+    "nutrition_protein": "约 2g",
+    "substitutes": [
+      "r-steamed-broccoli",
+      "r-garlic-kale",
+      "r-soft-bok-choy"
+    ],
+    "substituteStaples": [
+      "米汤",
+      "稀米糊",
+      "蒸山药"
+    ],
+    "tabooFlags": [],
+    "tips": [
+      "深绿叶菜含叶酸和钙，产后第 4 天起每天都要有",
+      "蒸比炒好消化，也不容易油"
+    ],
+    "difficulty": "简单",
+    "duration": "18 分钟"
+  }
+]
